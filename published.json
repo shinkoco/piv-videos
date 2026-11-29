@@ -654,5 +654,75 @@
    "tiktok_auto_21:00": "6b0a63cc4b2df15c6e3fce5e",
    "youtube_18:25": "6b0a63cdeab081a3f526a2e7"
   }
+ },
+ {
+  "date": "2026-11-29",
+  "type": "clip_court",
+  "streamer": "Tonton",
+  "file": "clips/2026-11-29/tonton_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "double",
+  "clip_ids": [
+   "tonton IntelligentBlitheDurian (conduite auto, cut 25-46.5s)"
+  ],
+  "pops": [
+   "Même le GPS a peur 🗺️"
+  ],
+  "hashtags": {
+   "tiktok": "#gta6 #tonton #gta6gameplay #gta6fr #gamingfr"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b0bb68405c379b2d0167d0a"
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "type": "clip_court",
+  "streamer": "Gotaga",
+  "file": "clips/2026-11-29/gotaga_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "gotaga ArbitraryCulturedClintOneHand (camion-citerne, cut 11-32.5s)"
+  ],
+  "pops": [
+   "Le code ? En option 🚧"
+  ],
+  "hashtags": {
+   "tiktok": "#gtavi #gotaga #vicecity #gta6français #jeuxvideofr",
+   "youtube": "#grandtheftauto6 #gotaga #gta6gameplay #gta6français #ps5"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b0bb68d12dbc1ecdeeee25c",
+   "youtube_30/11_16:34": "6b0bb699c2c05b6cf4cd8e72"
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "type": "clip_long",
+  "streamer": "Chowh1",
+  "file": "clips/2026-11-29/chowh1_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "chowh1 TriangularScrumptiousGiraffe (éjection, 2-16.8s)",
+   "chowh1 CooperativeMushyAnt (parachute, 24-46s)",
+   "chowh1 GlamorousAntediluvianWoodcock (trop confiant, 0-23.5s)"
+  ],
+  "pops": [
+   "Le parachute a dit non 🪂",
+   "La confiance, ça se paie 🫡"
+  ],
+  "hashtags": {
+   "tiktok": "#grandtheftauto6 #chowh1 #gta6vicecity #gta6infos #gaming",
+   "youtube": "#gta6 #chowh1 #gta6gameplay #gta6fr #jeuxvideofr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b0bb68e3205bd599517305e",
+   "youtube_18:49": "6b0bb68f5d4376bde307350a"
+  }
  }
 ]

@@ -351,3 +351,7 @@ Principe : PEU de stats, uniquement celles qui disent si la chaîne grandit et C
 - videos : TOUTES les publications PIV (TikTok via Zernio analytics_get_analytics account 6afc525031be0a779a30b36e, from_date 2026-11-15, limit 40 + pages ; YouTube via Buffer list_posts channel 6afa0f34ece6dfde5fd78fb8 status sent includeMetrics). Une entrée par post : {date (ISO UTC), platform ("TikTok"|"YouTube"), title (titre court lisible), views, likes, comments, shares, saves, watch (s, igReelsAvgWatchTime/1000, null si inconnu), duration (s), completion (completionRate 0-1, null si inconnu), type ("vidéo"|"carrousel")}. Jamais de chiffre inventé (null).
 - followers_history : {"TikTok": [["AAAA-MM-JJ", n], …]} depuis Zernio accounts_get_follower_stats (from_date 2026-11-15). Pas d'Instagram.
 - ANALYSES (MAJ 26/11) : accumulation ABANDONNÉE (ne plus la calculer). Les blocs « Évolution » et « Ce que les gens veulent voir » ne sont plus affichés dans l'onglet PIV : ils sont centralisés dans ANALYSES (garder growth/insights quand même, ils alimentent ANALYSES et la ligne directrice).
+
+## 29/11 : bilan test court/long et test 3e Short
+- TikTok (22-28/11) : courts 491 vues (13), longs 623 (7) ; vus en entier 18 % contre 0,7 %. YouTube : courts 1286, longs 716. On garde 2 courts + 1 long tant que Mathieu ne change rien.
+- Test du 3e Short du 29/11 : ÉCHEC (Buffer, maximum 2 par jour). Rester à 2.
