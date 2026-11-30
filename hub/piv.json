@@ -1173,6 +1173,23 @@
   "analyses": [
    {
     "date": "2026-11-30",
+    "title": "Monétisation : ce qu'il faut atteindre et où on en est",
+    "tag": "Monétisation",
+    "summary": "Aucune plateforme ne paie avant des seuils d'audience : le verrou est le nombre d'abonnés, pas la durée des vidéos. Le long quotidien prépare le terrain, il ne rapporte rien avant 10 000 abonnés sur TikTok.",
+    "points": [
+     "TikTok (Creator Rewards) : 10 000 abonnés, 100 000 vues sur 30 jours, 18 ans, et des vidéos originales de plus d'une minute avec au moins 1 000 vues dans « Pour toi ». Nous : 61 abonnés et environ 50 000 vues par mois au rythme actuel (11 716 sur les 7 derniers jours).",
+     "YouTube : 1 000 abonnés et 10 millions de vues de Shorts sur 90 jours (20 millions et 8 000 heures à la place de 4 000 pour les nouveaux inscrits à partir du 1er février 2027). Accès anticipé (financement par les fans) : 500 abonnés et 3 millions de vues de Shorts sur 90 jours. Nous : environ 170 000 vues sur 90 jours au rythme actuel.",
+     "Risque à connaître : les deux programmes paient du contenu original. Nos clips ajoutent montage, sous-titres et réactions, mais TikTok et YouTube décident à la candidature ; rien n'est garanti pour des extraits de lives.",
+     "Les abonnés viendront surtout des clips courts (5 à 18 abonnés par clip sur les meilleurs) : le court sert à grandir, le long du soir à être prêt le jour où on atteint les seuils."
+    ],
+    "decisions": [
+     "Un clip long de 61 à 70 s par jour sur TikTok, à 21:00 ; tout le reste en court.",
+     "Mesure : on compare chaque lundi vues et fin de visionnage du long du soir avec les courts ; si le long tire le compte vers le bas, on le dira ici avant de changer quoi que ce soit.",
+     "Candidature : à faire par toi dans l'appli quand on approchera de 10 000 abonnés (les seuils ne changent pas avec la durée des vidéos)."
+    ]
+   },
+   {
+    "date": "2026-11-30",
     "title": "Mots-clés et hashtags : ce qu'on retient de l'étude",
     "tag": "Hashtags",
     "summary": "L'axe « GTA 6 + streamers + moments cultes » est le bon, c'est déjà notre positionnement. La méthode est bonne (mots-clés d'abord, 3 à 5 hashtags, rotation) mais les volumes étaient mondiaux et en partie contradictoires : recoupés avec vidIQ en France et nos stats, on recentre les listes.",
@@ -1202,8 +1219,8 @@
      "Abonnés TikTok : 50 le 22/11, 61 le 29/11 (+11). Environ 24 000 vues sur la semaine, un peu plus de la moitié sur YouTube. Échantillon encore petit."
     ],
     "decisions": [
-     "Appliqué dès le 01/12 (annulable d'un mot) : 3 clips courts de 15 à 25 s par jour sur TikTok (12:00, 17:00, 21:00) et 2 Shorts courts par 24 h sur YouTube. Un seul clip long par semaine au maximum, le dimanche à 21:00, réservé à un moment exceptionnel.",
-     "Prochain point : le lundi 07/12 dans cet onglet."
+     "Décidé par toi le 30/11, pour la monétisation TikTok (qui ne paie que les vidéos de plus d'une minute) : TikTok = 2 clips courts (12:00, 17:00) + 1 clip long de 61 à 70 s chaque jour à 21:00. YouTube = 2 Shorts courts par 24 h (le long reste TikTok uniquement, la durée n'y change rien).",
+     "Prochain point : le lundi 07/12 dans cet onglet (vues et fin de visionnage du long du soir)."
     ]
    }
   ]
