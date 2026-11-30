@@ -17,6 +17,7 @@ for s in cfg["streamers"]:
     body = json.dumps({"query": Q, "variables": {"l": s["login"], "p": period}}).encode()
     try:
         r = json.load(urllib.request.urlopen(urllib.request.Request("https://gql.twitch.tv/gql", body, H), timeout=20))
+        if "data" not in r: raise Exception(json.dumps(r)[:300])
         edges = r["data"]["user"]["clips"]["edges"]
     except Exception as e:
         print(json.dumps({"streamer": s["name"], "error": str(e)}), file=sys.stderr)
