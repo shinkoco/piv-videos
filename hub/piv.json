@@ -1,9 +1,7 @@
 {
  "updated": "2026-11-30T06:45:00+01:00",
  "date_label": "Lundi 30 novembre",
- "alerts": [
-  "Partners in Vice : rien à faire. Les 3 TikTok du jour sont programmés en automatique, les Shorts YouTube aussi (Gotaga 16:34, Michou 19:20, Antoine Daniel demain 17:05). Aucune publication en erreur, aucun Short à 0 vue."
- ],
+ "alerts": [],
  "channel": {
   "name": "Partners in Vice",
   "headline": [
@@ -1168,6 +1166,46 @@
      61
     ]
    ]
-  }
+  },
+  "notes": [
+   "Tout est programmé en automatique : TikTok 12:00, 17:00 et 21:00 ; YouTube Gotaga 16:34 et Michou 19:20, Antoine Daniel demain 17:05 (limite de 2 Shorts par 24 h)."
+  ],
+  "analyses": [
+   {
+    "date": "2026-11-30",
+    "title": "Mots-clés et hashtags : ce qu'on retient de l'étude",
+    "tag": "Hashtags",
+    "summary": "L'axe « GTA 6 + streamers + moments cultes » est le bon, c'est déjà notre positionnement. La méthode est bonne (mots-clés d'abord, 3 à 5 hashtags, rotation) mais les volumes étaient mondiaux et en partie contradictoires : recoupés avec vidIQ en France et nos stats, on recentre les listes.",
+    "points": [
+     "Les Français cherchent en anglais : en France, « gta 6 funny moments » fait 27 900 recherches par mois sur YouTube, « gta 6 clips » 16 700, « gta 6 reaction » 14 200. « gta 6 réaction » en français est sous 750 : le mot-clé vedette de l'étude n'existe pas dans notre langue. Titres et légendes restent en français, seules la description YouTube et quelques hashtags passent en anglais.",
+     "Les hashtags de niche ne donnent pas plus de vues par publication que les géants (environ 4 000 à 4 900 pour #gta6clips contre 5 500 pour #gta6). Ils servent à décrire la vidéo, pas à la distribuer : ce qui compte reste les 3 premières secondes et le temps regardé.",
+     "Les deux tableaux TikTok de l'étude se contredisent (#gta6clips : 22 313 publications sur 30 jours mais 16 184 sur 7 jours). On ne garde que l'ordre de grandeur. Erreurs corrigées : « #fou rire » (espace, invalide), doublons (#vicecity, #gamingmoments, #gta6gameplay deux fois) et quasi-doublons (#gtamoment / #gtamoments).",
+     "Écartés : « GTA 6 actualités / nouveautés », #gta6infos, #gta6news, #rockstargames. Nos clips ne sont ni de l'actu ni du contenu officiel : ces mots promettent ce que le clip ne tient pas. On retire aussi #gta6français (même famille que #gta6fr).",
+     "Gardé contre l'étude : le hashtag du streamer (#michou, #skyrroz…), parce que ses fans le cherchent. Il est testé comme les autres."
+    ],
+    "decisions": [
+     "Nouvelle méthode : 5 hashtags TikTok = un cœur (#gta6 ou #gtavi) + le streamer + une niche (#gta6clips, #gta6fr ou #gta6gameplay) + le genre du clip (chaos, drôle, réaction, découverte) + une identité FR (#twitchfr…). 3 hashtags YouTube = #GTA6 + hashtag anglais du genre + le streamer. Le script tools/hashtags.py choisit et contrôle (une seule famille de mots par publication, « GTA 6 » deux fois au maximum).",
+     "« GTA 6 » en tête des titres YouTube et dans la 1re phrase des légendes TikTok ; description YouTube avec une ligne d'au plus 2 expressions anglaises vraies pour le clip.",
+     "Chaque clip enregistre son genre et ses hashtags dans published.json. Premier vrai bilan vers le 14/12 : on ne conclut qu'à partir de 6 clips par groupe, retrait sous 60 % de la moyenne, on garde plus souvent au-dessus de 130 %.",
+     "À faire une fois par toi : ajouter « GTA 6 » et « clips de streamers » dans la description de la chaîne YouTube et la bio TikTok (je n'ai pas accès à ces réglages)."
+    ]
+   },
+   {
+    "date": "2026-11-29",
+    "title": "Bilan du test court contre long (22 → 29/11)",
+    "tag": "Format",
+    "summary": "Le court gagne sur YouTube et ne perd plus sur TikTok. Les clips courts rapportent aussi le plus d'abonnés.",
+    "points": [
+     "YouTube : un Short de moins de 30 s fait en moyenne 1 286 vues (6 Shorts) contre 716 pour un long (7 vidéos), soit environ 80 % de plus.",
+     "TikTok sur la semaine : 634 vues pour un long (7 clips) contre 492 pour un court (14 clips), mais l'écart vient d'un seul clip, Chowh1 et le T-Rex (1 440 vues), et des 3 premiers jours du compte. Depuis le 25/11, le court fait environ 640 vues (9 clips) contre 590 pour un long (3 clips).",
+     "Un long est vu en entier par moins de 1 % des gens, un court par environ 17 %. Les 5 clips courts en tête (Domingo à la piscine, Michou sur l'autoroute, Squeezie et la voiture, Antoine Daniel et le cycliste, Hctuan) ont rapporté 5 à 18 abonnés chacun.",
+     "Abonnés TikTok : 50 le 22/11, 61 le 29/11 (+11). Environ 24 000 vues sur la semaine, un peu plus de la moitié sur YouTube. Échantillon encore petit."
+    ],
+    "decisions": [
+     "Appliqué dès le 01/12 (annulable d'un mot) : 3 clips courts de 15 à 25 s par jour sur TikTok (12:00, 17:00, 21:00) et 2 Shorts courts par 24 h sur YouTube. Un seul clip long par semaine au maximum, le dimanche à 21:00, réservé à un moment exceptionnel.",
+     "Prochain point : le lundi 07/12 dans cet onglet."
+    ]
+   }
+  ]
  }
 }

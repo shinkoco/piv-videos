@@ -1,0 +1,325 @@
+# **PARTNERS IN VICE — stratégie mots-clés & hashtags**
+
+L'objectif est de positionner **PARTNERS IN VICE** sur l'univers GTA 6, les clips de streamers et les moments marquants du jeu, sans se noyer dans les hashtags gigantesques et trop concurrentiels.
+
+En regardant ta capture, je retiens trois axes de référencement :
+
+1. **GTA 6** : actualités, gameplay, nouveautés, univers et contenu autour du jeu.
+2. **Streamers & clips** : réactions, séquences drôles, moments insolites et extraits de lives.
+3. **GTA RP / conduite / chaos** : scènes de conduite, accidents, poursuites, situations absurdes et interactions entre joueurs.
+
+Un point stratégique : il ne faut pas référencer la chaîne uniquement sur GTA 6. Il faut aussi travailler les recherches liées aux streamers et aux clips gaming. Cela permet de toucher des audiences complémentaires.
+
+## **1. Données de recherche et tendances vérifiées**
+
+Données consultées le 30 novembre 2026. Attention : les volumes YouTube ci-dessous sont des estimations mondiales vidIQ, pas des volumes France.
+
+### **YouTube — volumes mensuels estimés**
+
+| Mot-clé        | Recherches/mois | Concurrence |
+| -------------- | --------------- | ----------- |
+| GTA 6          | 194,8 M         | 70/100      |
+| GTA 6 gameplay | 24,7 M          | 61/100      |
+| GTA 6 reaction | 2,84 M          | 37/100      |
+| GTA 6 map      | 2,6 M           | 65/100      |
+| GTA 6 cars     | 1,6 M           | 48/100      |
+| GTA 6 story    | 1,5 M           | 51/100      |
+| GTA 6 features | 794 000         | 51/100      |
+
+Source : données vidIQ, novembre 2026.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://vidiq.com\&sz=32)
+
+vidIQ+1
+
+
+
+**Mon observation :** `GTA 6 reaction` est particulièrement intéressant pour PARTNERS IN VICE. Son volume est conséquent et sa concurrence annoncée est nettement plus faible que celle de `GTA 6` ou `GTA 6 gameplay`.
+
+Autre élément : la requête `GTA 6 secrets` atteint environ 593 000 recherches mensuelles et `GTA 6 hidden details` environ 251 000. Ce sont des pistes à exploiter lorsque les clips portent réellement sur ces sujets.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://vidiq.com\&sz=32)
+
+vidIQ
+
+
+
+### **TikTok France — hashtags avec données récentes**
+
+Voici des chiffres plus directement intéressants pour ta chaîne : ils correspondent aux vues et publications observées, et non à des volumes de recherche.
+
+| Hashtag    | Publications | Vues    |
+| ---------- | ------------ | ------- |
+| #gta6      | 451 285      | 2,47 Md |
+| #gtavi     | 120 718      | 560,6 M |
+| #gta6clips | 22 313       | 89,1 M  |
+| #vicecity  | 33 601       | 103,6 M |
+| #gta       | 167 296      | 1,04 Md |
+
+Cumul sur 30 jours, jusqu'au 25 novembre 2026.
+
+[image](https://www.google.com/s2/favicons?domain=https://tokconnect.com\&sz=32)
+
+TokConnect
+
+Autre signal intéressant sur les 7 derniers jours :
+
+| Hashtag       | Publications | Vues   |
+| ------------- | ------------ | ------ |
+| #gta6clips    | 16 184       | 78,5 M |
+| #gta6gameplay | 7 950        | 33,6 M |
+| #gta6fr       | 5 993        | 21,2 M |
+| #astucegta6   | —            | 12,6 M |
+
+[image](https://www.google.com/s2/favicons?domain=https://tokconnect.com\&sz=32)
+
+TokConnect
+
+
+
+À retenir
+
+`#gta6clips` est particulièrement intéressant : il est beaucoup plus ciblé que `#gta6`, tout en bénéficiant d'une audience importante.
+
+
+
+## **2. Liste de mots-clés à exploiter**
+
+Ce sont les expressions à intégrer dans les titres, descriptions, légendes et textes à l'écran. Elles ne sont pas toutes accompagnées d'un volume vérifiable : je préfère ne pas inventer de chiffres.
+
+### **A — GTA 6 : référencement principal**
+
+Priorité haute
+
+- GTA 6
+- GTA VI
+- GTA 6 France
+- GTA 6 gameplay
+- GTA 6 clips
+- GTA 6 moments
+- GTA 6 réaction
+- GTA 6 streamer
+- GTA 6 actualités
+- GTA 6 nouveautés
+- GTA 6 humour
+- GTA 6 insolite
+- GTA 6 moments drôles
+- GTA 6 découverte
+- GTA 6 live
+
+### **B — Streamers et extraits de lives**
+
+Priorité haute
+
+- GTA 6 streamer français
+- GTA 6 streamers
+- GTA 6 Twitch
+- Twitch GTA 6
+- GTA 6 live français
+- GTA 6 réaction streamer
+- GTA 6 meilleur moment
+- GTA 6 moments cultes
+- GTA 6 clips français
+- GTA 6 funny moments
+- GTA 6 streamer reaction
+- GTA 6 best moments
+- GTA 6 funny clips
+
+### **C — Humour, réactions et situations insolites**
+
+Priorité haute
+
+- GTA 6 drôle
+- GTA 6 fou rire
+- GTA 6 moments drôles
+- GTA 6 fail
+- GTA 6 fails
+- GTA 6 accident
+- GTA 6 chaos
+- GTA 6 troll
+- GTA 6 réaction
+- GTA 6 scène insolite
+- GTA 6 situation improbable
+- GTA 6 moment inattendu
+
+### **D — Gameplay, conduite et action**
+
+À utiliser selon les clips
+
+- GTA 6 conduite
+- GTA 6 voiture
+- GTA 6 voitures
+- GTA 6 course poursuite
+- GTA 6 accident voiture
+- GTA 6 crash
+- GTA 6 police
+- GTA 6 poursuite police
+- GTA 6 exploration
+- GTA 6 mission
+- GTA 6 véhicule
+- GTA 6 gameplay français
+
+### **E — Vice City et univers Rockstar**
+
+Référencement complémentaire
+
+- Vice City
+- GTA Vice City
+- GTA 6 Vice City
+- Rockstar Games
+- Rockstar GTA 6
+- Grand Theft Auto VI
+- Grand Theft Auto 6
+- GTA 6 Lucia
+- GTA 6 Jason
+- Leonida
+
+## **3. Banque de hashtags TikTok**
+
+Voici les hashtags que je retiendrais pour constituer tes listes de rotation.
+
+**Groupe 1 — GTA 6 / cœur de cible**
+
+```
+#gta6
+#gtavi
+#gta6clips
+#gta6fr
+#gta6gameplay
+#gtaclips
+#grandtheftauto
+#grandtheftauto6
+#rockstargames
+#vicecity
+```
+
+**Groupe 2 — Clips et streamers**
+
+```
+#twitchclips
+#streamerfr
+#clipsfr
+#gamingclips
+#streamer
+#twitchfr
+#livegaming
+#gamingfr
+#bestmoments
+#funnygamingclips
+```
+
+**Groupe 3 — Humour et moments cultes**
+
+```
+#gtamoments
+#gtamemes
+#gtamoment
+#funnygaming
+#gamingmoments
+#funnyclips
+#gamingfails
+#fails
+#momentculte
+#fou rire
+```
+
+**Groupe 4 — Gameplay et conduite**
+
+```
+#gta6gameplay
+#gtagameplay
+#gtadriving
+#gtacars
+#gtapolice
+#gtachase
+#gtacrash
+#gtarockstar
+#vicecity
+#gamingmoments
+```
+
+Les hashtags anglais sont volontairement présents : les termes GTA et les clips gaming circulent sur un marché international, même si le contenu de la chaîne reste francophone.
+
+## **4. Banque de hashtags YouTube Shorts**
+
+Je recommande de conserver une base légèrement différente de TikTok : YouTube doit aussi couvrir les recherches liées aux streamers, aux extraits et aux moments de gameplay.
+
+```
+#GTA6
+#GTAVI
+#GTA6Clips
+#GTA6France
+#GTA6Gameplay
+#GTAClips
+#GTA6Reaction
+#GTA6FunnyMoments
+#ViceCity
+#RockstarGames
+#TwitchClips
+#StreamerFR
+#GamingClips
+#GamingFrance
+#GTA6Moments
+#FunnyGaming
+#GTA6Live
+#GrandTheftAuto
+```
+
+## **5. Mots-clés YouTube à placer dans les paramètres de chaîne et les métadonnées**
+
+Voici une base de référencement que tu peux conserver et adapter selon les vidéos :
+
+```
+GTA 6, GTA VI, Grand Theft Auto 6, GTA 6 France, GTA 6 français, GTA 6 clips, GTA 6 gameplay, GTA 6 Twitch, GTA 6 streamers, GTA 6 moments drôles, GTA 6 réactions, GTA 6 actualités, GTA 6 nouveautés, GTA 6 funny moments, GTA 6 funny clips, GTA 6 streamer reaction, Twitch clips français, clips gaming, moments cultes gaming, Vice City, Rockstar Games
+```
+
+## **6. Ma recommandation pour organiser tes rotations**
+
+Je te conseille de constituer quatre listes distinctes, sans les mélanger systématiquement.
+
+| Rotation | Thématique    | Hashtags                                         |
+| -------- | ------------- | ------------------------------------------------ |
+| A        | GTA 6 général | #gta6 #gtavi #gta6clips #gta6fr                  |
+| B        | Streamers     | #gta6 #twitchclips #streamerfr #gamingclips      |
+| C        | Humour        | #gta6clips #gtamoments #funnygaming #gamingfails |
+| D        | Gameplay      | #gta6gameplay #gtaclips #vicecity #rockstargames |
+
+Tu peux ensuite adapter un hashtag supplémentaire au sujet précis de chaque vidéo : voiture, police, crash, poursuite, réaction, etc.
+
+**Important :** je privilégierais 3 à 5 hashtags réellement pertinents par publication plutôt que 10 à 15 hashtags systématiques.
+
+## **7. Les ressources pour surveiller les volumes**
+
+Pour affiner tes listes et les actualiser :
+
+- [vidIQ Keyword Research](https://vidiq.com/features/keyword-tools/?utm_source=chatgpt.com) — volumes mensuels YouTube, concurrence et mots-clés associés.
+- [Google Trends France](https://trends.google.com/trending?geo=FR\&hl=fr\&utm_source=chatgpt.com) — évolution des recherches et comparaison entre GTA 6, GTA VI et Vice City.
+- [TikTok Trends France](https://tokconnect.com/trends/france/?utm_source=chatgpt.com) — publications et vues récentes par hashtag.
+- [Documentation vidIQ](https://support.vidiq.com/en/articles/9421214-keywords-research?utm_source=chatgpt.com) — explication de la méthodologie des volumes et de la concurrence.
+
+À noter : les vues d'un hashtag TikTok ne représentent pas son volume de recherche. Je n'ai pas trouvé de données publiques fiables permettant de donner un volume mensuel exact de recherche TikTok France pour chaque expression.
+
+## **8. Mon verdict pour PARTNERS IN VICE**
+
+Socle prioritaire
+
+Si je devais retenir seulement 10 expressions pour commencer à construire ton référencement :
+
+| Mot-clé              | Rôle                    |
+| -------------------- | ----------------------- |
+| GTA 6 clips          | Cœur de chaîne          |
+| GTA 6 France         | Audience francophone    |
+| GTA 6 streamer       | Cible streamer          |
+| GTA 6 réaction       | Découverte              |
+| GTA 6 moments drôles | Divertissement          |
+| GTA 6 Twitch         | Source des contenus     |
+| GTA 6 gameplay       | Audience gaming         |
+| GTA 6 funny moments  | Audience internationale |
+| GTA 6 actualités     | Positionnement média    |
+| Vice City            | Univers GTA             |
+
+**Une dernière recommandation stratégique :** ne fais pas de PARTNERS IN VICE une simple chaîne de gameplay GTA 6. Ton avantage est de raconter ce qui se passe autour du jeu, à travers les streamers.
+
+C'est cette combinaison qui doit guider le référencement : **GTA 6 + Streamers + Moments cultes.**
+
+Les mots-clés doivent rester cohérents avec chaque extrait : une réaction de streamer ne doit pas recevoir artificiellement des hashtags de course automobile, par exemple.

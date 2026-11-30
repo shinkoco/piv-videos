@@ -1,10 +1,13 @@
 # ⚠️ INSTAGRAM SUPPRIMÉ (26/11, Mathieu a retiré le compte Instagram de Buffer pour y connecter Kess Quiz) : plus AUCUN post Instagram, plus aucune mention d'Instagram dans le HUB. Ne jamais utiliser le channel 6afb16d7ece6dfde5fe51faf. PIV = TikTok (Zernio, auto) + YouTube (Buffer) uniquement.
 # ⚠️ TOUT EN AUTOMATIQUE (DÉCISION DÉFINITIVE de Mathieu, confirmée le 26/11) — REMPLACE toute mention de « brouillon » ou de publication à la main, y compris dans les sections datées plus bas : TikTok, YouTube et Instagram sont programmés en publication automatique, jamais de brouillon ni de rappel manuel. TikTok : Zernio posts_create_post, scheduled_for = heure de publication (12:00 court / 17:00 court / 21:00 long), timezone Europe/Paris, tiktok_settings draft:false (+ privacyLevel PUBLIC_TO_EVERYONE, allowComment, allowDuet, allowStitch, contentPreviewConfirmed, expressConsentGiven, videoCoverTimestampMs). Légende complète dans le post (sans lien, 5 hashtags). channel.drafts = [] toujours. 3 TikTok/jour max. Instagram et YouTube : Buffer, schedulingType automatic. Si une publication est refusée : ne pas contourner, ne pas repasser en brouillon, le signaler dans alerts.
 # ⚠️ LÉGENDES : jamais de lien (twitch.tv, youtube.com…) nulle part — « 🎥 Issu du live Twitch de <Nom> ».
+# ⚠️ SILENCE (décision de Mathieu, 30/11/2026) : il ne lit pas les récaps. TOUT passe par le HUB (hub/piv.json). RÉPONSE FINALE de la tâche = UNE seule ligne : « PIV : OK ». Seulement s'il y a une ERREUR ou un GROS blocage non résolu : 2 à 3 phrases en français (quoi, et ce que Mathieu doit faire), en plus de l'alerte du HUB. Aucun récap, aucune liste de clips, aucune statistique, aucun lien, pas de Slack. Voir la section « COMMUNICATION : TOUT PASSE PAR LE HUB » à la fin.
+# ⚠️ HASHTAGS ET MOTS-CLÉS : stratégie v2 du 30/11 dans HASHTAGS.md (FAIT FOI, remplace toutes les sections et lignes de hashtags plus bas). Lancer tools/hashtags.py à chaque clip. « GTA 6 » en tête des titres YouTube et dans la 1re phrase des légendes TikTok. Jamais #gta6infos, #gta6news, #rockstargames, #gta6nouveautés, ni les mots « actualités », « nouveautés », « leak ».
+# ⚠️ FORMAT DES CLIPS DEPUIS LE 01/12 (bilan du test court/long du 29/11) : TikTok = 3 clips COURTS de 15 à 25 s par jour (12:00, 17:00, 21:00) ; YouTube = 2 Shorts COURTS par 24 h glissantes ; 1 clip LONG (61-70 s) par semaine MAXIMUM, le dimanche à 21:00, seulement pour un moment exceptionnel. Cela remplace « 2 courts + 1 long » et « 1 court + 1 long » plus bas. Un moment d'action fort peut devenir un clip court (le meilleur passage de 15 à 25 s, option "short": true).
 # ⚠️ ÉTAT ACTUEL AU 20/11/2026 — CE RÉSUMÉ FAIT FOI (en cas de contradiction plus bas)
 - TikTok : publication AUTOMATIQUE programmée à l'heure de publication (voir la première ligne). Lister les posts Zernio avant d'envoyer pour ne rien doubler.
 - TikTok (Zernio 6afc525031be0a779a30b36e) : 3 vidéos/jour MAX à 12:00, 17:00, 21:00. Légendes SANS URL, 5 hashtags, jamais #shorts.
-- YouTube (Buffer) : 2 Shorts par 24 h GLISSANTES (validé par Mathieu le 21/11). TEST HEBDO : tous les 7 jours (le dimanche), programmer un 3e Short dans la fenêtre ; s'il passe sans erreur, noter « 3/24 h OK » dans alerts et le RUNBOOK ; sinon le replanifier et rester à 2. (Buffer envoie avec 1-3 min de retard, donc des créneaux fixes identiques chaque jour échouent). RÈGLE DE CALCUL (20/11) : avant de programmer un Short, lire dans Buffer les sentAt des 2 derniers Shorts envoyés ; le nouveau dueAt doit être ≥ (sentAt de l'AVANT-DERNIER) + 24 h 20 min. Viser ~14:30-16:00 et ~20:00-22:00 ; si l'heure calculée dépasse 22:30, reporter au lendemain. Priorité clips streamers. Chaque matin, recalculer et replanifier les posts en erreur. VÉRIF OBLIGATOIRE (22/11, erreur Kai Cenat programmé 12:30 alors que fenêtre libre à 15:30) : après chaque create/edit YouTube, relister les posts et contrôler pour CHAQUE post programmé que dueAt ≥ sentAt (ou dueAt) du post 2 rangs avant + 24 h 20 ; sinon le décaler avant de finir.
+- YouTube (Buffer) : 2 Shorts par 24 h GLISSANTES (validé par Mathieu le 21/11). TEST HEBDO : tous les 7 jours (le dimanche), programmer un 3e Short dans la fenêtre ; s'il passe sans erreur, noter « 3/24 h OK » dans notes (jamais dans alerts) et le RUNBOOK ; sinon le replanifier et rester à 2. (Buffer envoie avec 1-3 min de retard, donc des créneaux fixes identiques chaque jour échouent). RÈGLE DE CALCUL (20/11) : avant de programmer un Short, lire dans Buffer les sentAt des 2 derniers Shorts envoyés ; le nouveau dueAt doit être ≥ (sentAt de l'AVANT-DERNIER) + 24 h 20 min. Viser ~14:30-16:00 et ~20:00-22:00 ; si l'heure calculée dépasse 22:30, reporter au lendemain. Priorité clips streamers. Chaque matin, recalculer et replanifier les posts en erreur. VÉRIF OBLIGATOIRE (22/11, erreur Kai Cenat programmé 12:30 alors que fenêtre libre à 15:30) : après chaque create/edit YouTube, relister les posts et contrôler pour CHAQUE post programmé que dueAt ≥ sentAt (ou dueAt) du post 2 rangs avant + 24 h 20 ; sinon le décaler avant de finir.
 - Instagram (Buffer) : clips A, B et diaporama. Max 10 posts en attente par chaîne Buffer.
 - Chaque matin : réponses aux commentaires TikTok (max 15, replied_comments.json) ; liste « Chauffe TikTok » (channel.warmup, 5 liens, comptes vérifiés uniquement) ; rotation des visuels (visuals_used.json).
 - Sources clips : Twitch public d'abord, YouTube : ⚠️ BLOQUÉ depuis le cloud (testé 21/11 : « Sign in to confirm you're not a bot », les listes passent mais pas le téléchargement) → ne pas compter dessus ; secours = clips Twitch d'autres streamers (FR puis US). STREAMERS FR VÉRIFIÉS (21/11, liste validée avec Mathieu) — Twitch : squeezie, michou, aminematue (Amine), jltomy, kamet0 (Kameto, arc GTA VI), zerator, gotaga, domingo, anyme023, byilhann (Bylhan, marathon histoire GTA VI, confirmé par Mathieu le 22/11), helydia (Helydia, a découvert GTA 6 en live « dans un jet privé », ajoutée le 22/11 ; joue aussi à Valorant, ne prendre que ses lives GTA 6) ; À SURVEILLER : inoxtag (Inox — bonne chaîne confirmée par Mathieu le 23/11, mais pas de GTA 6 en live ; ne l'utiliser que s'il lance GTA 6), locklear (ajouté par Mathieu le 23/11 ; VODs réservées aux abonnés, seuls ses clips publics sont accessibles ; aucun clip GTA 6 vu le 23/11 → ne l'utiliser que si un clip public GTA 6 existe) ; YouTube : LaSalle (youtube.com/channel/UCyMy3i-BaVOmOwTZskm52Ew, vidéos GTA 6). Faire tourner les streamers : jamais le même streamer 2 jours de suite si un autre a du GTA 6 récent. TikTok : Michou @michouoff, Anyme @anyme023.
@@ -15,7 +18,7 @@
 - RÉTENTION (22/11, d'après les stats : les gens regardent 6-14 s sur nos clips de 60-99 s ; notre meilleur TikTok = 24 s / 822 vues ; YouTube ~1 000 vues/Short quelle que soit la durée) :
   a) TOUS les clips (TikTok + YouTube) commencent par le meilleur moment : option "tease" de make_reaction.py (2-3 s du pic : cri, chute, 6 étoiles), puis le clip démarre.
   b) Clips longs SERRÉS : 61-70 s max, couper tous les temps morts (option "cut").
-  c) TEST 1 SEMAINE (22/11→29/11) : TikTok = 2 COURTS (12:00 et 17:00) + 1 LONG (21:00) ; YouTube = 1 court + 1 long par 24 h. Bilan le 29/11 dans alerts (vues moyennes court vs long).
+  c) TEST 1 SEMAINE (22/11→29/11) : TikTok = 2 COURTS (12:00 et 17:00) + 1 LONG (21:00) ; YouTube = 1 court + 1 long par 24 h. Bilan fait le 29/11 (voir « FORMAT DES CLIPS DEPUIS LE 01/12 » en tête).
 - FORMAT TIKTOK (validé 21/11, MODIFIÉ par le test du 22/11 ci-dessus) : 12:00 = clip LONG (60 s+, monétisation) ; 17:00 = clip COURT 15-25 s (portée/abonnés : meilleur moment d'un clip long, réplique culte ou chute, coupé juste avant la fin pour la boucle ; make_reaction.py avec "short": true, sans repères ni outro) ; 21:00 = clip LONG. Le clip court va aussi en YouTube Short et Reel Instagram si un créneau est libre.
 - WEEK-END (21/11) : samedi et dimanche, les 3 TikTok sont 3 CLIPS DE STREAMERS (pas de diaporama), horaires 12:00, 17:00, 21:00 ; Instagram peut recevoir en plus le diaporama.
 - ZONES SÛRES TikTok (CORRIGÉES 21/11, mesurées sur iPhone de Mathieu) : les écrans de téléphone rognent ~110 px de CHAQUE côté. Tout texte/encart dans le rectangle x 130→950 (largeur max 800), y 230→1500 ; rien à droite de x=930 entre y 1000 et 1700 (icônes). Avant chaque export, vérifier une image du clip avec le cadre de contrôle (tools/safezone_check.py video.mp4 <seconde> check.jpg) et corriger si un élément dépasse. Accroche ≤ 20 caractères pour tenir sur 1 ligne.
@@ -86,7 +89,7 @@ Les vidéos sont hébergées dans ce dépôt public (`clips/AAAA-MM-JJ/…mp4`),
      ```
      <phrase d'accroche FR>
      🎥 <Streamer> en live sur <Twitch|Kick> : <lien chaîne>
-     #gta6 #gtavi #<streamer> #gta6fr #clipsgta6
+     <les 5 hashtags donnés par tools/hashtags.py, voir HASHTAGS.md>
      ```
 5. Ajouter les entrées à `published.json` (date, streamer, vod id, segments, post ids), commit + push.
 6. Rapport final en français à Mathieu (court) : vidéos publiées / programmées, streamers, problèmes.
@@ -102,7 +105,7 @@ Les vidéos sont hébergées dans ce dépôt public (`clips/AAAA-MM-JJ/…mp4`),
   ni d'un jour à l'autre. TikTok : finir par une question pour les commentaires. YouTube : phrase descriptive.
 - TikTok : choisir la miniature avec `assets[].video.metadata.thumbnailOffset` (ms) sur l'image la plus forte
   (gros texte / pic d'action), différente de l'image de début. YouTube : pas de choix de miniature via Buffer.
-- **Hashtags** (4–5, pas de #fyp ni #pourtoi) : 2 larges `#gta6 #gtavi`, 1 FR `#gta6fr`, 1 streamer `#<login>`,
+- **Hashtags** (OBSOLÈTE depuis le 30/11 : voir HASHTAGS.md et tools/hashtags.py ; ancien texte : 4–5, pas de #fyp ni #pourtoi) : 2 larges `#gta6 #gtavi`, 1 FR `#gta6fr`, 1 streamer `#<login>`,
   1 lieu/thème du moment si pertinent (`#vicecity #leonida #police #course`…). YouTube : mêmes hashtags en fin de description.
 
 ## Musique de fond des clips (validé le 17/11/2026)
@@ -201,7 +204,7 @@ Vérifier ensuite que `ffmpeg` est présent (sinon : `apt-get install -y -q ffmp
 - Fin de vidéo : fond violet profond, avatar `tools/avatar_v2.png` en rond au centre, puis une pastille blanche « Abonne-toi pour la suite ». Ne JAMAIS écrire « Partners in Vice » en texte.
 - Choix V2 (18/11) : texte du titre en dégradé violet → rose dans la pastille blanche (géré par title_png.py), grand chiffre en blanc. Fin de vidéo générée par tools/endcard.py (utilisée automatiquement par make_montage et make_compil).
 
-## Mots-clés et hashtags (VidIQ, 18/11) : rotation obligatoire
+## (OBSOLÈTE depuis le 30/11 : voir HASHTAGS.md) Mots-clés et hashtags (VidIQ, 18/11) : rotation obligatoire
 Source : VidIQ, recherches en France. Chaque post combine 1 tag CŒUR, 2 tags THÈME (selon le contenu), 1 tag FR et 1 tag NICHE, soit 5 au total, jamais le même assortiment deux fois de suite.
 - CŒUR (gros volume, à alterner) : #gta6, #gtavi, #gta6gameplay, #grandtheftauto6
 - FR (moins de concurrence, notre cible) : #gta6fr, #gta6français, #gta6infos, #gta6nouveautés
@@ -326,10 +329,10 @@ Priorité aux réactions du streamer face au « monde vivant » de Leonida : PNJ
 ## PÉPITES FR (23/11, repérées par Mathieu dans la catégorie GTA VI filtrée en français, 700-3 000 spectateurs)
 Clips publics vérifiés le 23/11 : samueletienne (marathon 7/7 GTA VI), noahlunsi, theorus_, nikos, hctuan, altair, chowh1, skyrroztv, berlu (RP), jirayalecochon (speedrun), wisethug (tutos, peu de clips). pichotm : aucun clip public → ignorer. Moins clippés que les gros streamers = moins de concurrence. Les faire tourner avec la liste principale, 1 pépite par jour minimum quand les gros n'ont rien de mieux. Vérifier que le clip est bien sur GTA 6 avant de l'utiliser.
 
-## RENDEZ-VOUS CHIFFRES (23/11, demandé par Mathieu)
-- Chaque dimanche : revue hebdo (abonnés, meilleur clip, meilleur streamer, une décision) → alerts du HUB.
-- Alerte immédiate dans alerts si : un Short YouTube à 0 vue après 6 h, ou 3 TikTok de suite sous 150 vues, ou une perte d'abonnés 2 jours de suite.
-- 29/11 : bilan du test court/long.
+## RENDEZ-VOUS CHIFFRES (23/11, MODIFIÉ le 30/11)
+- Chaque LUNDI : une entrée d'analyse dans l'onglet ANALYSES (voir « COMMUNICATION : TOUT PASSE PAR LE HUB »), plus un récap par mail ou message : JAMAIS. Les alertes ne servent qu'aux erreurs et gros blocages.
+- Un Short YouTube à 0 vue après 6 h, 3 TikTok de suite sous 150 vues, ou une perte d'abonnés 2 jours de suite = une NOTE (channel.notes), pas une alerte.
+- Prochain point : lundi 07/12 (bilan du format 3 courts, premiers résultats hashtags). Bilan hashtags exploitable vers le 14/12.
 
 ## COURBE DU HUB (24/11 — elle restait bloquée au 20/11)
 À CHAQUE run : recalculer channel.trend dans hub/piv.json = 7 derniers jours glissants (labels jj/mm), série TikTok = vues par jour de publication via Zernio analytics_get_daily_metrics (account_id 6afc525031be0a779a30b36e, from = J-6, to = J). Ne jamais laisser une courbe figée.
@@ -355,3 +358,15 @@ Principe : PEU de stats, uniquement celles qui disent si la chaîne grandit et C
 ## 29/11 : bilan test court/long et test 3e Short
 - TikTok (22-28/11) : courts 491 vues (13), longs 623 (7) ; vus en entier 18 % contre 0,7 %. YouTube : courts 1286, longs 716. On garde 2 courts + 1 long tant que Mathieu ne change rien.
 - Test du 3e Short du 29/11 : ÉCHEC (Buffer, maximum 2 par jour). Rester à 2.
+
+## TITRES ET LÉGENDES v2 (30/11, voir HASHTAGS.md)
+- Titre YouTube (95 caractères max) : « GTA 6 » dans les 40 premiers caractères, puis streamer + moment (« GTA 6 : Skyrroz plonge du pont pour semer la police »). Description : 1re ligne naturelle avec « GTA 6 », le streamer et « extrait du live » ; « 🎥 Issu du live Twitch de <Nom> » (jamais de lien) ; une ligne d'au plus 2 expressions de recherche vraies pour le clip (chaos et drôle « GTA 6 funny moments », réaction « GTA 6 streamer reaction », découverte « GTA 6 Vice City ») ; puis les 3 hashtags de tools/hashtags.py (YouTube), jamais #Shorts.
+- Légende TikTok : 1re phrase avec « GTA 6 », le streamer et ce qui se passe (100 premiers caractères), puis la question, « 🎥 Issu du live Twitch de <Nom> », puis les 5 hashtags de tools/hashtags.py (TikTok). Aucune URL.
+- Pour chaque clip : classer le genre (chaos | drole | reaction | decouverte), lancer `python3 tools/hashtags.py --genre <genre> --streamer "<Nom affiché>" [--theme "#vicecity"] [--specific "#easteregg"]`, remplacer un hashtag qui ne colle pas au clip puis relancer. Enregistrer dans published.json : "genre" et "hashtags" ({"tiktok": "...", "youtube": "..."}).
+
+## COMMUNICATION : TOUT PASSE PAR LE HUB (30/11, décision de Mathieu : « le moins, le mieux »)
+Mathieu ne lit plus les récaps de la tâche. Tout est dans hub/piv.json, affiché dans le HUB :
+- alerts (racine du fichier, préfixées « Partners in Vice : ») = UNIQUEMENT les erreurs et gros blocages non résolus : TikTok non programmé après réessai, publication refusée, compte Zernio ou Buffer déconnecté, impossible de faire 3 clips de streamers, push impossible. Liste VIDE sinon (le HUB affiche « TOUT EST OK »). Jamais de « rien à faire » ni de récap dans alerts.
+- channel.notes = tout le reste, en phrases courtes (Short décalé par la règle des 24 h, Short à 0 vue, clip écarté, image ou logo visible, mots grossiers, test 3/24 h, places Buffer, actions modestes pour Mathieu). Remplacer les notes du jour à chaque passage.
+- channel.analyses = les analyses pour Mathieu (onglet ANALYSES) : entrées {date "AAAA-MM-JJ", title, tag, summary, points [..], decisions [..]}. Ajouter une entrée chaque LUNDI (bilan des 7 derniers jours : vues et abonnés TikTok et YouTube, vues moyennes par genre, par hashtag de niche et d'identité et par streamer d'après published.json, décisions garder / retirer / tester, jamais de chiffre inventé ; ne conclure sur un groupe qu'à partir de 6 clips) et une entrée quand un échantillon devient exploitable ou qu'un changement net apparaît ; pas d'entrée les autres jours. Garder les 12 plus récentes et NE JAMAIS supprimer les entrées du 29/11 et du 30/11. Relire hub/piv.json avant d'écrire et ne remplacer que les clés à mettre à jour.
+- Les deux dépôts : une fois le HUB écrit, commit + push de piv-videos. Rien d'autre à envoyer.
