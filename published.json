@@ -724,5 +724,75 @@
    "tiktok_auto_21:00": "6b0bb68e3205bd599517305e",
    "youtube_18:49": "6b0bb68f5d4376bde307350a"
   }
+ },
+ {
+  "date": "2026-11-30",
+  "type": "clip_court",
+  "streamer": "Antoine Daniel",
+  "file": "clips/2026-11-30/antoine_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "antoinedaniel UninterestedSparklingSandwichCurseLit (camion couché, cut 2.5-23s)"
+  ],
+  "pops": [
+   "Le camion fait la sieste 😴"
+  ],
+  "hashtags": {
+   "tiktok": "#gta6 #antoinedaniel #gta6gameplay #gta6fr #jeuxvidéo",
+   "youtube": "#gtavi #antoinedaniel #vicecity #gta6fr #jeuxvideofr"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b0d0b086d016b61870a33cd",
+   "youtube_01/12_17:05": "6b0d0b0bf861a56d875d09f0"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "type": "clip_court",
+  "streamer": "Helydia",
+  "file": "clips/2026-11-30/helydia_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "helydia UnsightlyRealCrocodilePrimeMe (hydravion, cut 20.5-40.5s)"
+  ],
+  "pops": [
+   "Vol annulé 🧳"
+  ],
+  "hashtags": {
+   "tiktok": "#gtavi #helydia #leonida #gta6français #gamingfr"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b0d0b096d016b61870a33da"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "type": "clip_long",
+  "streamer": "Michou",
+  "file": "clips/2026-11-30/michou_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "michou DeliciousStrongTrayCopyThis (avion, 8-27s)",
+   "michou SecretiveBluePizzaPlanking (tank, 1-23s)",
+   "michou SourPuzzledUdonDatBoi (monster truck, 4.5-26.5s)"
+  ],
+  "pops": [
+   "Avion en carton 📦",
+   "Discrétion : 0 sur 10 🤫"
+  ],
+  "hashtags": {
+   "tiktok": "#grandtheftauto6 #michou #gta6vicecity #gta6infos #jeuxvideofr",
+   "youtube": "#gta6 #michou #gta6gameplay #gta6français #gaming"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b0d0b096d016b61870a33e6",
+   "youtube_19:20": "6b0d0b0accd886702863713f"
+  }
  }
 ]

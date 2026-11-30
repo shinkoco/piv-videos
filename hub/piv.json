@@ -1,61 +1,57 @@
 {
- "updated": "2026-11-29T06:30:00+01:00",
- "date_label": "Dimanche 29 novembre",
+ "updated": "2026-11-30T06:45:00+01:00",
+ "date_label": "Lundi 30 novembre",
  "alerts": [
-  "Partners in Vice : rien à faire. Les 3 TikTok et les Shorts YouTube sont programmés en automatique, aucune publication en erreur à replanifier.",
-  "Partners in Vice : bilan du test (22 au 28/11). TikTok : courts 491 vues en moyenne (13 clips, médiane 632), longs 623 (7 clips, médiane 595) ; vus en entier 18 % contre 0,7 % ; temps regardé 9,1 s contre 12,2 s. YouTube : courts 1286, longs 716. Les vues sont proches sur TikTok, le court gagne nettement sur YouTube. Petit échantillon (vidéos du 28/11 encore récentes) : on garde 2 courts + 1 long.",
-  "Partners in Vice : revue de la semaine. 62 abonnés (+9 depuis le 21/11). Meilleur clip : Skyrroz plongeon (1544 vues YouTube). Meilleur streamer sur TikTok : Chowh1 (1009 vues en moyenne, 2 clips). Décision : accroches avec la chute dès la 1re seconde, priorité aux courts sur YouTube.",
-  "Partners in Vice : test du 3e Short YouTube refusé par Buffer (maximum 2 par jour). On reste à 2 ; le Short Gotaga est replanifié le 30/11 à 16:34.",
-  "Partners in Vice : aucun Short à 0 vue. Le long IShowSpeed reste faible (171 vues) ; pas de republication."
+  "Partners in Vice : rien à faire. Les 3 TikTok du jour sont programmés en automatique, les Shorts YouTube aussi (Gotaga 16:34, Michou 19:20, Antoine Daniel demain 17:05). Aucune publication en erreur, aucun Short à 0 vue."
  ],
  "channel": {
   "name": "Partners in Vice",
   "headline": [
    "Partners in Vice,",
-   "Tonton, Gotaga et Chowh1."
+   "Antoine Daniel, Helydia et Michou."
   ],
-  "summary": "Dimanche 29/11 : tout est programmé en automatique. TikTok : Tonton 12:00, Gotaga 17:00, Chowh1 21:00. YouTube : Michou 16:07, Chowh1 18:49 ; Gotaga demain 16:34.",
+  "summary": "Lundi 30/11 : tout est programmé en automatique. TikTok : Antoine Daniel 12:00, Helydia 17:00, Michou 21:00. YouTube : Gotaga 16:34, Michou 19:20 ; Antoine Daniel demain 17:05.",
   "followers": {
    "label": "Abonnés TikTok",
-   "value": 62,
+   "value": 61,
    "goal": 1000
   },
   "today": [
    {
     "time": "12:00",
     "platform": "TikTok",
-    "title": "Clip court · Tonton et la conduite auto",
+    "title": "Clip court · Antoine Daniel, un petit couac",
     "status": "programmé (automatique)"
    },
    {
-    "time": "16:07",
+    "time": "16:34",
     "platform": "YouTube",
-    "title": "Clip court · Michou",
+    "title": "Clip court · Gotaga",
     "status": "programmé"
    },
    {
     "time": "17:00",
     "platform": "TikTok",
-    "title": "Clip court · Gotaga et le camion-citerne",
+    "title": "Clip court · Helydia tente un looping",
     "status": "programmé (automatique)"
    },
    {
-    "time": "18:49",
+    "time": "19:20",
     "platform": "YouTube",
-    "title": "Clip long · Chowh1",
+    "title": "Clip long · Michou à la base militaire",
     "status": "programmé"
    },
    {
     "time": "21:00",
     "platform": "TikTok",
-    "title": "Clip long · Chowh1, full confiance",
+    "title": "Clip long · Michou, la base",
     "status": "programmé (automatique)"
    }
   ],
   "upcoming": [
    {
-    "day": "Lundi 30",
-    "text": "Gotaga en Short YouTube à 16:34 ; 3 nouveaux clips TikTok"
+    "day": "Mardi 01",
+    "text": "Antoine Daniel en Short YouTube à 17:05 ; 3 nouveaux clips TikTok"
    },
    {
     "day": "Dimanche 06/12",
@@ -64,80 +60,80 @@
   ],
   "trend": {
    "labels": [
-    "23/11",
     "24/11",
     "25/11",
     "26/11",
     "27/11",
     "28/11",
-    "29/11"
+    "29/11",
+    "30/11"
    ],
    "series": {
     "TikTok": [
-     664,
-     1806,
-     1362,
-     1866,
-     1949,
-     1845,
+     1990,
+     1363,
+     1870,
+     1952,
+     1873,
+     2002,
      null
     ]
    }
   },
   "warmup": [
    {
-    "label": "#gta6fr : les vidéos du jour",
-    "url": "https://www.tiktok.com/tag/gta6fr",
-    "comment": "Première semaine finie, t'as passé combien d'heures à juste te balader ? 😄"
+    "label": "#gta6gameplay : les clips du moment",
+    "url": "https://www.tiktok.com/tag/gta6gameplay",
+    "comment": "Le réflexe de tout le monde la première fois en avion, je crois 😂"
    },
    {
-    "label": "Recherche « GTA 6 conduite auto »",
-    "url": "https://www.tiktok.com/search?q=gta%206%20conduite%20auto",
-    "comment": "Laisser Lucia conduire, c'est un choix courageux 😅"
+    "label": "Recherche « GTA 6 hydravion »",
+    "url": "https://www.tiktok.com/search?q=gta%206%20hydravion",
+    "comment": "Quelqu'un a déjà réussi un looping avec ? ✈️"
    },
    {
     "label": "Michou (@michouoff)",
     "url": "https://www.tiktok.com/@michouoff",
-    "comment": "T'as déjà trouvé la voiture la plus incontrôlable du jeu ?"
+    "comment": "Le monster truck, c'est le choix le moins discret possible 😄"
    },
    {
     "label": "Anyme (@anyme023)",
     "url": "https://www.tiktok.com/@anyme023",
-    "comment": "Après autant d'heures de live, c'est quoi ton coin préféré de Vice City ?"
+    "comment": "Ton plus gros saut à moto réussi, c'était où ?"
    },
    {
-    "label": "Chris Klippel (@chris_klippel)",
-    "url": "https://www.tiktok.com/@chris_klippel",
-    "comment": "Un détail de la map que presque personne n'a remarqué ?"
+    "label": "SNIRYT (@sniryt)",
+    "url": "https://www.tiktok.com/@sniryt",
+    "comment": "C'est quoi le détail du jeu qui t'a le plus surpris cette semaine ? 👀"
    }
   ],
   "drafts": [],
   "growth": {
-   "followers": 62,
+   "followers": 61,
    "goal": 1000,
-   "followers_delta": 9,
-   "followers_note": "53 le 21/11 → 62 le 28/11",
-   "views_7d": 10746,
-   "views_prev_7d": 3923,
-   "avg_views": 463,
-   "avg_watch": 9.7,
+   "followers_delta": 11,
+   "followers_note": "50 le 22/11 → 61 le 29/11 (62 le 28/11)",
+   "views_7d": 11716,
+   "views_prev_7d": 5186,
+   "avg_views": 492,
+   "avg_watch": 9.9,
    "avg_note": "clips de streamers, depuis le 19/11",
-   "yt_views_7d": 12723,
-   "yt_views_prev_7d": 7268,
-   "yt_avg_views": 1023,
-   "yt_note": "environ 54 % de nos vues du 22 au 28/11 viennent de YouTube"
+   "yt_views_7d": 13244,
+   "yt_views_prev_7d": 9695,
+   "yt_avg_views": 1073,
+   "yt_note": "environ 53 % de nos vues du 23 au 29/11 viennent de YouTube"
   },
   "insights": {
    "streamers": [
     {
      "label": "Chowh1",
-     "value": 1009,
-     "detail": "2 clips · YouTube 815"
+     "value": 948,
+     "detail": "3 clips · YouTube 609"
     },
     {
      "label": "Skyrroz",
-     "value": 694,
-     "detail": "1 clip · YouTube 1544"
+     "value": 695,
+     "detail": "1 clip · YouTube 2275"
     },
     {
      "label": "Hctuan",
@@ -146,32 +142,42 @@
     },
     {
      "label": "Nikos",
-     "value": 669,
-     "detail": "1 clip · YouTube 1441"
+     "value": 670,
+     "detail": "1 clip · YouTube 1477"
     },
     {
      "label": "Antoine Daniel",
-     "value": 632,
-     "detail": "2 clips · YouTube 636"
+     "value": 644,
+     "detail": "2 clips · YouTube 1188"
+    },
+    {
+     "label": "Tonton",
+     "value": 622,
+     "detail": "1 clip"
     },
     {
      "label": "IShowSpeed",
      "value": 528,
-     "detail": "1 clip · YouTube 171"
+     "detail": "1 clip · YouTube 173"
     },
     {
      "label": "Michou",
-     "value": 488,
-     "detail": "4 clips · YouTube 1229"
+     "value": 489,
+     "detail": "4 clips · YouTube 1184"
     },
     {
      "label": "Domingo",
      "value": 454,
-     "detail": "4 clips · YouTube 913"
+     "detail": "4 clips · YouTube 942"
+    },
+    {
+     "label": "Gotaga",
+     "value": 383,
+     "detail": "3 clips · YouTube 1167"
     },
     {
      "label": "Kai Cenat",
-     "value": 344,
+     "value": 347,
      "detail": "3 clips · YouTube 1238"
     },
     {
@@ -193,83 +199,148 @@
      "label": "ZeratoR",
      "value": 233,
      "detail": "1 clip · YouTube 1246"
-    },
-    {
-     "label": "Gotaga",
-     "value": 206,
-     "detail": "2 clips · YouTube 1167"
     }
    ],
    "formats": [
     {
      "label": "Court < 30 s",
-     "value": 491,
-     "detail": "TikTok · 9,1 s regardées · 18 % vus en entier · YouTube 1286"
+     "value": 518,
+     "detail": "TikTok · 9,3 s regardées · 17,1 % vus en entier · YouTube 1374"
     },
     {
      "label": "Long 60-100 s",
-     "value": 438,
-     "detail": "TikTok · 10,2 s regardées · 0,5 % vus en entier · YouTube 865"
+     "value": 465,
+     "detail": "TikTok · 10,5 s regardées · 0,6 % vus en entier · YouTube 881"
     }
    ],
    "slots": [
     {
      "label": "Soir 19h-23h",
-     "value": 569,
-     "detail": "10 clips",
-     "group": 1
-    },
-    {
-     "label": "Midi 11h-15h",
-     "value": 420,
-     "detail": "9 clips",
+     "value": 594,
+     "detail": "11 clips",
      "group": 1
     },
     {
      "label": "Après-midi 16h-19h",
-     "value": 395,
-     "detail": "7 clips",
+     "value": 439,
+     "detail": "8 clips",
+     "group": 1
+    },
+    {
+     "label": "Midi 11h-15h",
+     "value": 427,
+     "detail": "11 clips",
      "group": 1
     }
-   ],
-   "takeaways": [
-    "On garde 2 courts + 1 long sur TikTok : le long fait un peu plus de vues en moyenne, mais il n'est presque jamais vu en entier.",
-    "Sur YouTube, le court passe en priorité (1286 contre 716 vues depuis le 22/11, petit échantillon).",
-    "La chute ou le choc doit se voir dès la première seconde : nos meilleurs clips sont un plongeon, un parachute oublié et une chasse au T-Rex.",
-    "On continue de faire tourner les petits streamers (Chowh1, Skyrroz, Nikos), qui tiennent leur rang sur seulement 1 ou 2 clips chacun."
    ],
    "top": [
     {
      "title": "Skyrroz plonge pour semer la police",
-     "views": 1544,
-     "detail": "YouTube · Court · 27/11"
-    },
-    {
-     "title": "Nikos oublie son parachute",
-     "views": 1441,
-     "detail": "YouTube · Court · 27/11"
+     "views": 2275,
+     "detail": "YouTube · Court · 28/11"
     },
     {
      "title": "Chowh1 chasse un T-Rex à moto",
-     "views": 1379,
+     "views": 1560,
      "detail": "TikTok · Long · 24/11"
+    },
+    {
+     "title": "Nikos sans parachute",
+     "views": 1477,
+     "detail": "YouTube · Court · 27/11"
     }
+   ],
+   "takeaways": [
+    "On garde 2 courts + 1 long sur TikTok : le long n'est presque jamais vu en entier, les courts portent la rétention.",
+    "Sur YouTube, le court reste prioritaire (1374 contre 881 vues en moyenne, petit échantillon).",
+    "La chute ou le choc doit se voir dès la première seconde : c'est ce qu'on met en ouverture des 3 clips du jour.",
+    "On continue la rotation : Helydia entre aujourd'hui ; avec 1 ou 2 clips par streamer, on ne tranche pas encore entre eux."
    ]
   },
   "videos": [
+   {
+    "date": "2026-11-29T20:03:15Z",
+    "platform": "TikTok",
+    "title": "Chowh1, full confiance",
+    "duration": 66,
+    "type": "vidéo",
+    "views": 644,
+    "likes": 7,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 17.1,
+    "completion": 0.009
+   },
+   {
+    "date": "2026-11-29T17:49:02Z",
+    "platform": "YouTube",
+    "title": "Chowh1, éjection et parachute",
+    "duration": 66,
+    "type": "vidéo",
+    "views": 395,
+    "likes": 9,
+    "comments": 0,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-11-29T16:01:07Z",
+    "platform": "TikTok",
+    "title": "Gotaga et le camion-citerne",
+    "duration": 24,
+    "type": "vidéo",
+    "views": 736,
+    "likes": 13,
+    "comments": 0,
+    "shares": 2,
+    "saves": 1,
+    "watch": 14.1,
+    "completion": 0.1845
+   },
+   {
+    "date": "2026-11-29T15:07:05Z",
+    "platform": "YouTube",
+    "title": "Michou face au poids lourd",
+    "duration": 17,
+    "type": "vidéo",
+    "views": 1137,
+    "likes": 3,
+    "comments": 0,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-11-29T11:01:22Z",
+    "platform": "TikTok",
+    "title": "Tonton et la conduite auto",
+    "duration": 24,
+    "type": "vidéo",
+    "views": 622,
+    "likes": 3,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 8.5,
+    "completion": 0.0755
+   },
    {
     "date": "2026-11-28T20:01:21Z",
     "platform": "TikTok",
     "title": "Antoine Daniel, conduite parfaite",
     "duration": 70,
     "type": "vidéo",
-    "views": 595,
-    "likes": 14,
+    "views": 617,
+    "likes": 15,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": 15.7,
-    "completion": 0.0064
+    "watch": 16.1,
+    "completion": 0.0061
    },
    {
     "date": "2026-11-28T17:25:06Z",
@@ -277,8 +348,8 @@
     "title": "Antoine Daniel, conduite fluide",
     "duration": 70,
     "type": "vidéo",
-    "views": 636,
-    "likes": 11,
+    "views": 1188,
+    "likes": 12,
     "comments": 0,
     "shares": null,
     "saves": null,
@@ -291,13 +362,13 @@
     "title": "Kai Cenat et la course-poursuite",
     "duration": 24,
     "type": "vidéo",
-    "views": 618,
+    "views": 621,
     "likes": 6,
     "comments": 0,
     "shares": 2,
     "saves": 0,
-    "watch": 10.4,
-    "completion": 0.104
+    "watch": 10.5,
+    "completion": 0.1066
    },
    {
     "date": "2026-11-28T14:37:02Z",
@@ -305,8 +376,8 @@
     "title": "Skyrroz plonge pour semer la police",
     "duration": 16,
     "type": "vidéo",
-    "views": 1544,
-    "likes": 16,
+    "views": 2275,
+    "likes": 17,
     "comments": 0,
     "shares": null,
     "saves": null,
@@ -319,727 +390,727 @@
     "title": "Michou et le camion",
     "duration": 17,
     "type": "vidéo",
-    "views": 632,
+    "views": 635,
     "likes": 19,
     "comments": 0,
     "shares": 0,
     "saves": 1,
     "watch": 9.3,
-    "completion": 0.2398
+    "completion": 0.2388
    },
    {
     "date": "2026-11-27T20:02:00Z",
     "platform": "TikTok",
     "title": "Domingo : poteau, moto et feu",
+    "duration": 66,
+    "type": "vidéo",
     "views": 616,
     "likes": 13,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 14.2,
-    "duration": 66,
-    "completion": 0.0125,
-    "type": "vidéo"
+    "completion": 0.0125
    },
    {
-    "date": "2026-11-27T16:52:00Z",
+    "date": "2026-11-27T16:52:03Z",
     "platform": "YouTube",
     "title": "Domingo : poteau, moto et feu",
-    "views": 1082,
-    "likes": 21,
+    "duration": 66,
+    "type": "vidéo",
+    "views": 1165,
+    "likes": 24,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 66,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-27T16:02:10Z",
     "platform": "TikTok",
     "title": "Chowh1 à la dépanneuse",
-    "views": 639,
+    "duration": 23,
+    "type": "vidéo",
+    "views": 641,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 4.2,
-    "duration": 23,
-    "completion": 0.0151,
-    "type": "vidéo"
+    "completion": 0.015
    },
    {
-    "date": "2026-11-27T14:07:00Z",
+    "date": "2026-11-27T14:07:03Z",
     "platform": "YouTube",
     "title": "Nikos sans parachute",
-    "views": 1441,
+    "duration": 19,
+    "type": "vidéo",
+    "views": 1477,
     "likes": 25,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 19,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-27T11:02:38Z",
     "platform": "TikTok",
     "title": "Skyrroz plonge",
-    "views": 694,
+    "duration": 16,
+    "type": "vidéo",
+    "views": 695,
     "likes": 8,
     "comments": 0,
     "shares": 0,
     "saves": 1,
     "watch": 10.3,
-    "duration": 16,
-    "completion": 0.3686,
-    "type": "vidéo"
+    "completion": 0.3681
    },
    {
     "date": "2026-11-26T20:02:05Z",
     "platform": "TikTok",
     "title": "IShowSpeed : salto, coqs et fusillade",
+    "duration": 66,
+    "type": "vidéo",
     "views": 528,
     "likes": 7,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 6.7,
-    "duration": 66,
-    "completion": 0,
-    "type": "vidéo"
+    "completion": 0
    },
    {
-    "date": "2026-11-26T16:25:00Z",
+    "date": "2026-11-26T16:25:03Z",
     "platform": "YouTube",
     "title": "IShowSpeed : salto, coqs et fusillade",
-    "views": 171,
+    "duration": 66,
+    "type": "vidéo",
+    "views": 173,
     "likes": 3,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 66,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-26T16:02:21Z",
     "platform": "TikTok",
     "title": "Antoine Daniel et le cycliste",
-    "views": 669,
+    "duration": 20,
+    "type": "vidéo",
+    "views": 672,
     "likes": 15,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 12.0,
-    "duration": 20,
-    "completion": 0.323,
-    "type": "vidéo"
+    "completion": 0.3217
    },
    {
     "date": "2026-11-26T11:01:37Z",
     "platform": "TikTok",
     "title": "Nikos au bord du toit",
-    "views": 669,
-    "likes": 34,
+    "duration": 19,
+    "type": "vidéo",
+    "views": 670,
+    "likes": 35,
     "comments": 1,
     "shares": 0,
     "saves": 0,
-    "watch": 11.8,
-    "duration": 19,
-    "completion": 0.2307,
-    "type": "vidéo"
+    "watch": 11.7,
+    "completion": 0.23
    },
    {
-    "date": "2026-11-25T21:32:00Z",
+    "date": "2026-11-25T21:32:02Z",
     "platform": "YouTube",
     "title": "Domingo et le plongeon",
-    "views": 1057,
+    "duration": 25,
+    "type": "vidéo",
+    "views": 1060,
     "likes": 10,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 25,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-25T18:02:41Z",
     "platform": "TikTok",
     "title": "Hctuan, 3 étoiles derrière un mur",
+    "duration": 24,
+    "type": "vidéo",
     "views": 684,
     "likes": 6,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 5.3,
-    "duration": 24,
-    "completion": 0.0542,
-    "type": "vidéo"
+    "completion": 0.0542
    },
    {
-    "date": "2026-11-25T16:03:00Z",
+    "date": "2026-11-25T16:03:17Z",
     "platform": "YouTube",
     "title": "Chowh1 et le T-Rex",
-    "views": 815,
+    "duration": 64,
+    "type": "vidéo",
+    "views": 823,
     "likes": 9,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 64,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-25T11:32:47Z",
     "platform": "TikTok",
     "title": "Domingo plonge du toit",
-    "views": 678,
+    "duration": 25,
+    "type": "vidéo",
+    "views": 679,
     "likes": 19,
     "comments": 0,
     "shares": 0,
     "saves": 1,
     "watch": 9.6,
-    "duration": 25,
-    "completion": 0.0829,
-    "type": "vidéo"
+    "completion": 0.0828
    },
    {
-    "date": "2026-11-24T21:10:00Z",
+    "date": "2026-11-24T21:10:03Z",
     "platform": "YouTube",
     "title": "Squeezie fait tomber une voiture",
+    "duration": 18,
+    "type": "vidéo",
     "views": 1233,
     "likes": 10,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 18,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-24T20:11:16Z",
     "platform": "TikTok",
     "title": "Chowh1 chasse un T-Rex à moto",
-    "views": 1379,
-    "likes": 9,
+    "duration": 64,
+    "type": "vidéo",
+    "views": 1560,
+    "likes": 10,
     "comments": 2,
     "shares": 2,
     "saves": 2,
-    "watch": 13.2,
-    "duration": 64,
-    "completion": 0.0268,
-    "type": "vidéo"
+    "watch": 12.9,
+    "completion": 0.0268
    },
    {
     "date": "2026-11-24T15:31:45Z",
     "platform": "TikTok",
     "title": "Squeezie fait tomber une voiture",
-    "views": 202,
+    "duration": 18,
+    "type": "vidéo",
+    "views": 203,
     "likes": 16,
     "comments": 0,
     "shares": 0,
     "saves": 1,
-    "watch": 9.5,
-    "duration": 18,
-    "completion": 0.2294,
-    "type": "vidéo"
+    "watch": 9.4,
+    "completion": 0.2284
    },
    {
-    "date": "2026-11-24T15:31:00Z",
+    "date": "2026-11-24T15:31:13Z",
     "platform": "YouTube",
     "title": "Domingo rate son braquage",
+    "duration": 65,
+    "type": "vidéo",
     "views": 601,
     "likes": 9,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 65,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-24T12:30:11Z",
     "platform": "TikTok",
     "title": "Michou, stunt sur l'autoroute",
-    "views": 225,
-    "likes": 18,
+    "duration": 19,
+    "type": "vidéo",
+    "views": 227,
+    "likes": 19,
     "comments": 0,
     "shares": 1,
     "saves": 0,
     "watch": 9.6,
-    "duration": 19,
-    "completion": 0.1944,
-    "type": "vidéo"
+    "completion": 0.1922
    },
    {
-    "date": "2026-11-23T20:50:00Z",
+    "date": "2026-11-23T20:50:07Z",
     "platform": "YouTube",
     "title": "Squeezie, mauvais criminel",
+    "duration": 23,
+    "type": "vidéo",
     "views": 1200,
     "likes": 14,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 23,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-23T19:49:56Z",
     "platform": "TikTok",
     "title": "Domingo rate son braquage",
+    "duration": 65,
+    "type": "vidéo",
     "views": 224,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 6.9,
-    "duration": 65,
-    "completion": 0,
-    "type": "vidéo"
+    "completion": 0
    },
    {
     "date": "2026-11-23T15:33:33Z",
     "platform": "TikTok",
     "title": "Gotaga et le bébé de Lucia",
-    "views": 220,
-    "likes": 20,
+    "duration": 24,
+    "type": "vidéo",
+    "views": 222,
+    "likes": 22,
     "comments": 0,
     "shares": 0,
-    "saves": 0,
-    "watch": 8.3,
-    "duration": 24,
-    "completion": 0.1339,
-    "type": "vidéo"
+    "saves": 1,
+    "watch": 8.4,
+    "completion": 0.1364
    },
    {
-    "date": "2026-11-23T15:03:00Z",
+    "date": "2026-11-23T15:03:22Z",
     "platform": "YouTube",
     "title": "Kameto braqué",
+    "duration": 93,
+    "type": "vidéo",
     "views": 517,
     "likes": 5,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 93,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-23T10:26:33Z",
     "platform": "TikTok",
     "title": "Squeezie, pas un mauvais criminel",
+    "duration": 23,
+    "type": "vidéo",
     "views": 220,
     "likes": 17,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 7.1,
-    "duration": 22,
-    "completion": 0.0975,
-    "type": "vidéo"
+    "completion": 0.0975
    },
    {
-    "date": "2026-11-22T20:25:00Z",
+    "date": "2026-11-22T20:25:02Z",
     "platform": "YouTube",
     "title": "Squeezie découvre GTA 6",
+    "duration": 66,
+    "type": "vidéo",
     "views": 1188,
     "likes": 13,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 66,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-22T19:54:43Z",
     "platform": "TikTok",
     "title": "Michou, Lucia et l'Urus dorée",
+    "duration": 85,
+    "type": "vidéo",
     "views": 780,
     "likes": 38,
     "comments": 0,
     "shares": 3,
     "saves": 3,
     "watch": 15.1,
-    "duration": 85,
-    "completion": 0.0024,
-    "type": "vidéo"
+    "completion": 0.0024
    },
    {
     "date": "2026-11-22T15:57:32Z",
     "platform": "TikTok",
     "title": "Kai Cenat, 6 étoiles en 20 s",
-    "views": 236,
+    "duration": 21,
+    "type": "vidéo",
+    "views": 237,
     "likes": 5,
     "comments": 0,
     "shares": 0,
     "saves": 1,
     "watch": 10.2,
-    "duration": 20,
-    "completion": 0.2348,
-    "type": "vidéo"
+    "completion": 0.2339
    },
    {
-    "date": "2026-11-22T14:35:00Z",
+    "date": "2026-11-22T14:35:05Z",
     "platform": "YouTube",
     "title": "Kai Cenat : 6 étoiles",
+    "duration": 21,
+    "type": "vidéo",
     "views": 1238,
     "likes": 8,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 21,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-22T10:43:09Z",
     "platform": "TikTok",
     "title": "Kameto se fait braquer",
+    "duration": 93,
+    "type": "vidéo",
     "views": 238,
     "likes": 8,
     "comments": 0,
     "shares": 1,
     "saves": 0,
     "watch": 13.5,
-    "duration": 93,
-    "completion": 0.0039,
-    "type": "vidéo"
+    "completion": 0.0039
    },
    {
     "date": "2026-11-21T20:32:06Z",
     "platform": "TikTok",
     "title": "Anyme découvre les cinématiques",
+    "duration": 71,
+    "type": "vidéo",
     "views": 270,
     "likes": 7,
     "comments": 0,
     "shares": 0,
     "saves": 1,
     "watch": 7.3,
-    "duration": 71,
-    "completion": 0.0033,
-    "type": "vidéo"
+    "completion": 0.0033
    },
    {
-    "date": "2026-11-21T20:01:00Z",
+    "date": "2026-11-21T20:01:12Z",
     "platform": "YouTube",
     "title": "Gotaga, courses et galères",
+    "duration": 79,
+    "type": "vidéo",
     "views": 1167,
     "likes": 15,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 79,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-21T15:28:15Z",
     "platform": "TikTok",
     "title": "Kai Cenat découvre GTA 6",
-    "views": 178,
+    "duration": 99,
+    "type": "vidéo",
+    "views": 183,
     "likes": 11,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 6.3,
-    "duration": 99,
-    "completion": 0.0047,
-    "type": "vidéo"
+    "watch": 6.2,
+    "completion": 0.0047
    },
    {
-    "date": "2026-11-21T14:10:00Z",
+    "date": "2026-11-21T14:10:05Z",
     "platform": "YouTube",
     "title": "Bienvenue à Vice City",
+    "duration": 64,
+    "type": "vidéo",
     "views": 394,
     "likes": 5,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 64,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-21T11:37:22Z",
     "platform": "TikTok",
     "title": "Gotaga, course à 2 500 $",
+    "duration": 79,
+    "type": "vidéo",
     "views": 192,
     "likes": 7,
     "comments": 0,
     "shares": 1,
     "saves": 0,
     "watch": 14.4,
-    "duration": 79,
-    "completion": 0,
-    "type": "vidéo"
+    "completion": 0
    },
    {
-    "date": "2026-11-20T19:20:00Z",
+    "date": "2026-11-20T19:20:03Z",
     "platform": "YouTube",
     "title": "ZeratoR et le yéti",
+    "duration": 63,
+    "type": "vidéo",
     "views": 1246,
     "likes": 10,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 63,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-20T18:06:30Z",
     "platform": "TikTok",
     "title": "Domingo et le requin",
+    "duration": 69,
+    "type": "vidéo",
     "views": 299,
     "likes": 7,
     "comments": 0,
     "shares": 0,
     "saves": 1,
     "watch": 6.7,
-    "duration": 69,
-    "completion": 0.0029,
-    "type": "vidéo"
+    "completion": 0.0029
    },
    {
     "date": "2026-11-20T13:55:20Z",
     "platform": "TikTok",
     "title": "Vice City 2002 contre GTA 6",
+    "duration": 27,
+    "type": "vidéo",
     "views": 225,
     "likes": 17,
     "comments": 0,
     "shares": 0,
     "saves": 2,
     "watch": 5.0,
-    "duration": 27,
-    "completion": 0.028,
-    "type": "vidéo"
+    "completion": 0.028
    },
    {
-    "date": "2026-11-20T13:30:00Z",
+    "date": "2026-11-20T13:30:41Z",
     "platform": "YouTube",
     "title": "Vice City 2002 contre GTA 6",
+    "duration": 27,
+    "type": "vidéo",
     "views": 1194,
     "likes": 12,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 27,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-20T11:13:49Z",
     "platform": "TikTok",
     "title": "ZeratoR et le yéti",
+    "duration": 63,
+    "type": "vidéo",
     "views": 233,
     "likes": 9,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 7.4,
-    "duration": 63,
-    "completion": 0,
-    "type": "vidéo"
+    "completion": 0
    },
    {
     "date": "2026-11-19T19:19:40Z",
     "platform": "TikTok",
     "title": "Michou lance GTA 6",
-    "views": 313,
+    "duration": 83,
+    "type": "vidéo",
+    "views": 314,
     "likes": 24,
     "comments": 0,
     "shares": 1,
     "saves": 4,
-    "watch": 6.3,
-    "duration": 83,
-    "completion": 0.0028,
-    "type": "vidéo"
+    "watch": 5.4,
+    "completion": 0.0028
    },
    {
-    "date": "2026-11-19T19:02:00Z",
+    "date": "2026-11-19T19:02:01Z",
     "platform": "YouTube",
     "title": "Michou découvre GTA 6",
-    "views": 1229,
+    "duration": 83,
+    "type": "vidéo",
+    "views": 1230,
     "likes": 29,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 83,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
-    "date": "2026-11-19T13:02:00Z",
+    "date": "2026-11-19T13:02:55Z",
     "platform": "YouTube",
     "title": "Quiz vrai ou faux",
+    "duration": 23,
+    "type": "vidéo",
     "views": 1108,
     "likes": 6,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 23,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-19T12:02:32Z",
     "platform": "TikTok",
     "title": "Quiz vrai ou faux sortie",
+    "duration": 23,
+    "type": "vidéo",
     "views": 17,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 3.5,
-    "duration": 23,
-    "completion": 0,
-    "type": "vidéo"
+    "watch": 2.2,
+    "completion": 0
    },
    {
     "date": "2026-11-19T07:02:01Z",
     "platform": "TikTok",
     "title": "Squeezie découvre GTA 6",
+    "duration": 66,
+    "type": "vidéo",
     "views": 283,
     "likes": 19,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": 9.5,
-    "duration": 66,
-    "completion": 0.0087,
-    "type": "vidéo"
+    "watch": 7.8,
+    "completion": 0.0087
    },
    {
     "date": "2026-11-18T20:02:09Z",
     "platform": "TikTok",
     "title": "J-1",
-    "views": 236,
+    "duration": 70,
+    "type": "vidéo",
+    "views": 239,
     "likes": 26,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 2.4,
-    "duration": 70,
-    "completion": 0,
-    "type": "vidéo"
+    "watch": 2.1,
+    "completion": 0
    },
    {
-    "date": "2026-11-18T18:04:00Z",
+    "date": "2026-11-18T18:04:18Z",
     "platform": "YouTube",
     "title": "Dernière nuit avant GTA 6",
+    "duration": 70,
+    "type": "vidéo",
     "views": 61,
     "likes": 2,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 70,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
-    "date": "2026-11-18T13:02:00Z",
+    "date": "2026-11-18T13:02:39Z",
     "platform": "YouTube",
     "title": "Guide de sortie",
+    "duration": 24,
+    "type": "vidéo",
     "views": 510,
     "likes": 5,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 24,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-18T12:03:11Z",
     "platform": "TikTok",
     "title": "GTA 6 sort cette nuit",
+    "duration": 24,
+    "type": "vidéo",
     "views": 931,
     "likes": 49,
     "comments": 0,
     "shares": 2,
     "saves": 1,
-    "watch": 3.8,
-    "duration": 24,
-    "completion": 0.0201,
-    "type": "vidéo"
+    "watch": 3.5,
+    "completion": 0.02
    },
    {
     "date": "2026-11-17T18:04:00Z",
     "platform": "YouTube",
     "title": "Plus que 48 h",
+    "duration": 64,
+    "type": "vidéo",
     "views": 151,
     "likes": 6,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 64,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    },
    {
     "date": "2026-11-17T16:31:15Z",
     "platform": "TikTok",
     "title": "Vice City en 10 images",
+    "duration": null,
+    "type": "carrousel",
     "views": 8,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 1.5,
-    "duration": null,
-    "completion": 0.0417,
-    "type": "carrousel"
+    "completion": 0.0417
    },
    {
     "date": "2026-11-17T13:38:35Z",
     "platform": "TikTok",
     "title": "J-2 PS5 ou Xbox",
-    "views": 736,
+    "duration": 64,
+    "type": "vidéo",
+    "views": 737,
     "likes": 31,
     "comments": 0,
     "shares": 2,
     "saves": 4,
     "watch": 3.1,
-    "duration": 64,
-    "completion": 0.0026,
-    "type": "vidéo"
+    "completion": 0.0026
    },
    {
-    "date": "2026-11-16T18:02:00Z",
+    "date": "2026-11-16T18:02:16Z",
     "platform": "YouTube",
     "title": "J-3 Vice City",
+    "duration": 64,
+    "type": "vidéo",
     "views": 208,
     "likes": 3,
     "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": 64,
-    "completion": null,
-    "type": "vidéo"
+    "completion": null
    }
   ],
   "followers_history": {
@@ -1091,6 +1162,10 @@
     [
      "2026-11-28",
      62
+    ],
+    [
+     "2026-11-29",
+     61
     ]
    ]
   }
