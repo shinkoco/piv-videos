@@ -794,5 +794,78 @@
    "tiktok_auto_21:00": "6b0d0b096d016b61870a33e6",
    "youtube_19:20": "6b0d0b0accd886702863713f"
   }
+ },
+ {
+  "date": "2026-12-01",
+  "type": "clip_court",
+  "streamer": "Tonton",
+  "file": "clips/2026-12-01/tonton_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "tonton ZanyHappyTarsierStoneLightning (turbo, 0-21s)"
+  ],
+  "pops": [
+   "Mécano en formation 🧰"
+  ],
+  "genre": "reaction",
+  "hashtags": {
+   "tiktok": "#gta6 #tonton #gta6gameplay #reaction #clipsfr",
+   "youtube": "#GTA6 #GTA6Reaction #Tonton"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b0e5b0ab9110ad283505eca",
+   "youtube_02/12_17:30": "6b0e5b1acf30ce2bf042b3c8"
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "type": "clip_court",
+  "streamer": "IShowSpeed",
+  "file": "clips/2026-12-01/speed_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "ishowspeed ObliquePlainInternBleedPurple (code téléphone, 13-33.5s)"
+  ],
+  "pops": [
+   "On y croyait presque 🤞"
+  ],
+  "genre": "drole",
+  "hashtags": {
+   "tiktok": "#gta6 #ishowspeed #gta6gameplay #funnyclips #twitchfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #IShowSpeed"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b0e5b1868b7b13eb0e21f6e",
+   "youtube_19:45": "6b0e5b1a0da1630b29c794ca"
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "type": "clip_long",
+  "streamer": "Hctuan",
+  "file": "clips/2026-12-01/hctuan_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "hctuan AnimatedOptimisticSoymilkTheThing (0.5-24.5s)",
+   "hctuan RepletePopularStapleLitty (18-40s)",
+   "hctuan PlayfulThankfulSamosaBudBlast (3-19.5s)"
+  ],
+  "pops": [
+   "L'amour rend aveugle 🙈",
+   "Le garage dit non merci 🔧"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gta6 #hctuan #gta6gameplay #gtacrash #clipsfr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b0e5b19a02cd6a7933939e9"
+  }
  }
 ]
