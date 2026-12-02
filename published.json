@@ -867,5 +867,77 @@
   "posts": {
    "tiktok_auto_21:00": "6b0e5b19a02cd6a7933939e9"
   }
+ },
+ {
+  "date": "2026-12-02",
+  "type": "clip_court",
+  "streamer": "Altair",
+  "file": "clips/2026-12-02/altair_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "altair FastOptimisticOryxYouWHY (ours géants, cut 7-28.5s)"
+  ],
+  "pops": [
+   "Baignade surprise 🏊"
+  ],
+  "genre": "decouverte",
+  "hashtags": {
+   "tiktok": "#gtavi #altair #gta6gameplay #leonida #vicecity",
+   "youtube": "#GTA6 #ViceCity #Altair"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b0facbd12126b6c4aecf8f8",
+   "youtube_20:15": "6b0faccdf77e1a4f4ab3ed44"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "type": "clip_court",
+  "streamer": "Domingo",
+  "file": "clips/2026-12-02/domingo_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "domingo SuspiciousAntsyKumquatBlargNaut (pont, cut 18.5-39.5s)"
+  ],
+  "pops": [
+   "Pont 1, Domingo 0 😂"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #domingo #gta6fr #gtacrash #clipsfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #Domingo"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b0facbe24f716916cb66936",
+   "youtube_03/12_18:05": "6b0faccd4d8d8b8a7368860d"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "type": "clip_long",
+  "streamer": "Chowh1",
+  "file": "clips/2026-12-02/chowh1_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "chowh1 DelightfulSilkyOilNotLikeThis (moto, 8-60s)",
+   "chowh1 AntediluvianEnthusiasticSnakeDancingBanana (hélico, 0-7.5s)"
+  ],
+  "pops": [
+   "Mission impossible ? 🏍️",
+   "L'hélico a dit non 🚁"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gta6 #chowh1 #gta6gameplay #gtacars #gtapolice"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b0facbe3d58337e6332583e"
+  }
  }
 ]
