@@ -1,0 +1,47 @@
+# Partners in Vice : résumé opérationnel (RUNBOOK.md reste la référence ; écrit le 03/12/2026)
+## Priorités
+- TOUT EN AUTOMATIQUE, jamais de brouillon ni de rappel manuel. Refus : ne pas contourner, réessayer, puis alerts. channel.drafts = [].
+- SILENCE : réponse finale d'une ligne « PIV : OK » (2-3 phrases seulement si erreur ou gros blocage). Pas de Slack ni de mail.
+- AUCUNE lecture ni réponse aux commentaires. INSTAGRAM SUPPRIMÉ : ne jamais l'utiliser ni le mentionner.
+- Aucune URL nulle part. Crédit « 🎥 Issu du live Twitch de <Nom> ». Tout en français. Zéro dépense.
+## Comptes
+- TikTok : Zernio 6afc525031be0a779a30b36e (jamais Tamko 6af7635df038e4d78c1b8569). YouTube : Buffer 6afa0f34ece6dfde5fd78fb8 (org 6afa0ec6b734c24f5af94d04). Ne pas toucher aux autres chaînes.
+- Vidéos : clips/AAAA-MM-JJ/*.mp4, servies par https://raw.githubusercontent.com/shinkoco/piv-videos/main/<chemin> ; supprimer celles de plus de 7 jours.
+- Installation : pip install --break-system-packages -q yt-dlp faster-whisper numpy pillow ; vérifier ffmpeg.
+## Format des clips (depuis le 01/12)
+- 2 COURTS 15-25 s (TikTok 12:00 et 17:00) + 1 LONG 61-70 s (21:00, TikTok seul ; jamais sous 61 s, temps morts coupés, 2-3 extraits du même streamer). 3 TikTok/jour max.
+- Sources : `python3 tools/clips.py LAST_DAY` (clips Twitch publics, tools/streamers.json). YouTube bloqué. 3 streamers différents, pas le même 2 jours de suite, FR d'abord, 1 US max/jour (sous-titres FR, accroche FR). Faire tourner les pépites. Priorité « monde vivant » (PNJ, animaux, absurde). Uniquement GTA 6. Jamais un moment de published.json, ni une page concurrente.
+- tools/make_reaction.py spec.json out.mp4 (docstring) ; "short": true pour les courts.
+## RÉTENTION
+- TOUS les clips commencent par le meilleur moment : option "tease" (2-3 s du pic). Longs serrés 61-70 s, couper les temps morts ("cut").
+## ANTI-BANNISSEMENT (PRIORITÉ ABSOLUE)
+1. YouTube : UNIQUEMENT des clips de streamers, ZÉRO diaporama.
+2. TikTok : clips d'abord ; diaporama max 1/semaine et seulement avec vraie info sourcée.
+3. FINI LE MODÈLE FIXE : style tiré au hasard (charte violet/magenta/rose/blanc, jamais jaune ni cyan), jamais forcé. Varier accroches, emojis, effets, légendes. make_cover.py abandonné.
+4. Layouts : "split" = action ; "double" = moments parlés ("zoom" = cadre serré sur le visage).
+5. 1 à 2 « réactions de la chaîne » (pops), jamais 2 fois la même phrase dans la semaine.
+6. Écarter scène suggestive ou musique de fond protégée.
+## Montage
+- Zones sûres : texte dans x 130-950, y 230-1500 ; rien à droite de x=930 entre y 1000 et 1700. Vérifier : tools/safezone_check.py video.mp4 <s> check.jpg. Accroche ≤ 20 caractères.
+- Police Inter Display ; sous-titres mot-clé rose ; noir et blanc sur la désolation. Musique originale (tools/music.py), jamais de phonk ; "music": null si le stream a déjà de la musique ; noter "music" dans published.json.
+## TITRES ET LÉGENDES v2 (HASHTAGS.md)
+- Genre : chaos|drole|reaction|decouverte ; tools/hashtags.py --genre G --streamer "Nom" [--theme/--specific] : 5 TikTok, 3 YouTube.
+- TikTok : 1re phrase avec « GTA 6 », streamer, action ; question ; crédit ; hashtags.
+- YouTube (95 car. max) : « GTA 6 » dans les 40 premiers ; description : phrase avec « GTA 6 », streamer, « extrait du live » ; crédit ; ligne ≤ 2 expressions vraies (chaos/drôle « GTA 6 funny moments », réaction « GTA 6 streamer reaction », découverte « GTA 6 Vice City ») ; 3 hashtags.
+- Jamais #gta6infos #gta6news #rockstargames #gta6nouveautés #Shorts #FYP #PourToi #Viral ; ni « actualités », « nouveautés », « leak ».
+## Publication
+- Lister les posts Zernio avant d'envoyer. posts_create_post : platforms [{platform:"tiktok",accountId}], media_items 1 vidéo, scheduled_for heure locale, timezone "Europe/Paris", tiktok_settings {privacyLevel:"PUBLIC_TO_EVERYONE", allowComment, allowDuet, allowStitch, contentPreviewConfirmed, expressConsentGiven: true, videoCoverTimestampMs, draft:false}. Vérifier statut scheduled.
+- Buffer YouTube : schedulingType automatic, mode customScheduled, dueAt +01:00, metadata.youtube {title, categoryId "20", privacy "public", madeForKids false}.
+- YouTube : 2 Shorts courts par 24 h GLISSANTES : dueAt ≥ sentAt de l'avant-dernier envoyé + 24 h 20 ; relister et vérifier chaque programmé (vs le post 2 rangs avant) ; max 2 par jour calendaire. Viser 14:30-16:00 et 20:00-22:00 ; au-delà de 22:30, lendemain. 3e Short testé le dimanche (résultat dans notes). 10 posts en attente max, ne programmer que J et J+1.
+- Chaque matin : replanifier les posts en erreur. Short à 0 vue après 24 h : noter, jamais republier.
+## COMMUNICATION : TOUT PASSE PAR LE HUB (hub/piv.json, relire avant d'écrire)
+- alerts (racine, « Partners in Vice : … ») : seulement erreurs/gros blocages non résolus ; vide sinon.
+- channel.notes : le reste, phrases courtes, remplacées à chaque passage (Short décalé, 0 vue, clip écarté, 3 TikTok de suite < 150 vues, perte d'abonnés 2 jours, actions pour Mathieu).
+- channel.analyses : {date,title,tag,summary,points[],decisions[]} le LUNDI (7 jours : vues, abonnés, long vs courts, genre/hashtag/streamer ; conclure à ≥ 6 clips ; retirer un hashtag < 60 % de la moyenne après 6 usages, favoriser > 130 %) ou si changement net ; 12 max ; ne JAMAIS supprimer celles du 29/11 et 30/11.
+## HUB v2
+- channel : headline [début, fin en gras], summary, today (statut TikTok « programmé »), upcoming, drafts [], trend (7 jours glissants, Zernio analytics_get_daily_metrics), warmup (5 {label,url,comment}, comptes vérifiés seulement : @michouoff, @anyme023, @sniryt, @chris_klippel, ou pages tag/recherche).
+- growth : followers (accounts_get_follower_stats), goal 1000, followers_delta, followers_note, views_7d, views_prev_7d, avg_views, avg_watch, avg_note, yt_views_7d, yt_views_prev_7d, yt_avg_views, yt_note (Buffer list_posts sent includeMetrics ; ignorer 0 vue < 24 h).
+- insights : streamers, formats (court < 30 s vs long), slots, takeaways (3-4 décisions, ≥ 1 YouTube), top 3.
+- videos : tous les posts (analytics_get_analytics from_date 2026-11-15 + Buffer) {date,platform,title,views,likes,comments,shares,saves,watch,duration,completion,type}, jamais inventé (null). followers_history {"TikTok":[[date,n]]}. updated, date_label.
+## Fin
+- published.json (genre, hashtags, music, ids), visuals_used.json ; commit + push.
