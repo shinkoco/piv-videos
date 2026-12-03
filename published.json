@@ -939,5 +939,78 @@
   "posts": {
    "tiktok_auto_21:00": "6b0facbe3d58337e6332583e"
   }
+ },
+ {
+  "date": "2026-12-03",
+  "type": "clip_court",
+  "streamer": "Michou",
+  "file": "clips/2026-12-03/michou_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "michou EagerDignifiedTruffleBrainSlug (billard, cut 26.5-47s)"
+  ],
+  "pops": [
+   "Si près, si loin 🤏"
+  ],
+  "genre": "reaction",
+  "hashtags": {
+   "tiktok": "#gta6 #michou #gta6gameplay #streamerreaction #twitchfr",
+   "youtube": "#GTA6 #GTA6Reaction #Michou"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b10fc2f580499d9eb19be4d",
+   "youtube_04/12_18:30": "6b10fc3229c7a3183cd12890"
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "type": "clip_court",
+  "streamer": "Hctuan",
+  "file": "clips/2026-12-03/hctuan_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "hctuan InexpensiveHedonisticKimchiYouDontSay (avion, cut 3-23s)"
+  ],
+  "pops": [
+   "Créneau à revoir 🅿️"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gta6 #hctuan #gta6gameplay #gtacrash #twitchfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #Hctuan"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b10fc30626c15ea56ccc71c",
+   "youtube_20:40": "6b10fc31d3dcc50e951968fe"
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "type": "clip_long",
+  "streamer": "Jiraya",
+  "file": "clips/2026-12-03/jiraya_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "jiraya BombasticPlausibleGoatMoreCowbell (voiture en feu, 1-30s)",
+   "jiraya SavoryColdbloodedWaffleVoHiYo (véhicule abîmé, 0-29s)"
+  ],
+  "pops": [
+   "Écolo mais inflammable 🔋",
+   "Deuxième caisse, même sort ? 👀",
+   "On pousse tous ensemble 💪"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gta6 #jiraya #gta6gameplay #gtacars #twitchfr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b10fc30adf32680e8ef1e43"
+  }
  }
 ]
