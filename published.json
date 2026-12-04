@@ -1012,5 +1012,81 @@
   "posts": {
    "tiktok_auto_21:00": "6b10fc30adf32680e8ef1e43"
   }
+ },
+ {
+  "date": "2026-12-04",
+  "source": "clips Twitch publics",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "streamer": "Antoine Daniel",
+  "file": "clips/2026-12-04/antoine_court.mp4",
+  "clip_ids": [
+   "antoinedaniel SucculentSincereChowderPrimeMe (drone, cut 5-23.5s)"
+  ],
+  "pops": [
+   "Pilote de l'année 🏆",
+   "Retour à la camionnette 🚐"
+  ],
+  "genre": "drole",
+  "hashtags": {
+   "tiktok": "#gtavi #antoinedaniel #gta6gameplay #momentculte #twitchclips",
+   "youtube": "#GTA6 #GTA6FunnyMoments #AntoineDaniel"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b124d2afc086d240f25d25a",
+   "youtube_21:05": "6b124d2cf33bf60cfdaf3169"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "source": "clips Twitch publics",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "streamer": "IShowSpeed",
+  "file": "clips/2026-12-04/speed_court.mp4",
+  "clip_ids": [
+   "ishowspeed SaltyNurturingLemurTheTarFu (alligator, cut 21-43s)"
+  ],
+  "pops": [
+   "Le marais a des dents 🦷",
+   "Respect, le croco 🫡"
+  ],
+  "genre": "decouverte",
+  "hashtags": {
+   "tiktok": "#gtavi #ishowspeed #gta6gameplay #openworld #twitchclips",
+   "youtube": "#GTA6 #ViceCity #IShowSpeed"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b124d2bfc086d240f25d261",
+   "youtube_05/12_18:55": "6b124d2da18c5738a0189dca"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "source": "clips Twitch publics",
+  "music": null,
+  "layout": "split",
+  "type": "clip_long",
+  "streamer": "MisterMV",
+  "file": "clips/2026-12-04/mistermv_long.mp4",
+  "clip_ids": [
+   "mistermv MagnificentEvilWolfPipeHype (pick-up, 2-26s)",
+   "mistermv ProductivePiercingBunnyTheRinger (moto, 5-18s)",
+   "mistermv NaiveNeighborlyChickenJebaited (hélico, 8-31s)"
+  ],
+  "pops": [
+   "Les roues vers le ciel 🙃",
+   "Les rails : 2, lui : 0 🛤️",
+   "Là, ça devient sérieux 😬"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #mistermv #gta6gameplay #gtachase #twitchclips"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b124d2c26d491603714f792"
+  }
  }
 ]
