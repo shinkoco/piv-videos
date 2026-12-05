@@ -1,0 +1,4 @@
+# Sources YouTube à télécharger par le Mac (REPLIK-sources.command) → release « sources » de shinkoco/piv-videos
+# Format : id | lien | début | fin   (secondes ; ou « auto | auto » = vidéo entière de 25 min max)
+# Règles : vidéos HORIZONTALES de CRÉATEURS (best-of de streamers, réactions, sessions GTA 6 montées), jamais de médias institutionnels ni de Shorts ;
+# de préférence un EXTRAIT (10 min max) d'après les chapitres, la release est publique. 10 lignes en attente au maximum.
