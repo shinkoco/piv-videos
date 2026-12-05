@@ -1578,6 +1578,22 @@
   ],
   "analyses": [
    {
+    "date": "2026-12-05",
+    "title": "Changement d'angle : séries à rendez-vous",
+    "tag": "Stratégie",
+    "summary": "Constat : 15 vidéos TikTok toutes entre 604 et 689 vues, abonnés bloqués à 61 depuis le 23/11, longs vus en entier à moins de 1 %. Le sujet GTA 6 est porteur, c'est le format qui est banal. On passe à des séries, avec le même style visuel PIV.",
+    "points": [
+     "21:00 : long « Classement de Vice City » (61-70 s), 3 streamers, compte à rebours 3-2-1, n°1 gardé pour la fin, « Ton n°1 ? » et teaser du thème de demain",
+     "12:00 : court « Tribunal de Vice City » : clip coupé avant la fin, « Coupable ou innocent ? », verdict dans les 3 dernières secondes",
+     "17:00 : court standard avec le meilleur moment en ouverture ; « Ce que tu n'as pas vu dans GTA 6 » environ 1 fois par semaine",
+     "Outil de montage : tools/make_classement.py (durée 61-70 s contrôlée automatiquement)"
+    ],
+    "decisions": [
+     "Bilan chaque lundi : comparer classement, tribunal et court standard (vues, fin de visionnage, abonnés gagnés)",
+     "VERDICT FERME le 19/12 : si les abonnés ne bougent pas par rapport aux 61 du 23/11, pilote automatique minimal ou arrêt"
+    ]
+   },
+   {
     "date": "2026-11-30",
     "title": "Monétisation : ce qu'il faut atteindre et où on en est",
     "tag": "Monétisation",
