@@ -8,7 +8,7 @@ im = Image.new("RGBA", (W, H), (27, 10, 60, 255))
 g = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(g).ellipse((240, 620, 840, 1220), fill=(123, 63, 228, 150))
 im.alpha_composite(g.filter(ImageFilter.GaussianBlur(90)))
 d = ImageDraw.Draw(im)
-d.text((540, 900), sys.argv[2], font=ImageFont.truetype(fp, 720), fill="white", anchor="mm")
+d.text((540, 900), sys.argv[2], font=ImageFont.truetype(fp, 720 if len(sys.argv[2]) <= 2 else 170), fill="white", anchor="mm")
 t = sys.argv[3].upper(); size = 64
 while ImageFont.truetype(fp, size).getlength(t) > 800 and size > 30: size -= 2
 d.text((540, 1400), t, font=ImageFont.truetype(fp, size), fill=(255, 61, 168), anchor="mm")
