@@ -16,6 +16,7 @@ spec.json :
   ]
 }
 Repères 1/3 2/3 3/3 calculés sur la durée totale ; outro endcard.py de 3 s ajoutée.
+CLASSEMENT (05/12) : "rank": N (3, 2 ou 1) remplace les repères 1/3 par un tag « #N » pendant tout le clip ; "style"/"layout" peuvent être imposés (même look sur tout le classement). Utilisé par make_classement.py.
 Option par part : "cut": [début, fin] en secondes (les temps des subs/emojis/pops sont alors RELATIFS au début du cut).
 "tease": [a, b] (2-3 s, temps du clip FINAL) = le meilleur moment montré en ouverture, OBLIGATOIRE sur tous les clips.
 CLIP COURT : ajouter "short": true (15-25 s, 1 seule part, pas de repères, pas d'outro, couper juste avant la fin pour la boucle).
@@ -61,13 +62,14 @@ def sub_png(a, pink, b, path):
 
 
 def chap_png(i, path):
-    f = ImageFont.truetype(fp, 40); t = f"{i}/3"; w = int(f.getlength(t)) + 36
+    f = ImageFont.truetype(fp, 40); t = f"{i}/3" if isinstance(i, int) else i; w = int(f.getlength(t)) + 36
     im = Image.new("RGBA", (w, 64), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([0, 0, w - 1, 63], 14, fill=ST["tag"]); d.text((18, 8), t, font=f, fill="white"); im.save(path)
 
 
 hook = f"{tmp}/hook.png"; run(["python3", f"{HERE}/title_png.py", spec["hook"], hook, "800"])
 for i in (1, 2, 3): chap_png(i, f"{tmp}/c{i}.png")
+if spec.get("rank"): chap_png(f"#{spec['rank']}", f"{tmp}/rank.png")  # classement : repère #N visible pendant tout le clip
 x, y, w, h = spec["cam"]
 for k, p in enumerate(spec["parts"]):
     if p.get("cut"):
@@ -80,6 +82,8 @@ for k, p in enumerate(spec["parts"]):
         a, b = total * (c - 1) / 3 - t0, total * c / 3 - t0
         if b > 0 and a < d:
             ins += ["-loop", "1", "-i", f"{tmp}/c{c}.png"]; ov.append(("130:" + ("1300" if LAYOUT == "double" else "800"), max(a, 0), min(b, d)))
+    if spec.get("rank"):
+        ins += ["-loop", "1", "-i", f"{tmp}/rank.png"]; ov.append(("130:" + ("1300" if LAYOUT == "double" else "800"), 0, d))
     for j, (a, b, s1, pk, s2) in enumerate(p.get("subs", [])):
         f = f"{tmp}/s{k}_{j}.png"; sub_png(s1, pk, s2, f); ins += ["-loop", "1", "-i", f]; ov.append(("(W-w)/2:" + ("1380" if LAYOUT == "double" else "660"), a, b))
     for j, (a, b, e) in enumerate(p.get("emojis", [])):
