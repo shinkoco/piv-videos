@@ -1088,5 +1088,87 @@
   "posts": {
    "tiktok_auto_21:00": "6b124d2c26d491603714f792"
   }
+ },
+ {
+  "date": "2026-12-05",
+  "type": "clip_court",
+  "streamer": "Anyme",
+  "file": "clips/2026-12-05/anyme_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "anyme023 ColdbloodedSlipperyPieSquadGoals (parachute, cut 0-19.8s)"
+  ],
+  "pops": [
+   "Atterrissage : 2/10 🌿",
+   "Le public adore 👏"
+  ],
+  "genre": "drole",
+  "hashtags": {
+   "tiktok": "#gta6 #anyme #gta6clips #funnygaming #twitchfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #Anyme"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b139e1b49ae8d6613848c1e",
+   "youtube_21:30": "6b139e1d7dfe7571aa2e9f2e"
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "type": "clip_court",
+  "streamer": "Berlu",
+  "file": "clips/2026-12-05/berlu_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "berlu HotRoundRaisinTheTarFu (éjecté sur le pont, cut 10-30s)"
+  ],
+  "pops": [
+   "Balade tranquille 🌙",
+   "Sans la voiture 🫠",
+   "C'était court 🪦"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #berlu #gta6fr #gtacrash #streamerfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #Berlu"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b139e1bfe86ae8840af00e3",
+   "youtube_06/12_19:20": "6b139e1e791eaf0af2538d89"
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "type": "clip_long",
+  "streamer": "Chowh1",
+  "file": "clips/2026-12-05/chowh1_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "chowh1 RelentlessLuckyWrenShazBotstix (voiture à l'eau, 3-24s)",
+   "chowh1 ProductiveHotBisonLeeroyJenkins (vélo, 1-16s)",
+   "chowh1 MoistAmorphousDuckFreakinStinkin (carrière, 0-22s)"
+  ],
+  "pops": [
+   "Rouge en travers 🚗",
+   "Salto offert 🤸",
+   "Option sous-marin 🐟",
+   "À vélo, prudemment 🚲",
+   "Fin de parcours 💀",
+   "La carrière, tout droit ⛏️",
+   "Pause inventaire 🎒",
+   "Négociation tendue 😬"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gta6 #chowh1 #gta6gameplay #gtacars #twitchclips"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b139e1cfe86ae8840af00eb"
+  }
  }
 ]
