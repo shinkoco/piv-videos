@@ -1170,5 +1170,89 @@
   "posts": {
    "tiktok_auto_21:00": "6b139e1cfe86ae8840af00eb"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "tribunal_long",
+  "serie": "tribunal",
+  "streamer": "Skyrroz + Michou",
+  "file": "clips/2026-12-06/tribunal.mp4",
+  "clip_ids": [
+   "skyrroztv LongFurtiveKoalaTBCheesePull-24XmsTDGsiI (inconnue dans la caisse, 0-22s)",
+   "michou CovertAffluentChickpeaDoritosChip-vbnFFo (accident, 0-20s)"
+  ],
+  "genre": "reaction",
+  "hashtags": {
+   "tiktok": "#gtavi #skyrroztv #gta6gameplay #clipsfr #twitchfr"
+  },
+  "posts": {
+   "tiktok_auto_18:00": "6b14efd29d3e332d6f9ed1a5"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 plantages en véhicule",
+  "streamer": "Altair, Anyme, Kai Cenat",
+  "file": "clips/2026-12-06/classement.mp4",
+  "clip_ids": [
+   "altair VainPleasantBaconFeelsBadMan-QELNFEBb2qL (n°3, 0-19s)",
+   "anyme023 TsundereCrowdedSeahorsePartyTime--jl6jYF (n°2, 1-21s)",
+   "kaicenat GentleCredulousCattleTBTacoRight-0LK0Cvu (n°1, 9-29s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #kaicenat #gta6gameplay #gtacrash #clipsfr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b14efd3841e299154e3865a"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Kai Cenat",
+  "file": "clips/2026-12-06/kai_court.mp4",
+  "clip_ids": [
+   "kaicenat GentleCredulousCattleTBTacoRight (9-29s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6FunnyMoments #KaiCenat"
+  },
+  "posts": {
+   "youtube_06/12_22:00": "6b14efd1917a597feb8e2662"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Skyrroz",
+  "file": "clips/2026-12-06/skyrroz_court.mp4",
+  "clip_ids": [
+   "skyrroztv LongFurtiveKoalaTBCheesePull (8-31s, verdict INNOCENT)"
+  ],
+  "genre": "reaction",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6Reaction #Skyrroz"
+  },
+  "posts": {
+   "youtube_07/12_19:50": "6b14efd21c202fc1dc5737c4"
+  }
  }
 ]

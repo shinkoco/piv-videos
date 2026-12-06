@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05T06:30:00+01:00",
- "date_label": "Samedi 5 décembre",
+ "updated": "2026-12-06T07:25:00+01:00",
+ "date_label": "Dimanche 6 décembre",
  "alerts": [],
  "channel": {
   "name": "Partners in Vice",
   "headline": [
    "Partners in Vice,",
-   "Anyme, Berlu et Chowh1."
+   "Tribunal et Classement."
   ],
-  "summary": "Samedi 05/12 : TikTok Anyme 12:00, Berlu 17:00, Chowh1 (long) 21:00. YouTube : IShowSpeed 18:55, Anyme 21:30 ; Berlu demain 19:20.",
+  "summary": "Dimanche 06/12, première journée en séries : Tribunal de Vice City à 18:00 (Skyrroz, Michou), Classement des 3 plantages en véhicule à 21:00 (Altair, Anyme, Kai Cenat). YouTube : Berlu 19:20 et Kai 22:00 ; Skyrroz demain 19:50.",
   "followers": {
    "label": "Abonnés TikTok",
    "value": 61,
@@ -16,48 +16,38 @@
   },
   "today": [
    {
-    "time": "12:00",
+    "time": "18:00",
     "platform": "TikTok",
-    "title": "Clip court · Anyme en parachute",
+    "title": "Tribunal de Vice City · 2 affaires (Skyrroz, Michou)",
     "status": "programmé (automatique)"
    },
    {
-    "time": "17:00",
-    "platform": "TikTok",
-    "title": "Clip court · Berlu éjecté sur le pont",
-    "status": "programmé (automatique)"
-   },
-   {
-    "time": "18:55",
+    "time": "19:20",
     "platform": "YouTube",
-    "title": "Clip court · IShowSpeed",
+    "title": "Clip court · Berlu",
     "status": "programmé"
    },
    {
     "time": "21:00",
     "platform": "TikTok",
-    "title": "Clip long · La poisse de Chowh1",
+    "title": "Classement de Vice City · les 3 plantages en véhicule",
     "status": "programmé (automatique)"
    },
    {
-    "time": "21:30",
+    "time": "22:00",
     "platform": "YouTube",
-    "title": "Clip court · Anyme",
+    "title": "Clip court · Kai Cenat (n°1 du classement)",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "day": "Dimanche 06/12",
-    "text": "Berlu en Short à 19:20 ; test d'un 3e Short ; 3 nouveaux clips TikTok"
-   },
-   {
     "day": "Lundi 07/12",
-    "text": "Bilan du format et premiers résultats des hashtags"
+    "text": "Tribunal 18:00, Classement 21:00 ; Short Skyrroz à 19:50 ; bilan hebdo dans ANALYSES"
    },
    {
     "day": "Mardi 08/12",
-    "text": "2 courts et 1 long, nouveaux streamers"
+    "text": "Tribunal et Classement, nouveaux streamers et nouveau thème"
    }
   ],
   "trend": {
@@ -1567,14 +1557,18 @@
     [
      "2026-12-04",
      61
+    ],
+    [
+     "2026-12-05",
+     61
     ]
    ]
   },
   "notes": [
-   "Anyme sort en Short ce soir à 21:30, Berlu demain à 19:20 (règle des 2 Shorts par 24 h).",
-   "Aucun Short à 0 vue après 24 h.",
-   "Gros mots possibles dans les voix et les dialogues du jeu ; logos de sponsors visibles sur le live de Chowh1.",
-   "Dans le long de Chowh1, la scène de la carrière montre une bagarre avec un personnage du jeu."
+   "Séries du jour : Tribunal (Skyrroz : inconnue dans sa voiture, Michou : accident avec Lucia) et Classement « Les 3 plantages en véhicule » (n°3 Altair, n°2 Anyme, n°1 Kai Cenat, seul US du jour).",
+   "Sources YouTube : release « sources » vide, aucune source reçue ; todo.txt vide, la recherche de sources n'a pas été faite aujourd'hui (on continue avec Twitch).",
+   "YouTube : Short Skyrroz décalé à demain 19:50 par la règle des 24 h glissantes (max 2 par jour). Test du 3e Short non retenté : échec constaté les 22/11 et 29/11 (maximum 2 par jour).",
+   "Gros mots possibles dans les voix (Michou, Skyrroz, Altair) ; le tribunal peut sonner un peu sec : surveiller la fin de visionnage."
   ],
   "analyses": [
    {
