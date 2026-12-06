@@ -37,6 +37,7 @@ STYLES = [  # charte v2 uniquement : #1B0A3C #7B3FE4 #E52E9E #FF3DA8 + blanc (22
 ST = STYLES[spec["style"]] if "style" in spec else random.choice(STYLES)
 LAYOUT = spec.get("layout") or random.choice(["split", "split", "double"])
 if LAYOUT == "double": ST = dict(ST, hook_y=640)
+else: ST = dict(ST, hook_y=790)  # 06/12 (Mathieu) : en split, l'accroche va au milieu (haut de la zone jeu), jamais sur la tête du streamer
 os.environ["PIV_BUBBLE"] = json.dumps(ST["bubble"]); os.environ["PIV_GRAD"] = json.dumps(ST["grad"])
 tmp = tempfile.mkdtemp()
 fp = subprocess.run(["fc-match", "-f", "%{file}", "Inter:bold"], capture_output=True, text=True).stdout
@@ -81,9 +82,9 @@ for k, p in enumerate(spec["parts"]):
     for c in (() if spec.get("short") else (1, 2, 3)):
         a, b = total * (c - 1) / 3 - t0, total * c / 3 - t0
         if b > 0 and a < d:
-            ins += ["-loop", "1", "-i", f"{tmp}/c{c}.png"]; ov.append(("130:" + ("1300" if LAYOUT == "double" else "800"), max(a, 0), min(b, d)))
+            ins += ["-loop", "1", "-i", f"{tmp}/c{c}.png"]; ov.append(("130:" + ("1300" if LAYOUT == "double" else "1080"), max(a, 0), min(b, d)))
     if spec.get("rank"):
-        ins += ["-loop", "1", "-i", f"{tmp}/rank.png"]; ov.append(("130:" + ("1300" if LAYOUT == "double" else "800"), 0, d))
+        ins += ["-loop", "1", "-i", f"{tmp}/rank.png"]; ov.append(("130:" + ("1300" if LAYOUT == "double" else "1080"), 0, d))
     for j, (a, b, s1, pk, s2) in enumerate(p.get("subs", [])):
         f = f"{tmp}/s{k}_{j}.png"; sub_png(s1, pk, s2, f); ins += ["-loop", "1", "-i", f]; ov.append(("(W-w)/2:" + ("1380" if LAYOUT == "double" else "660"), a, b))
     for j, (a, b, e) in enumerate(p.get("emojis", [])):
