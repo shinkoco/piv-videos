@@ -2,3 +2,7 @@
 # Format : id | lien | début | fin   (secondes ; ou « auto | auto » = vidéo entière de 25 min max)
 # Règles : vidéos HORIZONTALES de CRÉATEURS (best-of de streamers, réactions, sessions GTA 6 montées), jamais de médias institutionnels ni de Shorts ;
 # de préférence un EXTRAIT (10 min max) d'après les chapitres, la release est publique. 10 lignes en attente au maximum.
+yiUcnQKe4Cs | https://www.youtube.com/watch?v=yiUcnQKe4Cs | 0 | 600
+sQ-C42FZ3Sk | https://www.youtube.com/watch?v=sQ-C42FZ3Sk | 0 | 600
+gYQmnwxaKp4 | https://www.youtube.com/watch?v=gYQmnwxaKp4 | 0 | 600
+HbcLlcUz0TU | https://www.youtube.com/watch?v=HbcLlcUz0TU | 0 | 600
