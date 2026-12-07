@@ -1,5 +1,6 @@
 # Partners in Vice : résumé opérationnel (RUNBOOK.md reste la référence ; réécrit le 06/12/2026)
 ## Priorités
+- ACCROCHE (06/12) : la bulle d'accroche ne couvre jamais la tête du streamer (split : au milieu y=790), réglé dans make_reaction.py, ne pas forcer "hook_y". Cam = crop au ratio ~1,42 (vérifier sur image).
 - TOUT EN AUTOMATIQUE, jamais de brouillon ni de rappel manuel. Refus : ne pas contourner, réessayer, puis alerts. channel.drafts = [].
 - SILENCE : réponse finale d'une ligne « PIV : OK » (2-3 phrases seulement si erreur ou gros blocage). Pas de Slack ni de mail.
 - AUCUNE lecture ni réponse aux commentaires. INSTAGRAM SUPPRIMÉ : ne jamais l'utiliser ni le mentionner.
