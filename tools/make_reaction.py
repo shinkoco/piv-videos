@@ -56,9 +56,9 @@ def sub_png(a, pink, b, path):
         if w <= 800 or size <= 30: break
         size -= 2
     im = Image.new("RGBA", (int(w), 84), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.rounded_rectangle([0, 0, im.width - 1, 83], 18, fill=(0, 0, 0, 190)); x = 28
+    d.rounded_rectangle([0, 0, im.width - 1, 83], 18, fill=(255, 255, 255, 245)); x = 28  # 07/12 : encart blanc façon TELLR
     for t, p in parts:
-        d.text((x, 14), t, font=f, fill=ST["pink"] if p else (255, 255, 255)); x += f.getlength(t)
+        d.text((x, 14), t, font=f, fill=(123, 63, 228) if p else (20, 12, 30)); x += f.getlength(t)
     im.save(path)
 
 
@@ -68,7 +68,26 @@ def chap_png(i, path):
     d.rounded_rectangle([0, 0, w - 1, 63], 14, fill=ST["tag"]); d.text((18, 8), t, font=f, fill="white"); im.save(path)
 
 
-hook = f"{tmp}/hook.png"; run(["python3", f"{HERE}/title_png.py", spec["hook"], hook, "800"])
+def card_png(label, title, color, path):
+    """07/12 (option A validée par Mathieu) : carte pleine alignée à gauche, étiquette de série en petit au-dessus du titre."""
+    import re
+    title = re.sub(r"[\U00010000-\U0010FFFF\u2600-\u27BF\uFE0F]", "", title).strip()
+    fl = ImageFont.truetype(fpb, 34); ft = ImageFont.truetype(fpk, 74); W = 820
+    tmpd = ImageDraw.Draw(Image.new("RGBA", (1, 1))); lines, cur = [], ""
+    for w in title.split():
+        t = (cur + " " + w).strip()
+        if tmpd.textlength(t, font=ft) <= W - 80: cur = t
+        else: lines.append(cur); cur = w
+    lines.append(cur); h = 82 + len(lines) * 84 + 18
+    im = Image.new("RGBA", (W, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, W - 1, h - 1], 28, fill=tuple(color) + (255,))
+    d.text((40, 26), label.upper(), font=fl, fill=(255, 255, 255, 215))
+    for i, l in enumerate(lines): d.text((40, 70 + i * 84), l, font=ft, fill="white")
+    im.save(path)
+fpb = subprocess.run(["fc-match", "-f", "%{file}", "Inter Display:bold"], capture_output=True, text=True).stdout
+fpk = subprocess.run(["fc-match", "-f", "%{file}", "Inter Display:black"], capture_output=True, text=True).stdout
+SERIE = {"classement": (123, 63, 228), "tribunal": (229, 46, 158)}
+hook = f"{tmp}/hook.png"; card_png(spec.get("label") or "GTA 6 · " + spec.get("streamer", "Vice City"), spec["hook"], SERIE.get(spec.get("serie"), (123, 63, 228)), hook)
 for i in (1, 2, 3): chap_png(i, f"{tmp}/c{i}.png")
 if spec.get("rank"): chap_png(f"#{spec['rank']}", f"{tmp}/rank.png")  # classement : repère #N visible pendant tout le clip
 x, y, w, h = spec["cam"]
@@ -79,12 +98,10 @@ for k, p in enumerate(spec["parts"]):
 total = sum(dur(p["src"]) for p in spec["parts"]); t0 = 0; pieces = []
 for k, p in enumerate(spec["parts"]):
     d = dur(p["src"]); ins = ["-i", p["src"], "-loop", "1", "-i", hook]; ov = []
-    for c in (() if spec.get("short") else (1, 2, 3)):
+    for c in ():  # 07/12 : repères 1/3 supprimés (étiquette de série)
         a, b = total * (c - 1) / 3 - t0, total * c / 3 - t0
         if b > 0 and a < d:
             ins += ["-loop", "1", "-i", f"{tmp}/c{c}.png"]; ov.append(("130:" + ("1300" if LAYOUT == "double" else "1080"), max(a, 0), min(b, d)))
-    if spec.get("rank"):
-        ins += ["-loop", "1", "-i", f"{tmp}/rank.png"]; ov.append(("130:" + ("1300" if LAYOUT == "double" else "1080"), 0, d))
     for j, (a, b, s1, pk, s2) in enumerate(p.get("subs", [])):
         f = f"{tmp}/s{k}_{j}.png"; sub_png(s1, pk, s2, f); ins += ["-loop", "1", "-i", f]; ov.append(("(W-w)/2:" + ("1380" if LAYOUT == "double" else "660"), a, b))
     for j, (a, b, e) in enumerate(p.get("emojis", [])):
@@ -101,7 +118,7 @@ for k, p in enumerate(spec["parts"]):
               f"color=c={ST["line"]}:s=1080x6:d={d + 1}[line];[cam][line][game]vstack=3,fps=30,format=yuv420p,setsar=1[v0];")
     bw = "+".join(f"between(t,{a},{b})" for a, b in p.get("bw", []))
     fc += f"[v0]hue=s=0:enable='{bw}'[v1];" if bw else "[v0]null[v1];"
-    fc += f"[v1][1:v]overlay=(W-w)/2:{ST['hook_y']}:shortest=1[v2];"; last = "v2"
+    fc += f"[v1][1:v]overlay=130:{ST['hook_y']}:shortest=1[v2];"; last = "v2"
     for n, (pos, a, b) in enumerate(ov):
         fc += f"[{last}][{n + 2}:v]overlay={pos}:enable='between(t,{a:.2f},{b:.2f})'[o{n}];"; last = f"o{n}"
     part = f"{tmp}/part{k}.mp4"; pieces.append(part)

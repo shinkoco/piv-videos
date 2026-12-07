@@ -24,7 +24,7 @@ def card(png, secs, dest):
 pieces = []
 for k, it in enumerate(spec["items"]):
     c = f"{tmp}/card{k}.png"; run(["python3", f"{HERE}/rankcard.py", c, str(it["rank"]), spec["theme"]]); cv = f"{tmp}/card{k}.mp4"; card(c, 1, cv); pieces.append(cv)
-    s = dict(it, short=True, style=style, layout=layout); s.pop("tease", None)
+    s = dict(it, short=True, style=style, layout=layout, serie="classement", label=f"Classement · N°{it['rank']}"); s.pop("tease", None)
     sp = f"{tmp}/item{k}.json"; json.dump(s, open(sp, "w")); iv = f"{tmp}/item{k}.mp4"
     run(["python3", f"{HERE}/make_reaction.py", sp, iv]); pieces.append(iv)
 e = f"{tmp}/end.png"; run(["python3", f"{HERE}/endcard.py", e, "TON N°1 ?", spec.get("next") or "Abonne-toi pour la suite"]); ev = f"{tmp}/end.mp4"; card(e, 3, ev); pieces.append(ev)

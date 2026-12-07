@@ -31,8 +31,8 @@ def rcard(name, big, label):
 A = spec["affaires"]; pieces = []; ends = []
 for k, a in enumerate(A, 1):
     pieces.append(rcard(f"card{k}", str(k), "AFFAIRE"))
-    pieces.append(item(f"aff{k}", {"hook": a["hook"], "cam": a["cam"], "parts": [{"src": a["src"], "cut": a["cut"], "subs": a.get("subs", []), "emojis": a.get("emojis", []), "pops": a.get("pops", [])}]}))
-    ends.append(item(f"ver{k}", {"hook": f"VERDICT · AFFAIRE {k}", "cam": a["cam"], "parts": [{"src": a["src"], "cut": a["verdict_cut"], "pops": [[0.3, min(3.5, a["verdict_cut"][1] - a["verdict_cut"][0] - 0.2), a["verdict"]]]}]}))
+    pieces.append(item(f"aff{k}", {"serie": "tribunal", "label": f"Tribunal · Affaire {k}", "hook": a["hook"], "cam": a["cam"], "parts": [{"src": a["src"], "cut": a["cut"], "subs": a.get("subs", []), "emojis": a.get("emojis", []), "pops": a.get("pops", [])}]}))
+    ends.append(item(f"ver{k}", {"serie": "tribunal", "label": f"Tribunal · Verdict {k}", "hook": a["verdict"], "cam": a["cam"], "parts": [{"src": a["src"], "cut": a["verdict_cut"], "pops": []}]}))
 pieces.append(rcard("cardv", "VERDICTS", "LE TRIBUNAL A TRANCHÉ")); pieces += ends
 e = f"{tmp}/end.png"; run(["python3", f"{HERE}/endcard.py", e, "TON VERDICT ?", spec.get("next") or "Abonne-toi pour la suite"]); ev = f"{tmp}/end.mp4"; card(e, 3, ev); pieces.append(ev)
 n = len(pieces)
