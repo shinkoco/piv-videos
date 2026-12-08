@@ -1,1336 +1,1422 @@
 [
-  {
-    "date": "2026-11-19",
-    "type": "carrousel_diaporama",
-    "theme": "vrai_ou_faux",
-    "file": "clips/2026-11-19/vf1.mp4",
-    "music": "heist",
-    "bpm": 108,
-    "posts": {
-      "instagram_10:00": "6afd3b8abb12698d159e35f6",
-      "tiktok_13:00": "6afd3b74dc591d6dc47080c4",
-      "youtube_14:00": "6afd3b8aaa3b065dd9771e65"
-    }
-  },
-  {
-    "date": "2026-11-19",
-    "type": "video_3e",
-    "theme": "vrai_ou_faux_video",
-    "file": "clips/2026-11-19/vf2.mp4",
-    "music": "outrun",
-    "bpm": 118,
-    "posts": {
-      "youtube_12:00": "6afd3b8b9f3765f6ab35222d",
-      "tiktok_18:00": "6afd3b88dc591d6dc4708128",
-      "instagram_20:00": "6afd3b8c9f3765f6ab3522ad"
-    }
-  },
-  {
-    "date": "2026-11-19",
-    "type": "clip_A",
-    "streamer": "Squeezie",
-    "source": "clips Twitch publics",
-    "file": "clips/2026-11-19/squeezie1.mp4",
-    "music": "sunset",
-    "bpm": 104,
-    "seed": 202611191,
-    "hashtags": {
-      "tiktok": "#gta6 #gta6gameplay #gta6ps5 #gta6fr #gamingfr",
-      "instagram": "#gtavi #gta6gameplay #gaming #gta6français #jeuxvidéo",
-      "youtube": "#grandtheftauto6 #gta6ps5 #gta6gameplay #gta6nouveautés #ps5"
-    },
-    "posts": {
-      "tiktok_08:00": "6afe8deae169c9010f3ce867",
-      "instagram_12:30": "6afe8deb59eff0b616e36f69",
-      "youtube_16:00": "6afe8dec3802f5b9fc6ed71f"
-    }
-  },
-  {
-    "date": "2026-11-19",
-    "type": "clip_B",
-    "streamer": "Michou",
-    "source": "clips Twitch publics",
-    "file": "clips/2026-11-19/michou1.mp4",
-    "music": "drive",
-    "bpm": 140,
-    "seed": 202611192,
-    "hashtags": {
-      "tiktok": "#grandtheftauto6 #gta6gameplay #gta6map #gta6fr #jeuxvidéo",
-      "instagram": "#gta6 #vicecity #gta6lucia #gta6infos #jeuxvideofr",
-      "youtube": "#gtavi #gta6vicecity #gta6online #gta6français #xboxseriesx"
-    },
-    "posts": {
-      "instagram_18:00": "6afe8dfe46636f319e8efacf",
-      "youtube_19:00": "6afe8dff3802f5b9fc6ee3c8",
-      "tiktok_21:00": "6afe8dfc69735d4122853680"
-    }
-  },
-  {
-    "date": "2026-11-20",
-    "type": "carrousel_diaporama",
-    "theme": "nostalgie_vice_city",
-    "file": "clips/2026-11-20/nos1.mp4",
-    "music": "miami",
-    "bpm": 92,
-    "seed": 202611201,
-    "posts": {
-      "instagram_10:00": "6afe8dffb16549e9b829b774",
-      "tiktok_13:00": "6afe8dfd69735d4122853686",
-      "youtube_14:00": "6afe8e00749099bdc7135b1c"
-    }
-  },
-  {
-    "date": "2026-11-19",
-    "type": "clip_C",
-    "streamer": "JLTomy + Kameto",
-    "source": "clips Twitch publics",
-    "file": "clips/2026-11-19/c_police.mp4",
-    "music": "tension",
-    "bpm": 88,
-    "seed": 202611193,
-    "hashtags": {
-      "tiktok": "#gtavi #gta6vicecity #gta6online #gta6français #jeuxvideofr"
-    },
-    "posts": {
-      "tiktok_15:00": "6afeca7a6a716a6ea0aac637"
-    }
-  },
-  {
-    "date": "2026-11-19",
-    "type": "clip_D",
-    "streamer": "Domingo",
-    "source": "clips Twitch publics",
-    "file": "clips/2026-11-19/d_domingo.mp4",
-    "music": "funk",
-    "bpm": 112,
-    "seed": 202611194,
-    "hashtags": {
-      "tiktok": "#gta6gameplay #gaming #leonida #gta6nouveautés #ps5"
-    },
-    "posts": {
-      "tiktok_23:00": "6afeca7b6b841cf2f07638af"
-    }
-  },
-  {
-    "date": "2026-11-20",
-    "type": "clip_A",
-    "streamer": "ZeratoR",
-    "source": "clips Twitch publics",
-    "file": "clips/2026-11-20/zerator1.mp4",
-    "music": "sunset",
-    "bpm": 104,
-    "seed": 202611205,
-    "hashtags": {
-      "tiktok": "(brouillon, légende dans hub)",
-      "instagram": "#gtavi #gta6gameplay #leonida #gta6infos #jeuxvidéo",
-      "youtube": "#grandtheftauto6 #gta6gameplay #gaming #gta6fr #ps5"
-    },
-    "posts": {
-      "tiktok_12:00_draft": "6affd7a6be8dc3620f1cfd02",
-      "instagram_12:30": "6affd7d8d5f8acdd0d731472",
-      "youtube_20:00": "6affd7da7b0a126cebad0b8c"
-    }
-  },
-  {
-    "date": "2026-11-20",
-    "type": "clip_B",
-    "streamer": "Domingo",
-    "source": "clips Twitch publics",
-    "file": "clips/2026-11-20/domingo1.mp4",
-    "music": "heist",
-    "bpm": 108,
-    "seed": 202611206,
-    "hashtags": {
-      "tiktok": "(brouillon, légende dans hub)",
-      "instagram": "#gta6 #gta6gameplay #vicecity #gta6français #gamingfr"
-    },
-    "posts": {
-      "tiktok_18:00_draft": "6affd7b78c17de4cc517281d",
-      "instagram_18:00": "6affd7d9738ce4635f8b7505"
-    }
-  },
-  {
-    "date": "2026-11-21",
-    "type": "carrousel_diaporama",
-    "theme": "sondage_jason_lucia",
-    "file": "clips/2026-11-21/sondage.mp4",
-    "music": "outrun",
-    "bpm": 118,
-    "seed": 202611211,
-    "hashtags": {
-      "instagram": "#gta6 #gta6lucia #jasonetlucia #gta6fr #gaming"
-    },
-    "posts": {
-      "instagram_10:00": "6affd7da4c1afd05def46fd9"
-    },
-    "note": "TikTok : brouillon à envoyer le 21/11 au matin ; pas de slot YouTube libre (14:30 vc_welcome, 20:00 clip A)"
-  },
-  {
-    "date": "2026-11-21",
-    "type": "clip_A",
-    "streamer": "Gotaga",
-    "source": "clips Twitch publics (3 clips)",
-    "file": "clips/2026-11-21/gotaga1.mp4",
-    "music": null,
-    "hashtags": {
-      "tiktok": "(brouillon, légende dans hub)",
-      "instagram": "#gta6 #gta6gameplay #gta6fr #gamingfr #jeuxvidéo",
-      "youtube": "#gtavi #gta6gameplay #gta6infos #gaming #gta6online"
-    },
-    "posts": {
-      "tiktok_12:00_draft": "6b0127ea35dff8be330e2669",
-      "instagram_12:30": "6b01282a5e993799d8532189",
-      "youtube_21:00": "6b01282e5102766245f9ca69",
-      "tiktok_18:00_draft_vc_welcome": "6b0127f67697837fa705049b",
-      "tiktok_21:00_draft_sondage": "6b0127f7db2c3bc02d942c0e"
-    },
-    "clip_ids": [
-      "g0 22s",
-      "g3 36s",
-      "g4 17s"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "type": "clip_A",
-    "streamer": "Kameto",
-    "source": "clips Twitch publics (3 clips)",
-    "file": "clips/2026-11-22/kameto1.mp4",
-    "music": null,
-    "hashtags": {
-      "tiktok": "#gta6 #gta6fr #kameto #gamingfr #gta6gameplay",
-      "instagram": "#gta6 #gta6gameplay #gta6fr #gamingfr #jeuxvideofr",
-      "youtube": "#gtavi #gta6gameplay #gta6infos #gaming #gta6nouveautés"
-    },
-    "posts": {
-      "tiktok_12:00_draft(11:15)": "6b027b5eb946361bc3a3ba2b",
-      "instagram_12:30": "6b027b61c72676f5e90574ff",
-      "youtube_23/11_13:30": "6b027b6b846b0ee9076056bf"
-    },
-    "clip_ids": [
-      "kamet0 DeafHappyWasp",
-      "kamet0 CooperativePatientHippo",
-      "kamet0 CallousImpossibleWeasel"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "type": "clip_B",
-    "streamer": "Michou",
-    "source": "clips Twitch publics (2 clips)",
-    "file": "clips/2026-11-22/michou2.mp4",
-    "music": null,
-    "hashtags": {
-      "tiktok": "#gta6 #gtavi #michou #gta6français #jeuxvidéo",
-      "instagram": "#gta6 #vicecity #leonida #gta6français #gamingfr"
-    },
-    "posts": {
-      "tiktok_21:00_draft(20:15)": "6b027b60b946361bc3a3ba34",
-      "instagram_19:00": "6b027b63846b0ee90760551e"
-    },
-    "clip_ids": [
-      "michou GiftedArborealParrot (fight 1)",
-      "michou HotOilyCourgette (urus dorée)"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "type": "clip_court",
-    "streamer": "Kai Cenat",
-    "source": "clip Twitch public",
-    "file": "clips/2026-11-22/kai_short.mp4",
-    "music": null,
-    "hashtags": {
-      "tiktok": "#gta6 #kaicenat #gta6fr #gamingfr #gta6gameplay",
-      "instagram": "#gtavi #kaicenat #gta6gameplay #gta6infos #ps5",
-      "youtube": "#grandtheftauto6 #gta6gameplay #gaming #gta6français #xboxseries"
-    },
-    "posts": {
-      "tiktok_17:00_draft(16:15)": "6b027b5fa479bd0cb8850b28",
-      "instagram_17:30": "6b027b62846b0ee9076054e7",
-      "youtube_12:30": "6b027b64d5eabfb8cc843dc8"
-    }
-  },
-  {
-    "date": "2026-11-23",
-    "type": "clip_court",
-    "streamer": "Squeezie",
-    "source": "clip Twitch public (EsteemedVainCakeDBstyle)",
-    "file": "clips/2026-11-23/squeezie_court.mp4",
-    "music": null,
-    "layout": "double",
-    "hashtags": {
-      "tiktok": "#gta6 #gtavi #squeezie #gta6fr #gamingfr",
-      "instagram": "#gta6 #gta6gameplay #squeezie #gamingfr #jeuxvideofr",
-      "youtube": "#gtavi #gta6gameplay #gaming #gta6nouveautés #ps5"
-    },
-    "posts": {
-      "tiktok_12:00_draft(11:15)": "6b03cc3a90318f5661b1e46b",
-      "instagram_12:30": "6b03cc51d864a01105224e3d",
-      "youtube_21:50": "6b03cc54cc364169c1b1c939"
-    },
-    "clip_ids": [
-      "squeezie EsteemedVainCakeDBstyle (cut 9-29s)"
-    ],
-    "pops": [
-      "Il a pas tort 😂"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "type": "clip_court",
-    "streamer": "Gotaga",
-    "source": "clip Twitch public (SquareCautiousQuailTooSpicy)",
-    "file": "clips/2026-11-23/gotaga_court.mp4",
-    "music": null,
-    "layout": "split",
-    "hashtags": {
-      "tiktok": "#gta6 #gta6gameplay #gotaga #gta6français #jeuxvidéo",
-      "instagram": "#gtavi #vicecity #leonida #gta6français #ps5"
-    },
-    "posts": {
-      "tiktok_17:00_draft(16:15)": "6b03cc3ba4152e96addd6950",
-      "instagram_17:30": "6b03cc52d5eabfb8cc09504a"
-    },
-    "clip_ids": [
-      "gotaga SquareCautiousQuailTooSpicy (cut 0-22s, Lucia et bébé)"
-    ],
-    "pops": [
-      "Gotaga attendri 🥹",
-      "Rockstar a soigné les PNJ 👀"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "type": "clip_long",
-    "streamer": "Domingo",
-    "source": "clips Twitch publics (2 clips, 3 coupes)",
-    "file": "clips/2026-11-23/domingo_long.mp4",
-    "music": null,
-    "layout": "split",
-    "hashtags": {
-      "tiktok": "#gta6 #gtavi #domingo #vicecity #gta6gameplay",
-      "instagram": "#gta6 #gta6français #domingo #xboxseriesx #gta6gameplay",
-      "youtube": "#grandtheftauto6 #gta6gameplay #gta6français #gaming #xboxseries"
-    },
-    "posts": {
-      "tiktok_21:00_draft(20:15)": "6b03cc3b90318f5661b1e47b",
-      "instagram_19:00": "6b03cc53c72676f5e98a24ec",
-      "youtube_24/11_16:30": "6b03cc55d5eabfb8cc0953e2"
-    },
-    "clip_ids": [
-      "domingo StormyToughHamburgerAMPEnergy (braquage, cuts 8-33 et 41.5-54)",
-      "domingo RudeCorrectBubbleteaPJSalt (fusillade, cut 3-24.5)"
-    ],
-    "pops": [
-      "Ça sent la galère 👀",
-      "On aurait fait pareil 😂"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "type": "clip_court",
-    "streamer": "Michou",
-    "source": "clip Twitch public (SleepyMoistSowPRChase, cut 8-24s)",
-    "file": "clips/2026-11-24/michou_court.mp4",
-    "music": null,
-    "layout": "split",
-    "hashtags": {
-      "tiktok": "#gta6 #michou #gta6gameplay #gta6français #jeuxvidéo",
-      "instagram": "#gtavi #michou #gta6gameplay #gta6infos #gamingfr"
-    },
-    "posts": {
-      "tiktok_12:00_draft(11:15)": "6b051e6a71bc9dcc3b50bf98",
-      "instagram_12:30": "6b051e8ff1f04351231fdc98"
-    },
-    "clip_ids": [
-      "michou SleepyMoistSowPRChase (stunt, cut 8-24s)"
-    ],
-    "pops": [
-      "Cascadeur de Vice City"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "type": "clip_court",
-    "streamer": "Squeezie",
-    "source": "clip Twitch public (ThirstyBlazingKiwiAllenHuhu)",
-    "file": "clips/2026-11-24/squeezie_court.mp4",
-    "music": null,
-    "layout": "double",
-    "hashtags": {
-      "tiktok": "#gtavi #squeezie #gta6fr #vicecity #jeuxvideofr",
-      "instagram": "#gta6 #squeezie #gta6fr #vicecity #ps5",
-      "youtube": "#grandtheftauto6 #gta6français #gta6infos #gaming #ps5"
-    },
-    "posts": {
-      "tiktok_17:00_draft(16:15)": "6b051e7071bc9dcc3b50bfc0",
-      "instagram_17:30": "6b051e9031056e7b6e76d9c4",
-      "youtube_24/11_22:10": "6b051e84bc151fa8ad26b786"
-    },
-    "clip_ids": [
-      "squeezie ThirstyBlazingKiwiAllenHuhu (voiture sur toi, cut 15-31s)"
-    ],
-    "pops": [
-      "Quel ami 😂"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "type": "clip_long",
-    "streamer": "Chowh1",
-    "source": "clips Twitch publics (2 clips)",
-    "file": "clips/2026-11-24/chowh1_long.mp4",
-    "music": null,
-    "layout": "split",
-    "hashtags": {
-      "tiktok": "#grandtheftauto6 #gta6gameplay #chowh1 #gta6infos #xboxseriesx",
-      "instagram": "#gta6 #gta6gameplay #chowh1 #leonida #jeuxvideofr",
-      "youtube": "#gtavi #gta6vicecity #gta6gameplay #gta6fr #xboxseries"
-    },
-    "posts": {
-      "tiktok_21:00_draft(20:15)": "6b051e7071bc9dcc3b50bfc7",
-      "instagram_19:00": "6b051e91f1f04351231fdd7d",
-      "youtube_25/11_17:00": "6b051e8531056e7b6e76d46f"
-    },
-    "clip_ids": [
-      "chowh1 PolishedInspiringCurryDuDudu (T-Rex moto, 0-29s)",
-      "chowh1 CoyInnocentFishFUNgineer (flic perdu, 0-29s)"
-    ],
-    "pops": [
-      "Ça sent le drame 😅",
-      "Lundi chaotique"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "music": null,
-    "source": "clip Twitch public",
-    "type": "clip_court",
-    "streamer": "Domingo",
-    "file": "clips/2026-11-25/domingo_court.mp4",
-    "layout": "double",
-    "clip_ids": [
-      "domingo ThankfulElatedFennelAMPTropPunch (plongeon, cut 3-25s)"
-    ],
-    "pops": [
-      "Le saut de l'ange 😇"
-    ],
-    "posts": {
-      "tiktok_12:00_draft(11:15)": "6b066ea78cb13dba041e56ca",
-      "instagram_12:30": "6b066ea19cddd8483aaeb8a7",
-      "youtube_25/11_22:32": "6b066e9f40e1d58d12fda326"
-    }
-  },
-  {
-    "date": "2026-11-25",
-    "music": null,
-    "source": "clip Twitch public",
-    "type": "clip_court",
-    "streamer": "Hctuan",
-    "file": "clips/2026-11-25/hctuan_court.mp4",
-    "layout": "split",
-    "clip_ids": [
-      "hctuan SucculentObliviousJamCharlieBitMe (3 étoiles, cut 12-33s)"
-    ],
-    "pops": [
-      "Planque de luxe 👀"
-    ],
-    "posts": {
-      "tiktok_17:00_draft(16:15)": "6b066eae70dd18b364130aa4",
-      "instagram_17:30": "6b066ea122dfb7833a80853f"
-    }
-  },
-  {
-    "date": "2026-11-25",
-    "music": null,
-    "source": "clips Twitch publics (3 clips)",
-    "type": "clip_long",
-    "streamer": "IShowSpeed",
-    "file": "clips/2026-11-25/speed_long.mp4",
-    "layout": "split",
-    "clip_ids": [
-      "ishowspeed ProtectivePopularDolphinTriHard (salto moto, 7-25s)",
-      "ishowspeed EphemeralHardGoblinCorgiDerp (combat de coqs, 0-29s)",
-      "ishowspeed BoldAgreeableWombatRedCoat (fusillade, 0-13s)"
-    ],
-    "pops": [
-      "Médaille d'or 🥇",
-      "Leonida n'a aucune limite 😅"
-    ],
-    "posts": {
-      "tiktok_21:00_draft(20:15)": "6b066eaf754e3cbf9583aacb",
-      "instagram_19:00": "6b066ea29cddd8483aaeb8e5",
-      "youtube_26/11_17:25": "6b066e9f22dfb7833a808490"
-    }
-  },
-  {
-    "date": "2026-11-26",
-    "type": "clip_court",
-    "music": null,
-    "source": "clip Twitch public",
-    "layout": "split",
-    "streamer": "Nikos",
-    "file": "clips/2026-11-26/nikos_court.mp4",
-    "clip_ids": [
-      "nikos DeterminedTenuousFriesYee (parachute, cut 3-19s)"
-    ],
-    "pops": [
-      "Petit détail oublié 😇"
-    ],
-    "posts": {
-      "tiktok_auto_12:00": "6b07d17da8348c920bfa1e47",
-      "instagram_12:30": "6b07d17e63939e1d007a364f",
-      "youtube_27/11_15:07": "6b07d186aca861248085c362"
-    }
-  },
-  {
-    "date": "2026-11-26",
-    "type": "clip_court",
-    "music": null,
-    "source": "clip Twitch public",
-    "layout": "split",
-    "streamer": "Antoine Daniel",
-    "file": "clips/2026-11-26/antoine_court.mp4",
-    "clip_ids": [
-      "antoinedaniel AbstemiousDreamyNikudonLitty (animaux, cut 0-17s)"
-    ],
-    "pops": [
-      "Le cycliste, lui, moins 😬"
-    ],
-    "posts": {
-      "tiktok_auto_17:00": "6b07d185a8348c920bfa1e65",
-      "instagram_17:30": "6b07d1857cb39d7aa355aec4"
-    }
-  },
-  {
-    "date": "2026-11-26",
-    "type": "republication_tiktok",
-    "streamer": "IShowSpeed",
-    "file": "clips/2026-11-25/speed_long.mp4",
-    "posts": {
-      "tiktok_auto_21:00": "6b07d16b97060fe35f5e0ce3"
-    }
-  },
-  {
-    "date": "2026-11-27",
-    "type": "clip_court",
-    "streamer": "Skyrroz",
-    "file": "clips/2026-11-27/skyrroz_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "skyrroztv ResourcefulSeductiveEelAMPEnergy (plongeon requin, cut 0-13s)"
-    ],
-    "pops": [
-      "Plan sans faille 👌",
-      "Il a rien vu venir 😭"
-    ],
-    "hashtags": {
-      "tiktok": "#gta6 #skyrroz #vicecity #gta6fr #jeuxvideofr",
-      "youtube": "#grandtheftauto6 #skyrroz #gta6vicecity #gta6français #gaming"
-    },
-    "posts": {
-      "tiktok_auto_12:00": "6b091473e1852a09f9bb77b6",
-      "youtube_28/11_15:37": "6b0914871fd46e62e7165a84"
-    }
-  },
-  {
-    "date": "2026-11-27",
-    "type": "clip_court",
-    "streamer": "Chowh1",
-    "file": "clips/2026-11-27/chowh1_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "double",
-    "clip_ids": [
-      "chowh1 SparklyTangibleMomGOWSkull (dépanneuse et avion, cut 6-26s)"
-    ],
-    "pops": [
-      "Zéro permis 🚛",
-      "Assurance refusée 🧾"
-    ],
-    "hashtags": {
-      "tiktok": "#gtavi #chowh1 #gta6gameplay #gta6français #gamingfr"
-    },
-    "posts": {
-      "tiktok_auto_17:00": "6b0914793244447f40545c2c"
-    }
-  },
-  {
-    "date": "2026-11-27",
-    "type": "clip_long",
-    "streamer": "Domingo",
-    "file": "clips/2026-11-27/domingo_long.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "domingo EphemeralVictoriousDiamondWOOP (poteau, cut 2-27s)",
-      "domingo PoisedAstuteShallotGingerPower (moto, cut 32-42s)",
-      "domingo TardyTenuousSrirachaNerfRedBlaster (voiture en feu, cuts 7-18 et 33-47s)"
-    ],
-    "pops": [
-      "Le poteau 1 - 0 Domingo 🏆",
-      "Héros, mais en retard 🚒"
-    ],
-    "hashtags": {
-      "tiktok": "#grandtheftauto6 #domingo #gta6vicecity #gta6fr #jeuxvidéo",
-      "youtube": "#gtavi #domingo #gta6gameplay #gta6fr #ps5"
-    },
-    "posts": {
-      "tiktok_auto_21:00": "6b091479e1852a09f9bb77da",
-      "youtube_17:52": "6b091487776ce21276eada77"
-    }
-  },
-  {
-    "date": "2026-11-28",
-    "type": "clip_court",
-    "streamer": "Michou",
-    "file": "clips/2026-11-28/michou_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "double",
-    "clip_ids": [
-      "michou SwissEnticingHedgehogTebowing (camion, 0-14s)"
-    ],
-    "pops": [
-      "Priorité : zéro 🚚"
-    ],
-    "hashtags": {
-      "tiktok": "#gtavi #michou #gta6gameplay #gta6français #jeuxvidéo",
-      "youtube": "#grandtheftauto6 #michou #gta6gameplay #gta6fr #ps5"
-    },
-    "posts": {
-      "tiktok_auto_12:00": "6b0a63bd561a7238eb0951f7",
-      "youtube_29/11_16:07": "6b0a63cd23fb5b77001ffdad"
-    }
-  },
-  {
-    "date": "2026-11-28",
-    "type": "clip_court",
-    "streamer": "Kai Cenat",
-    "file": "clips/2026-11-28/kai_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "kaicenat GenerousSnappyGuanacoTwitchRaid (poursuite, cut 2-23s)"
-    ],
-    "pops": [
-      "La police ne lâche rien 🚓"
-    ],
-    "hashtags": {
-      "tiktok": "#gta6 #kaicenat #vicecity #gta6fr #gamingfr"
-    },
-    "posts": {
-      "tiktok_auto_17:00": "6b0a63cb2c03a99f4af3589a"
-    }
-  },
-  {
-    "date": "2026-11-28",
-    "type": "clip_long",
-    "streamer": "Antoine Daniel",
-    "file": "clips/2026-11-28/antoine_long.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "antoinedaniel KathishStormyPoultry4Head (cut 7.8-27.2s)",
-      "antoinedaniel FamousDaintyLadiesPartyTime (0-16s)",
-      "antoinedaniel CaringFlirtyThymeBabyRage (0-9s)",
-      "antoinedaniel UnsightlyBoringKiwiRitzMitz (avion, cut 36-54.5s)"
-    ],
-    "pops": [
-      "Spoiler : ça va pas durer 👀",
-      "Les colis arriveront jamais 📦"
-    ],
-    "hashtags": {
-      "tiktok": "#grandtheftauto6 #antoinedaniel #gta6vicecity #gta6infos #jeuxvideofr",
-      "youtube": "#gtavi #gta6gameplay #antoinedaniel #gta6français #gaming"
-    },
-    "posts": {
-      "tiktok_auto_21:00": "6b0a63cc4b2df15c6e3fce5e",
-      "youtube_18:25": "6b0a63cdeab081a3f526a2e7"
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "type": "clip_court",
-    "streamer": "Tonton",
-    "file": "clips/2026-11-29/tonton_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "double",
-    "clip_ids": [
-      "tonton IntelligentBlitheDurian (conduite auto, cut 25-46.5s)"
-    ],
-    "pops": [
-      "Même le GPS a peur 🗺️"
-    ],
-    "hashtags": {
-      "tiktok": "#gta6 #tonton #gta6gameplay #gta6fr #gamingfr"
-    },
-    "posts": {
-      "tiktok_auto_12:00": "6b0bb68405c379b2d0167d0a"
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "type": "clip_court",
-    "streamer": "Gotaga",
-    "file": "clips/2026-11-29/gotaga_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "gotaga ArbitraryCulturedClintOneHand (camion-citerne, cut 11-32.5s)"
-    ],
-    "pops": [
-      "Le code ? En option 🚧"
-    ],
-    "hashtags": {
-      "tiktok": "#gtavi #gotaga #vicecity #gta6français #jeuxvideofr",
-      "youtube": "#grandtheftauto6 #gotaga #gta6gameplay #gta6français #ps5"
-    },
-    "posts": {
-      "tiktok_auto_17:00": "6b0bb68d12dbc1ecdeeee25c",
-      "youtube_30/11_16:34": "6b0bb699c2c05b6cf4cd8e72"
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "type": "clip_long",
-    "streamer": "Chowh1",
-    "file": "clips/2026-11-29/chowh1_long.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "chowh1 TriangularScrumptiousGiraffe (éjection, 2-16.8s)",
-      "chowh1 CooperativeMushyAnt (parachute, 24-46s)",
-      "chowh1 GlamorousAntediluvianWoodcock (trop confiant, 0-23.5s)"
-    ],
-    "pops": [
-      "Le parachute a dit non 🪂",
-      "La confiance, ça se paie 🫡"
-    ],
-    "hashtags": {
-      "tiktok": "#grandtheftauto6 #chowh1 #gta6vicecity #gta6infos #gaming",
-      "youtube": "#gta6 #chowh1 #gta6gameplay #gta6fr #jeuxvideofr"
-    },
-    "posts": {
-      "tiktok_auto_21:00": "6b0bb68e3205bd599517305e",
-      "youtube_18:49": "6b0bb68f5d4376bde307350a"
-    }
-  },
-  {
-    "date": "2026-11-30",
-    "type": "clip_court",
-    "streamer": "Antoine Daniel",
-    "file": "clips/2026-11-30/antoine_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "antoinedaniel UninterestedSparklingSandwichCurseLit (camion couché, cut 2.5-23s)"
-    ],
-    "pops": [
-      "Le camion fait la sieste 😴"
-    ],
-    "hashtags": {
-      "tiktok": "#gta6 #antoinedaniel #gta6gameplay #gta6fr #jeuxvidéo",
-      "youtube": "#gtavi #antoinedaniel #vicecity #gta6fr #jeuxvideofr"
-    },
-    "posts": {
-      "tiktok_auto_12:00": "6b0d0b086d016b61870a33cd",
-      "youtube_01/12_17:05": "6b0d0b0bf861a56d875d09f0"
-    }
-  },
-  {
-    "date": "2026-11-30",
-    "type": "clip_court",
-    "streamer": "Helydia",
-    "file": "clips/2026-11-30/helydia_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "helydia UnsightlyRealCrocodilePrimeMe (hydravion, cut 20.5-40.5s)"
-    ],
-    "pops": [
-      "Vol annulé 🧳"
-    ],
-    "hashtags": {
-      "tiktok": "#gtavi #helydia #leonida #gta6français #gamingfr"
-    },
-    "posts": {
-      "tiktok_auto_17:00": "6b0d0b096d016b61870a33da"
-    }
-  },
-  {
-    "date": "2026-11-30",
-    "type": "clip_long",
-    "streamer": "Michou",
-    "file": "clips/2026-11-30/michou_long.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "michou DeliciousStrongTrayCopyThis (avion, 8-27s)",
-      "michou SecretiveBluePizzaPlanking (tank, 1-23s)",
-      "michou SourPuzzledUdonDatBoi (monster truck, 4.5-26.5s)"
-    ],
-    "pops": [
-      "Avion en carton 📦",
-      "Discrétion : 0 sur 10 🤫"
-    ],
-    "hashtags": {
-      "tiktok": "#grandtheftauto6 #michou #gta6vicecity #gta6infos #jeuxvideofr",
-      "youtube": "#gta6 #michou #gta6gameplay #gta6français #gaming"
-    },
-    "posts": {
-      "tiktok_auto_21:00": "6b0d0b096d016b61870a33e6",
-      "youtube_19:20": "6b0d0b0accd886702863713f"
-    }
-  },
-  {
-    "date": "2026-12-01",
-    "type": "clip_court",
-    "streamer": "Tonton",
-    "file": "clips/2026-12-01/tonton_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "tonton ZanyHappyTarsierStoneLightning (turbo, 0-21s)"
-    ],
-    "pops": [
-      "Mécano en formation 🧰"
-    ],
-    "genre": "reaction",
-    "hashtags": {
-      "tiktok": "#gta6 #tonton #gta6gameplay #reaction #clipsfr",
-      "youtube": "#GTA6 #GTA6Reaction #Tonton"
-    },
-    "posts": {
-      "tiktok_auto_12:00": "6b0e5b0ab9110ad283505eca",
-      "youtube_02/12_17:30": "6b0e5b1acf30ce2bf042b3c8"
-    }
-  },
-  {
-    "date": "2026-12-01",
-    "type": "clip_court",
-    "streamer": "IShowSpeed",
-    "file": "clips/2026-12-01/speed_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "ishowspeed ObliquePlainInternBleedPurple (code téléphone, 13-33.5s)"
-    ],
-    "pops": [
-      "On y croyait presque 🤞"
-    ],
-    "genre": "drole",
-    "hashtags": {
-      "tiktok": "#gta6 #ishowspeed #gta6gameplay #funnyclips #twitchfr",
-      "youtube": "#GTA6 #GTA6FunnyMoments #IShowSpeed"
-    },
-    "posts": {
-      "tiktok_auto_17:00": "6b0e5b1868b7b13eb0e21f6e",
-      "youtube_19:45": "6b0e5b1a0da1630b29c794ca"
-    }
-  },
-  {
-    "date": "2026-12-01",
-    "type": "clip_long",
-    "streamer": "Hctuan",
-    "file": "clips/2026-12-01/hctuan_long.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "hctuan AnimatedOptimisticSoymilkTheThing (0.5-24.5s)",
-      "hctuan RepletePopularStapleLitty (18-40s)",
-      "hctuan PlayfulThankfulSamosaBudBlast (3-19.5s)"
-    ],
-    "pops": [
-      "L'amour rend aveugle 🙈",
-      "Le garage dit non merci 🔧"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "tiktok": "#gta6 #hctuan #gta6gameplay #gtacrash #clipsfr"
-    },
-    "posts": {
-      "tiktok_auto_21:00": "6b0e5b19a02cd6a7933939e9"
-    }
-  },
-  {
-    "date": "2026-12-02",
-    "type": "clip_court",
-    "streamer": "Altair",
-    "file": "clips/2026-12-02/altair_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "altair FastOptimisticOryxYouWHY (ours géants, cut 7-28.5s)"
-    ],
-    "pops": [
-      "Baignade surprise 🏊"
-    ],
-    "genre": "decouverte",
-    "hashtags": {
-      "tiktok": "#gtavi #altair #gta6gameplay #leonida #vicecity",
-      "youtube": "#GTA6 #ViceCity #Altair"
-    },
-    "posts": {
-      "tiktok_auto_12:00": "6b0facbd12126b6c4aecf8f8",
-      "youtube_20:15": "6b0faccdf77e1a4f4ab3ed44"
-    }
-  },
-  {
-    "date": "2026-12-02",
-    "type": "clip_court",
-    "streamer": "Domingo",
-    "file": "clips/2026-12-02/domingo_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "domingo SuspiciousAntsyKumquatBlargNaut (pont, cut 18.5-39.5s)"
-    ],
-    "pops": [
-      "Pont 1, Domingo 0 😂"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "tiktok": "#gtavi #domingo #gta6fr #gtacrash #clipsfr",
-      "youtube": "#GTA6 #GTA6FunnyMoments #Domingo"
-    },
-    "posts": {
-      "tiktok_auto_17:00": "6b0facbe24f716916cb66936",
-      "youtube_03/12_18:05": "6b0faccd4d8d8b8a7368860d"
-    }
-  },
-  {
-    "date": "2026-12-02",
-    "type": "clip_long",
-    "streamer": "Chowh1",
-    "file": "clips/2026-12-02/chowh1_long.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "chowh1 DelightfulSilkyOilNotLikeThis (moto, 8-60s)",
-      "chowh1 AntediluvianEnthusiasticSnakeDancingBanana (hélico, 0-7.5s)"
-    ],
-    "pops": [
-      "Mission impossible ? 🏍️",
-      "L'hélico a dit non 🚁"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "tiktok": "#gta6 #chowh1 #gta6gameplay #gtacars #gtapolice"
-    },
-    "posts": {
-      "tiktok_auto_21:00": "6b0facbe3d58337e6332583e"
-    }
-  },
-  {
-    "date": "2026-12-03",
-    "type": "clip_court",
-    "streamer": "Michou",
-    "file": "clips/2026-12-03/michou_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "michou EagerDignifiedTruffleBrainSlug (billard, cut 26.5-47s)"
-    ],
-    "pops": [
-      "Si près, si loin 🤏"
-    ],
-    "genre": "reaction",
-    "hashtags": {
-      "tiktok": "#gta6 #michou #gta6gameplay #streamerreaction #twitchfr",
-      "youtube": "#GTA6 #GTA6Reaction #Michou"
-    },
-    "posts": {
-      "tiktok_auto_12:00": "6b10fc2f580499d9eb19be4d",
-      "youtube_04/12_18:30": "6b10fc3229c7a3183cd12890"
-    }
-  },
-  {
-    "date": "2026-12-03",
-    "type": "clip_court",
-    "streamer": "Hctuan",
-    "file": "clips/2026-12-03/hctuan_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "hctuan InexpensiveHedonisticKimchiYouDontSay (avion, cut 3-23s)"
-    ],
-    "pops": [
-      "Créneau à revoir 🅿️"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "tiktok": "#gta6 #hctuan #gta6gameplay #gtacrash #twitchfr",
-      "youtube": "#GTA6 #GTA6FunnyMoments #Hctuan"
-    },
-    "posts": {
-      "tiktok_auto_17:00": "6b10fc30626c15ea56ccc71c",
-      "youtube_20:40": "6b10fc31d3dcc50e951968fe"
-    }
-  },
-  {
-    "date": "2026-12-03",
-    "type": "clip_long",
-    "streamer": "Jiraya",
-    "file": "clips/2026-12-03/jiraya_long.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "jiraya BombasticPlausibleGoatMoreCowbell (voiture en feu, 1-30s)",
-      "jiraya SavoryColdbloodedWaffleVoHiYo (véhicule abîmé, 0-29s)"
-    ],
-    "pops": [
-      "Écolo mais inflammable 🔋",
-      "Deuxième caisse, même sort ? 👀",
-      "On pousse tous ensemble 💪"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "tiktok": "#gta6 #jiraya #gta6gameplay #gtacars #twitchfr"
-    },
-    "posts": {
-      "tiktok_auto_21:00": "6b10fc30adf32680e8ef1e43"
-    }
-  },
-  {
-    "date": "2026-12-04",
-    "source": "clips Twitch publics",
-    "music": null,
-    "layout": "split",
-    "type": "clip_court",
-    "streamer": "Antoine Daniel",
-    "file": "clips/2026-12-04/antoine_court.mp4",
-    "clip_ids": [
-      "antoinedaniel SucculentSincereChowderPrimeMe (drone, cut 5-23.5s)"
-    ],
-    "pops": [
-      "Pilote de l'année 🏆",
-      "Retour à la camionnette 🚐"
-    ],
-    "genre": "drole",
-    "hashtags": {
-      "tiktok": "#gtavi #antoinedaniel #gta6gameplay #momentculte #twitchclips",
-      "youtube": "#GTA6 #GTA6FunnyMoments #AntoineDaniel"
-    },
-    "posts": {
-      "tiktok_auto_12:00": "6b124d2afc086d240f25d25a",
-      "youtube_21:05": "6b124d2cf33bf60cfdaf3169"
-    }
-  },
-  {
-    "date": "2026-12-04",
-    "source": "clips Twitch publics",
-    "music": null,
-    "layout": "split",
-    "type": "clip_court",
-    "streamer": "IShowSpeed",
-    "file": "clips/2026-12-04/speed_court.mp4",
-    "clip_ids": [
-      "ishowspeed SaltyNurturingLemurTheTarFu (alligator, cut 21-43s)"
-    ],
-    "pops": [
-      "Le marais a des dents 🦷",
-      "Respect, le croco 🫡"
-    ],
-    "genre": "decouverte",
-    "hashtags": {
-      "tiktok": "#gtavi #ishowspeed #gta6gameplay #openworld #twitchclips",
-      "youtube": "#GTA6 #ViceCity #IShowSpeed"
-    },
-    "posts": {
-      "tiktok_auto_17:00": "6b124d2bfc086d240f25d261",
-      "youtube_05/12_18:55": "6b124d2da18c5738a0189dca"
-    }
-  },
-  {
-    "date": "2026-12-04",
-    "source": "clips Twitch publics",
-    "music": null,
-    "layout": "split",
-    "type": "clip_long",
-    "streamer": "MisterMV",
-    "file": "clips/2026-12-04/mistermv_long.mp4",
-    "clip_ids": [
-      "mistermv MagnificentEvilWolfPipeHype (pick-up, 2-26s)",
-      "mistermv ProductivePiercingBunnyTheRinger (moto, 5-18s)",
-      "mistermv NaiveNeighborlyChickenJebaited (hélico, 8-31s)"
-    ],
-    "pops": [
-      "Les roues vers le ciel 🙃",
-      "Les rails : 2, lui : 0 🛤️",
-      "Là, ça devient sérieux 😬"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "tiktok": "#gtavi #mistermv #gta6gameplay #gtachase #twitchclips"
-    },
-    "posts": {
-      "tiktok_auto_21:00": "6b124d2c26d491603714f792"
-    }
-  },
-  {
-    "date": "2026-12-05",
-    "type": "clip_court",
-    "streamer": "Anyme",
-    "file": "clips/2026-12-05/anyme_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "anyme023 ColdbloodedSlipperyPieSquadGoals (parachute, cut 0-19.8s)"
-    ],
-    "pops": [
-      "Atterrissage : 2/10 🌿",
-      "Le public adore 👏"
-    ],
-    "genre": "drole",
-    "hashtags": {
-      "tiktok": "#gta6 #anyme #gta6clips #funnygaming #twitchfr",
-      "youtube": "#GTA6 #GTA6FunnyMoments #Anyme"
-    },
-    "posts": {
-      "tiktok_auto_12:00": "6b139e1b49ae8d6613848c1e",
-      "youtube_21:30": "6b139e1d7dfe7571aa2e9f2e"
-    }
-  },
-  {
-    "date": "2026-12-05",
-    "type": "clip_court",
-    "streamer": "Berlu",
-    "file": "clips/2026-12-05/berlu_court.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "berlu HotRoundRaisinTheTarFu (éjecté sur le pont, cut 10-30s)"
-    ],
-    "pops": [
-      "Balade tranquille 🌙",
-      "Sans la voiture 🫠",
-      "C'était court 🪦"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "tiktok": "#gtavi #berlu #gta6fr #gtacrash #streamerfr",
-      "youtube": "#GTA6 #GTA6FunnyMoments #Berlu"
-    },
-    "posts": {
-      "tiktok_auto_17:00": "6b139e1bfe86ae8840af00e3",
-      "youtube_06/12_19:20": "6b139e1e791eaf0af2538d89"
-    }
-  },
-  {
-    "date": "2026-12-05",
-    "type": "clip_long",
-    "streamer": "Chowh1",
-    "file": "clips/2026-12-05/chowh1_long.mp4",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "clip_ids": [
-      "chowh1 RelentlessLuckyWrenShazBotstix (voiture à l'eau, 3-24s)",
-      "chowh1 ProductiveHotBisonLeeroyJenkins (vélo, 1-16s)",
-      "chowh1 MoistAmorphousDuckFreakinStinkin (carrière, 0-22s)"
-    ],
-    "pops": [
-      "Rouge en travers 🚗",
-      "Salto offert 🤸",
-      "Option sous-marin 🐟",
-      "À vélo, prudemment 🚲",
-      "Fin de parcours 💀",
-      "La carrière, tout droit ⛏️",
-      "Pause inventaire 🎒",
-      "Négociation tendue 😬"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "tiktok": "#gta6 #chowh1 #gta6gameplay #gtacars #twitchclips"
-    },
-    "posts": {
-      "tiktok_auto_21:00": "6b139e1cfe86ae8840af00eb"
-    }
-  },
-  {
-    "date": "2026-12-06",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "type": "tribunal_long",
-    "serie": "tribunal",
-    "streamer": "Skyrroz + Michou",
-    "file": "clips/2026-12-06/tribunal.mp4",
-    "clip_ids": [
-      "skyrroztv LongFurtiveKoalaTBCheesePull-24XmsTDGsiI (inconnue dans la caisse, 0-22s)",
-      "michou CovertAffluentChickpeaDoritosChip-vbnFFo (accident, 0-20s)"
-    ],
-    "genre": "reaction",
-    "hashtags": {
-      "tiktok": "#gtavi #skyrroztv #gta6gameplay #clipsfr #twitchfr"
-    },
-    "posts": {
-      "tiktok_auto_18:00": "6b14efd29d3e332d6f9ed1a5"
-    }
-  },
-  {
-    "date": "2026-12-06",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "type": "classement_long",
-    "serie": "classement",
-    "theme": "Les 3 plantages en véhicule",
-    "streamer": "Altair, Anyme, Kai Cenat",
-    "file": "clips/2026-12-06/classement.mp4",
-    "clip_ids": [
-      "altair VainPleasantBaconFeelsBadMan-QELNFEBb2qL (n°3, 0-19s)",
-      "anyme023 TsundereCrowdedSeahorsePartyTime--jl6jYF (n°2, 1-21s)",
-      "kaicenat GentleCredulousCattleTBTacoRight-0LK0Cvu (n°1, 9-29s)"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "tiktok": "#gtavi #kaicenat #gta6gameplay #gtacrash #clipsfr"
-    },
-    "posts": {
-      "tiktok_auto_21:00": "6b14efd3841e299154e3865a"
-    }
-  },
-  {
-    "date": "2026-12-06",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "type": "clip_court",
-    "serie": "extrait",
-    "streamer": "Kai Cenat",
-    "file": "clips/2026-12-06/kai_court.mp4",
-    "clip_ids": [
-      "kaicenat GentleCredulousCattleTBTacoRight (9-29s)"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "youtube": "#GTA6 #GTA6FunnyMoments #KaiCenat"
-    },
-    "posts": {
-      "youtube_06/12_22:00": "6b14efd1917a597feb8e2662"
-    }
-  },
-  {
-    "date": "2026-12-06",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "type": "clip_court",
-    "serie": "extrait",
-    "streamer": "Skyrroz",
-    "file": "clips/2026-12-06/skyrroz_court.mp4",
-    "clip_ids": [
-      "skyrroztv LongFurtiveKoalaTBCheesePull (8-31s, verdict INNOCENT)"
-    ],
-    "genre": "reaction",
-    "hashtags": {
-      "youtube": "#GTA6 #GTA6Reaction #Skyrroz"
-    },
-    "posts": {
-      "youtube_07/12_19:50": "6b14efd21c202fc1dc5737c4"
-    }
-  },
-  {
-    "date": "2026-12-07",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "type": "tribunal_long",
-    "serie": "tribunal",
-    "streamer": "Tonton + Jiraya",
-    "file": "clips/2026-12-07/tribunal.mp4",
-    "clip_ids": [
-      "tonton HelpfulRacyGazelleTwitchRaid (pare-choc, 3-24.5s, INNOCENT)",
-      "jiraya IcyExuberantTriangleBuddhaBar (poursuite, 0-16.5s, COUPABLE)"
-    ],
-    "genre": "reaction",
-    "hashtags": {
-      "tiktok": "#gtavi #tonton #gta6clips #gamingreaction #twitchfr"
-    }
-  },
-  {
-    "date": "2026-12-07",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "type": "classement_long",
-    "serie": "classement",
-    "theme": "Les 3 moments les plus fous",
-    "streamer": "Domingo, Wisethug, Kai Cenat",
-    "file": "clips/2026-12-07/classement.mp4",
-    "clip_ids": [
-      "domingo HumbleAffluentSandpiperRitzMitz (n°3, 0-20s)",
-      "wisethug ProductiveSuspiciousWaspGingerPower (n°2, 2-22s)",
-      "kaicenat KathishStupidSkunkBuddhaBar (n°1, 8-28s)"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "tiktok": "#gtavi #kaicenat #gta6clips #leonida #vicecity"
-    }
-  },
-  {
-    "date": "2026-12-07",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "type": "clip_court",
-    "serie": "extrait",
-    "streamer": "Kai Cenat",
-    "file": "clips/2026-12-07/kai_court.mp4",
-    "clip_ids": [
-      "kaicenat KathishStupidSkunkBuddhaBar (8-28s)"
-    ],
-    "genre": "chaos",
-    "hashtags": {
-      "youtube": "#GTA6 #GTA6FunnyMoments #KaiCenat"
-    },
-    "posts": {
-      "youtube_07/12_22:25": "6b164147117ae9adccf4da80"
-    }
-  },
-  {
-    "date": "2026-12-07",
-    "music": null,
-    "source": "clips Twitch publics",
-    "layout": "split",
-    "type": "clip_court",
-    "serie": "extrait",
-    "streamer": "Tonton",
-    "file": "clips/2026-12-07/tonton_court.mp4",
-    "clip_ids": [
-      "tonton HelpfulRacyGazelleTwitchRaid (10-34s, INNOCENT)"
-    ],
-    "genre": "reaction",
-    "hashtags": {
-      "youtube": "#GTA6 #GTA6Reaction #Tonton"
-    },
-    "posts": {
-      "youtube_08/12_20:15": "6b164148117ae9adccf4dac2"
-    }
+ {
+  "date": "2026-11-19",
+  "type": "carrousel_diaporama",
+  "theme": "vrai_ou_faux",
+  "file": "clips/2026-11-19/vf1.mp4",
+  "music": "heist",
+  "bpm": 108,
+  "posts": {
+   "instagram_10:00": "6afd3b8abb12698d159e35f6",
+   "tiktok_13:00": "6afd3b74dc591d6dc47080c4",
+   "youtube_14:00": "6afd3b8aaa3b065dd9771e65"
   }
+ },
+ {
+  "date": "2026-11-19",
+  "type": "video_3e",
+  "theme": "vrai_ou_faux_video",
+  "file": "clips/2026-11-19/vf2.mp4",
+  "music": "outrun",
+  "bpm": 118,
+  "posts": {
+   "youtube_12:00": "6afd3b8b9f3765f6ab35222d",
+   "tiktok_18:00": "6afd3b88dc591d6dc4708128",
+   "instagram_20:00": "6afd3b8c9f3765f6ab3522ad"
+  }
+ },
+ {
+  "date": "2026-11-19",
+  "type": "clip_A",
+  "streamer": "Squeezie",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-11-19/squeezie1.mp4",
+  "music": "sunset",
+  "bpm": 104,
+  "seed": 202611191,
+  "hashtags": {
+   "tiktok": "#gta6 #gta6gameplay #gta6ps5 #gta6fr #gamingfr",
+   "instagram": "#gtavi #gta6gameplay #gaming #gta6français #jeuxvidéo",
+   "youtube": "#grandtheftauto6 #gta6ps5 #gta6gameplay #gta6nouveautés #ps5"
+  },
+  "posts": {
+   "tiktok_08:00": "6afe8deae169c9010f3ce867",
+   "instagram_12:30": "6afe8deb59eff0b616e36f69",
+   "youtube_16:00": "6afe8dec3802f5b9fc6ed71f"
+  }
+ },
+ {
+  "date": "2026-11-19",
+  "type": "clip_B",
+  "streamer": "Michou",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-11-19/michou1.mp4",
+  "music": "drive",
+  "bpm": 140,
+  "seed": 202611192,
+  "hashtags": {
+   "tiktok": "#grandtheftauto6 #gta6gameplay #gta6map #gta6fr #jeuxvidéo",
+   "instagram": "#gta6 #vicecity #gta6lucia #gta6infos #jeuxvideofr",
+   "youtube": "#gtavi #gta6vicecity #gta6online #gta6français #xboxseriesx"
+  },
+  "posts": {
+   "instagram_18:00": "6afe8dfe46636f319e8efacf",
+   "youtube_19:00": "6afe8dff3802f5b9fc6ee3c8",
+   "tiktok_21:00": "6afe8dfc69735d4122853680"
+  }
+ },
+ {
+  "date": "2026-11-20",
+  "type": "carrousel_diaporama",
+  "theme": "nostalgie_vice_city",
+  "file": "clips/2026-11-20/nos1.mp4",
+  "music": "miami",
+  "bpm": 92,
+  "seed": 202611201,
+  "posts": {
+   "instagram_10:00": "6afe8dffb16549e9b829b774",
+   "tiktok_13:00": "6afe8dfd69735d4122853686",
+   "youtube_14:00": "6afe8e00749099bdc7135b1c"
+  }
+ },
+ {
+  "date": "2026-11-19",
+  "type": "clip_C",
+  "streamer": "JLTomy + Kameto",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-11-19/c_police.mp4",
+  "music": "tension",
+  "bpm": 88,
+  "seed": 202611193,
+  "hashtags": {
+   "tiktok": "#gtavi #gta6vicecity #gta6online #gta6français #jeuxvideofr"
+  },
+  "posts": {
+   "tiktok_15:00": "6afeca7a6a716a6ea0aac637"
+  }
+ },
+ {
+  "date": "2026-11-19",
+  "type": "clip_D",
+  "streamer": "Domingo",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-11-19/d_domingo.mp4",
+  "music": "funk",
+  "bpm": 112,
+  "seed": 202611194,
+  "hashtags": {
+   "tiktok": "#gta6gameplay #gaming #leonida #gta6nouveautés #ps5"
+  },
+  "posts": {
+   "tiktok_23:00": "6afeca7b6b841cf2f07638af"
+  }
+ },
+ {
+  "date": "2026-11-20",
+  "type": "clip_A",
+  "streamer": "ZeratoR",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-11-20/zerator1.mp4",
+  "music": "sunset",
+  "bpm": 104,
+  "seed": 202611205,
+  "hashtags": {
+   "tiktok": "(brouillon, légende dans hub)",
+   "instagram": "#gtavi #gta6gameplay #leonida #gta6infos #jeuxvidéo",
+   "youtube": "#grandtheftauto6 #gta6gameplay #gaming #gta6fr #ps5"
+  },
+  "posts": {
+   "tiktok_12:00_draft": "6affd7a6be8dc3620f1cfd02",
+   "instagram_12:30": "6affd7d8d5f8acdd0d731472",
+   "youtube_20:00": "6affd7da7b0a126cebad0b8c"
+  }
+ },
+ {
+  "date": "2026-11-20",
+  "type": "clip_B",
+  "streamer": "Domingo",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-11-20/domingo1.mp4",
+  "music": "heist",
+  "bpm": 108,
+  "seed": 202611206,
+  "hashtags": {
+   "tiktok": "(brouillon, légende dans hub)",
+   "instagram": "#gta6 #gta6gameplay #vicecity #gta6français #gamingfr"
+  },
+  "posts": {
+   "tiktok_18:00_draft": "6affd7b78c17de4cc517281d",
+   "instagram_18:00": "6affd7d9738ce4635f8b7505"
+  }
+ },
+ {
+  "date": "2026-11-21",
+  "type": "carrousel_diaporama",
+  "theme": "sondage_jason_lucia",
+  "file": "clips/2026-11-21/sondage.mp4",
+  "music": "outrun",
+  "bpm": 118,
+  "seed": 202611211,
+  "hashtags": {
+   "instagram": "#gta6 #gta6lucia #jasonetlucia #gta6fr #gaming"
+  },
+  "posts": {
+   "instagram_10:00": "6affd7da4c1afd05def46fd9"
+  },
+  "note": "TikTok : brouillon à envoyer le 21/11 au matin ; pas de slot YouTube libre (14:30 vc_welcome, 20:00 clip A)"
+ },
+ {
+  "date": "2026-11-21",
+  "type": "clip_A",
+  "streamer": "Gotaga",
+  "source": "clips Twitch publics (3 clips)",
+  "file": "clips/2026-11-21/gotaga1.mp4",
+  "music": null,
+  "hashtags": {
+   "tiktok": "(brouillon, légende dans hub)",
+   "instagram": "#gta6 #gta6gameplay #gta6fr #gamingfr #jeuxvidéo",
+   "youtube": "#gtavi #gta6gameplay #gta6infos #gaming #gta6online"
+  },
+  "posts": {
+   "tiktok_12:00_draft": "6b0127ea35dff8be330e2669",
+   "instagram_12:30": "6b01282a5e993799d8532189",
+   "youtube_21:00": "6b01282e5102766245f9ca69",
+   "tiktok_18:00_draft_vc_welcome": "6b0127f67697837fa705049b",
+   "tiktok_21:00_draft_sondage": "6b0127f7db2c3bc02d942c0e"
+  },
+  "clip_ids": [
+   "g0 22s",
+   "g3 36s",
+   "g4 17s"
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "type": "clip_A",
+  "streamer": "Kameto",
+  "source": "clips Twitch publics (3 clips)",
+  "file": "clips/2026-11-22/kameto1.mp4",
+  "music": null,
+  "hashtags": {
+   "tiktok": "#gta6 #gta6fr #kameto #gamingfr #gta6gameplay",
+   "instagram": "#gta6 #gta6gameplay #gta6fr #gamingfr #jeuxvideofr",
+   "youtube": "#gtavi #gta6gameplay #gta6infos #gaming #gta6nouveautés"
+  },
+  "posts": {
+   "tiktok_12:00_draft(11:15)": "6b027b5eb946361bc3a3ba2b",
+   "instagram_12:30": "6b027b61c72676f5e90574ff",
+   "youtube_23/11_13:30": "6b027b6b846b0ee9076056bf"
+  },
+  "clip_ids": [
+   "kamet0 DeafHappyWasp",
+   "kamet0 CooperativePatientHippo",
+   "kamet0 CallousImpossibleWeasel"
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "type": "clip_B",
+  "streamer": "Michou",
+  "source": "clips Twitch publics (2 clips)",
+  "file": "clips/2026-11-22/michou2.mp4",
+  "music": null,
+  "hashtags": {
+   "tiktok": "#gta6 #gtavi #michou #gta6français #jeuxvidéo",
+   "instagram": "#gta6 #vicecity #leonida #gta6français #gamingfr"
+  },
+  "posts": {
+   "tiktok_21:00_draft(20:15)": "6b027b60b946361bc3a3ba34",
+   "instagram_19:00": "6b027b63846b0ee90760551e"
+  },
+  "clip_ids": [
+   "michou GiftedArborealParrot (fight 1)",
+   "michou HotOilyCourgette (urus dorée)"
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "type": "clip_court",
+  "streamer": "Kai Cenat",
+  "source": "clip Twitch public",
+  "file": "clips/2026-11-22/kai_short.mp4",
+  "music": null,
+  "hashtags": {
+   "tiktok": "#gta6 #kaicenat #gta6fr #gamingfr #gta6gameplay",
+   "instagram": "#gtavi #kaicenat #gta6gameplay #gta6infos #ps5",
+   "youtube": "#grandtheftauto6 #gta6gameplay #gaming #gta6français #xboxseries"
+  },
+  "posts": {
+   "tiktok_17:00_draft(16:15)": "6b027b5fa479bd0cb8850b28",
+   "instagram_17:30": "6b027b62846b0ee9076054e7",
+   "youtube_12:30": "6b027b64d5eabfb8cc843dc8"
+  }
+ },
+ {
+  "date": "2026-11-23",
+  "type": "clip_court",
+  "streamer": "Squeezie",
+  "source": "clip Twitch public (EsteemedVainCakeDBstyle)",
+  "file": "clips/2026-11-23/squeezie_court.mp4",
+  "music": null,
+  "layout": "double",
+  "hashtags": {
+   "tiktok": "#gta6 #gtavi #squeezie #gta6fr #gamingfr",
+   "instagram": "#gta6 #gta6gameplay #squeezie #gamingfr #jeuxvideofr",
+   "youtube": "#gtavi #gta6gameplay #gaming #gta6nouveautés #ps5"
+  },
+  "posts": {
+   "tiktok_12:00_draft(11:15)": "6b03cc3a90318f5661b1e46b",
+   "instagram_12:30": "6b03cc51d864a01105224e3d",
+   "youtube_21:50": "6b03cc54cc364169c1b1c939"
+  },
+  "clip_ids": [
+   "squeezie EsteemedVainCakeDBstyle (cut 9-29s)"
+  ],
+  "pops": [
+   "Il a pas tort 😂"
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "type": "clip_court",
+  "streamer": "Gotaga",
+  "source": "clip Twitch public (SquareCautiousQuailTooSpicy)",
+  "file": "clips/2026-11-23/gotaga_court.mp4",
+  "music": null,
+  "layout": "split",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6gameplay #gotaga #gta6français #jeuxvidéo",
+   "instagram": "#gtavi #vicecity #leonida #gta6français #ps5"
+  },
+  "posts": {
+   "tiktok_17:00_draft(16:15)": "6b03cc3ba4152e96addd6950",
+   "instagram_17:30": "6b03cc52d5eabfb8cc09504a"
+  },
+  "clip_ids": [
+   "gotaga SquareCautiousQuailTooSpicy (cut 0-22s, Lucia et bébé)"
+  ],
+  "pops": [
+   "Gotaga attendri 🥹",
+   "Rockstar a soigné les PNJ 👀"
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "type": "clip_long",
+  "streamer": "Domingo",
+  "source": "clips Twitch publics (2 clips, 3 coupes)",
+  "file": "clips/2026-11-23/domingo_long.mp4",
+  "music": null,
+  "layout": "split",
+  "hashtags": {
+   "tiktok": "#gta6 #gtavi #domingo #vicecity #gta6gameplay",
+   "instagram": "#gta6 #gta6français #domingo #xboxseriesx #gta6gameplay",
+   "youtube": "#grandtheftauto6 #gta6gameplay #gta6français #gaming #xboxseries"
+  },
+  "posts": {
+   "tiktok_21:00_draft(20:15)": "6b03cc3b90318f5661b1e47b",
+   "instagram_19:00": "6b03cc53c72676f5e98a24ec",
+   "youtube_24/11_16:30": "6b03cc55d5eabfb8cc0953e2"
+  },
+  "clip_ids": [
+   "domingo StormyToughHamburgerAMPEnergy (braquage, cuts 8-33 et 41.5-54)",
+   "domingo RudeCorrectBubbleteaPJSalt (fusillade, cut 3-24.5)"
+  ],
+  "pops": [
+   "Ça sent la galère 👀",
+   "On aurait fait pareil 😂"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "type": "clip_court",
+  "streamer": "Michou",
+  "source": "clip Twitch public (SleepyMoistSowPRChase, cut 8-24s)",
+  "file": "clips/2026-11-24/michou_court.mp4",
+  "music": null,
+  "layout": "split",
+  "hashtags": {
+   "tiktok": "#gta6 #michou #gta6gameplay #gta6français #jeuxvidéo",
+   "instagram": "#gtavi #michou #gta6gameplay #gta6infos #gamingfr"
+  },
+  "posts": {
+   "tiktok_12:00_draft(11:15)": "6b051e6a71bc9dcc3b50bf98",
+   "instagram_12:30": "6b051e8ff1f04351231fdc98"
+  },
+  "clip_ids": [
+   "michou SleepyMoistSowPRChase (stunt, cut 8-24s)"
+  ],
+  "pops": [
+   "Cascadeur de Vice City"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "type": "clip_court",
+  "streamer": "Squeezie",
+  "source": "clip Twitch public (ThirstyBlazingKiwiAllenHuhu)",
+  "file": "clips/2026-11-24/squeezie_court.mp4",
+  "music": null,
+  "layout": "double",
+  "hashtags": {
+   "tiktok": "#gtavi #squeezie #gta6fr #vicecity #jeuxvideofr",
+   "instagram": "#gta6 #squeezie #gta6fr #vicecity #ps5",
+   "youtube": "#grandtheftauto6 #gta6français #gta6infos #gaming #ps5"
+  },
+  "posts": {
+   "tiktok_17:00_draft(16:15)": "6b051e7071bc9dcc3b50bfc0",
+   "instagram_17:30": "6b051e9031056e7b6e76d9c4",
+   "youtube_24/11_22:10": "6b051e84bc151fa8ad26b786"
+  },
+  "clip_ids": [
+   "squeezie ThirstyBlazingKiwiAllenHuhu (voiture sur toi, cut 15-31s)"
+  ],
+  "pops": [
+   "Quel ami 😂"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "type": "clip_long",
+  "streamer": "Chowh1",
+  "source": "clips Twitch publics (2 clips)",
+  "file": "clips/2026-11-24/chowh1_long.mp4",
+  "music": null,
+  "layout": "split",
+  "hashtags": {
+   "tiktok": "#grandtheftauto6 #gta6gameplay #chowh1 #gta6infos #xboxseriesx",
+   "instagram": "#gta6 #gta6gameplay #chowh1 #leonida #jeuxvideofr",
+   "youtube": "#gtavi #gta6vicecity #gta6gameplay #gta6fr #xboxseries"
+  },
+  "posts": {
+   "tiktok_21:00_draft(20:15)": "6b051e7071bc9dcc3b50bfc7",
+   "instagram_19:00": "6b051e91f1f04351231fdd7d",
+   "youtube_25/11_17:00": "6b051e8531056e7b6e76d46f"
+  },
+  "clip_ids": [
+   "chowh1 PolishedInspiringCurryDuDudu (T-Rex moto, 0-29s)",
+   "chowh1 CoyInnocentFishFUNgineer (flic perdu, 0-29s)"
+  ],
+  "pops": [
+   "Ça sent le drame 😅",
+   "Lundi chaotique"
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "music": null,
+  "source": "clip Twitch public",
+  "type": "clip_court",
+  "streamer": "Domingo",
+  "file": "clips/2026-11-25/domingo_court.mp4",
+  "layout": "double",
+  "clip_ids": [
+   "domingo ThankfulElatedFennelAMPTropPunch (plongeon, cut 3-25s)"
+  ],
+  "pops": [
+   "Le saut de l'ange 😇"
+  ],
+  "posts": {
+   "tiktok_12:00_draft(11:15)": "6b066ea78cb13dba041e56ca",
+   "instagram_12:30": "6b066ea19cddd8483aaeb8a7",
+   "youtube_25/11_22:32": "6b066e9f40e1d58d12fda326"
+  }
+ },
+ {
+  "date": "2026-11-25",
+  "music": null,
+  "source": "clip Twitch public",
+  "type": "clip_court",
+  "streamer": "Hctuan",
+  "file": "clips/2026-11-25/hctuan_court.mp4",
+  "layout": "split",
+  "clip_ids": [
+   "hctuan SucculentObliviousJamCharlieBitMe (3 étoiles, cut 12-33s)"
+  ],
+  "pops": [
+   "Planque de luxe 👀"
+  ],
+  "posts": {
+   "tiktok_17:00_draft(16:15)": "6b066eae70dd18b364130aa4",
+   "instagram_17:30": "6b066ea122dfb7833a80853f"
+  }
+ },
+ {
+  "date": "2026-11-25",
+  "music": null,
+  "source": "clips Twitch publics (3 clips)",
+  "type": "clip_long",
+  "streamer": "IShowSpeed",
+  "file": "clips/2026-11-25/speed_long.mp4",
+  "layout": "split",
+  "clip_ids": [
+   "ishowspeed ProtectivePopularDolphinTriHard (salto moto, 7-25s)",
+   "ishowspeed EphemeralHardGoblinCorgiDerp (combat de coqs, 0-29s)",
+   "ishowspeed BoldAgreeableWombatRedCoat (fusillade, 0-13s)"
+  ],
+  "pops": [
+   "Médaille d'or 🥇",
+   "Leonida n'a aucune limite 😅"
+  ],
+  "posts": {
+   "tiktok_21:00_draft(20:15)": "6b066eaf754e3cbf9583aacb",
+   "instagram_19:00": "6b066ea29cddd8483aaeb8e5",
+   "youtube_26/11_17:25": "6b066e9f22dfb7833a808490"
+  }
+ },
+ {
+  "date": "2026-11-26",
+  "type": "clip_court",
+  "music": null,
+  "source": "clip Twitch public",
+  "layout": "split",
+  "streamer": "Nikos",
+  "file": "clips/2026-11-26/nikos_court.mp4",
+  "clip_ids": [
+   "nikos DeterminedTenuousFriesYee (parachute, cut 3-19s)"
+  ],
+  "pops": [
+   "Petit détail oublié 😇"
+  ],
+  "posts": {
+   "tiktok_auto_12:00": "6b07d17da8348c920bfa1e47",
+   "instagram_12:30": "6b07d17e63939e1d007a364f",
+   "youtube_27/11_15:07": "6b07d186aca861248085c362"
+  }
+ },
+ {
+  "date": "2026-11-26",
+  "type": "clip_court",
+  "music": null,
+  "source": "clip Twitch public",
+  "layout": "split",
+  "streamer": "Antoine Daniel",
+  "file": "clips/2026-11-26/antoine_court.mp4",
+  "clip_ids": [
+   "antoinedaniel AbstemiousDreamyNikudonLitty (animaux, cut 0-17s)"
+  ],
+  "pops": [
+   "Le cycliste, lui, moins 😬"
+  ],
+  "posts": {
+   "tiktok_auto_17:00": "6b07d185a8348c920bfa1e65",
+   "instagram_17:30": "6b07d1857cb39d7aa355aec4"
+  }
+ },
+ {
+  "date": "2026-11-26",
+  "type": "republication_tiktok",
+  "streamer": "IShowSpeed",
+  "file": "clips/2026-11-25/speed_long.mp4",
+  "posts": {
+   "tiktok_auto_21:00": "6b07d16b97060fe35f5e0ce3"
+  }
+ },
+ {
+  "date": "2026-11-27",
+  "type": "clip_court",
+  "streamer": "Skyrroz",
+  "file": "clips/2026-11-27/skyrroz_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "skyrroztv ResourcefulSeductiveEelAMPEnergy (plongeon requin, cut 0-13s)"
+  ],
+  "pops": [
+   "Plan sans faille 👌",
+   "Il a rien vu venir 😭"
+  ],
+  "hashtags": {
+   "tiktok": "#gta6 #skyrroz #vicecity #gta6fr #jeuxvideofr",
+   "youtube": "#grandtheftauto6 #skyrroz #gta6vicecity #gta6français #gaming"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b091473e1852a09f9bb77b6",
+   "youtube_28/11_15:37": "6b0914871fd46e62e7165a84"
+  }
+ },
+ {
+  "date": "2026-11-27",
+  "type": "clip_court",
+  "streamer": "Chowh1",
+  "file": "clips/2026-11-27/chowh1_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "double",
+  "clip_ids": [
+   "chowh1 SparklyTangibleMomGOWSkull (dépanneuse et avion, cut 6-26s)"
+  ],
+  "pops": [
+   "Zéro permis 🚛",
+   "Assurance refusée 🧾"
+  ],
+  "hashtags": {
+   "tiktok": "#gtavi #chowh1 #gta6gameplay #gta6français #gamingfr"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b0914793244447f40545c2c"
+  }
+ },
+ {
+  "date": "2026-11-27",
+  "type": "clip_long",
+  "streamer": "Domingo",
+  "file": "clips/2026-11-27/domingo_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "domingo EphemeralVictoriousDiamondWOOP (poteau, cut 2-27s)",
+   "domingo PoisedAstuteShallotGingerPower (moto, cut 32-42s)",
+   "domingo TardyTenuousSrirachaNerfRedBlaster (voiture en feu, cuts 7-18 et 33-47s)"
+  ],
+  "pops": [
+   "Le poteau 1 - 0 Domingo 🏆",
+   "Héros, mais en retard 🚒"
+  ],
+  "hashtags": {
+   "tiktok": "#grandtheftauto6 #domingo #gta6vicecity #gta6fr #jeuxvidéo",
+   "youtube": "#gtavi #domingo #gta6gameplay #gta6fr #ps5"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b091479e1852a09f9bb77da",
+   "youtube_17:52": "6b091487776ce21276eada77"
+  }
+ },
+ {
+  "date": "2026-11-28",
+  "type": "clip_court",
+  "streamer": "Michou",
+  "file": "clips/2026-11-28/michou_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "double",
+  "clip_ids": [
+   "michou SwissEnticingHedgehogTebowing (camion, 0-14s)"
+  ],
+  "pops": [
+   "Priorité : zéro 🚚"
+  ],
+  "hashtags": {
+   "tiktok": "#gtavi #michou #gta6gameplay #gta6français #jeuxvidéo",
+   "youtube": "#grandtheftauto6 #michou #gta6gameplay #gta6fr #ps5"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b0a63bd561a7238eb0951f7",
+   "youtube_29/11_16:07": "6b0a63cd23fb5b77001ffdad"
+  }
+ },
+ {
+  "date": "2026-11-28",
+  "type": "clip_court",
+  "streamer": "Kai Cenat",
+  "file": "clips/2026-11-28/kai_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "kaicenat GenerousSnappyGuanacoTwitchRaid (poursuite, cut 2-23s)"
+  ],
+  "pops": [
+   "La police ne lâche rien 🚓"
+  ],
+  "hashtags": {
+   "tiktok": "#gta6 #kaicenat #vicecity #gta6fr #gamingfr"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b0a63cb2c03a99f4af3589a"
+  }
+ },
+ {
+  "date": "2026-11-28",
+  "type": "clip_long",
+  "streamer": "Antoine Daniel",
+  "file": "clips/2026-11-28/antoine_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "antoinedaniel KathishStormyPoultry4Head (cut 7.8-27.2s)",
+   "antoinedaniel FamousDaintyLadiesPartyTime (0-16s)",
+   "antoinedaniel CaringFlirtyThymeBabyRage (0-9s)",
+   "antoinedaniel UnsightlyBoringKiwiRitzMitz (avion, cut 36-54.5s)"
+  ],
+  "pops": [
+   "Spoiler : ça va pas durer 👀",
+   "Les colis arriveront jamais 📦"
+  ],
+  "hashtags": {
+   "tiktok": "#grandtheftauto6 #antoinedaniel #gta6vicecity #gta6infos #jeuxvideofr",
+   "youtube": "#gtavi #gta6gameplay #antoinedaniel #gta6français #gaming"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b0a63cc4b2df15c6e3fce5e",
+   "youtube_18:25": "6b0a63cdeab081a3f526a2e7"
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "type": "clip_court",
+  "streamer": "Tonton",
+  "file": "clips/2026-11-29/tonton_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "double",
+  "clip_ids": [
+   "tonton IntelligentBlitheDurian (conduite auto, cut 25-46.5s)"
+  ],
+  "pops": [
+   "Même le GPS a peur 🗺️"
+  ],
+  "hashtags": {
+   "tiktok": "#gta6 #tonton #gta6gameplay #gta6fr #gamingfr"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b0bb68405c379b2d0167d0a"
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "type": "clip_court",
+  "streamer": "Gotaga",
+  "file": "clips/2026-11-29/gotaga_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "gotaga ArbitraryCulturedClintOneHand (camion-citerne, cut 11-32.5s)"
+  ],
+  "pops": [
+   "Le code ? En option 🚧"
+  ],
+  "hashtags": {
+   "tiktok": "#gtavi #gotaga #vicecity #gta6français #jeuxvideofr",
+   "youtube": "#grandtheftauto6 #gotaga #gta6gameplay #gta6français #ps5"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b0bb68d12dbc1ecdeeee25c",
+   "youtube_30/11_16:34": "6b0bb699c2c05b6cf4cd8e72"
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "type": "clip_long",
+  "streamer": "Chowh1",
+  "file": "clips/2026-11-29/chowh1_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "chowh1 TriangularScrumptiousGiraffe (éjection, 2-16.8s)",
+   "chowh1 CooperativeMushyAnt (parachute, 24-46s)",
+   "chowh1 GlamorousAntediluvianWoodcock (trop confiant, 0-23.5s)"
+  ],
+  "pops": [
+   "Le parachute a dit non 🪂",
+   "La confiance, ça se paie 🫡"
+  ],
+  "hashtags": {
+   "tiktok": "#grandtheftauto6 #chowh1 #gta6vicecity #gta6infos #gaming",
+   "youtube": "#gta6 #chowh1 #gta6gameplay #gta6fr #jeuxvideofr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b0bb68e3205bd599517305e",
+   "youtube_18:49": "6b0bb68f5d4376bde307350a"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "type": "clip_court",
+  "streamer": "Antoine Daniel",
+  "file": "clips/2026-11-30/antoine_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "antoinedaniel UninterestedSparklingSandwichCurseLit (camion couché, cut 2.5-23s)"
+  ],
+  "pops": [
+   "Le camion fait la sieste 😴"
+  ],
+  "hashtags": {
+   "tiktok": "#gta6 #antoinedaniel #gta6gameplay #gta6fr #jeuxvidéo",
+   "youtube": "#gtavi #antoinedaniel #vicecity #gta6fr #jeuxvideofr"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b0d0b086d016b61870a33cd",
+   "youtube_01/12_17:05": "6b0d0b0bf861a56d875d09f0"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "type": "clip_court",
+  "streamer": "Helydia",
+  "file": "clips/2026-11-30/helydia_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "helydia UnsightlyRealCrocodilePrimeMe (hydravion, cut 20.5-40.5s)"
+  ],
+  "pops": [
+   "Vol annulé 🧳"
+  ],
+  "hashtags": {
+   "tiktok": "#gtavi #helydia #leonida #gta6français #gamingfr"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b0d0b096d016b61870a33da"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "type": "clip_long",
+  "streamer": "Michou",
+  "file": "clips/2026-11-30/michou_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "michou DeliciousStrongTrayCopyThis (avion, 8-27s)",
+   "michou SecretiveBluePizzaPlanking (tank, 1-23s)",
+   "michou SourPuzzledUdonDatBoi (monster truck, 4.5-26.5s)"
+  ],
+  "pops": [
+   "Avion en carton 📦",
+   "Discrétion : 0 sur 10 🤫"
+  ],
+  "hashtags": {
+   "tiktok": "#grandtheftauto6 #michou #gta6vicecity #gta6infos #jeuxvideofr",
+   "youtube": "#gta6 #michou #gta6gameplay #gta6français #gaming"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b0d0b096d016b61870a33e6",
+   "youtube_19:20": "6b0d0b0accd886702863713f"
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "type": "clip_court",
+  "streamer": "Tonton",
+  "file": "clips/2026-12-01/tonton_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "tonton ZanyHappyTarsierStoneLightning (turbo, 0-21s)"
+  ],
+  "pops": [
+   "Mécano en formation 🧰"
+  ],
+  "genre": "reaction",
+  "hashtags": {
+   "tiktok": "#gta6 #tonton #gta6gameplay #reaction #clipsfr",
+   "youtube": "#GTA6 #GTA6Reaction #Tonton"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b0e5b0ab9110ad283505eca",
+   "youtube_02/12_17:30": "6b0e5b1acf30ce2bf042b3c8"
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "type": "clip_court",
+  "streamer": "IShowSpeed",
+  "file": "clips/2026-12-01/speed_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "ishowspeed ObliquePlainInternBleedPurple (code téléphone, 13-33.5s)"
+  ],
+  "pops": [
+   "On y croyait presque 🤞"
+  ],
+  "genre": "drole",
+  "hashtags": {
+   "tiktok": "#gta6 #ishowspeed #gta6gameplay #funnyclips #twitchfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #IShowSpeed"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b0e5b1868b7b13eb0e21f6e",
+   "youtube_19:45": "6b0e5b1a0da1630b29c794ca"
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "type": "clip_long",
+  "streamer": "Hctuan",
+  "file": "clips/2026-12-01/hctuan_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "hctuan AnimatedOptimisticSoymilkTheThing (0.5-24.5s)",
+   "hctuan RepletePopularStapleLitty (18-40s)",
+   "hctuan PlayfulThankfulSamosaBudBlast (3-19.5s)"
+  ],
+  "pops": [
+   "L'amour rend aveugle 🙈",
+   "Le garage dit non merci 🔧"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gta6 #hctuan #gta6gameplay #gtacrash #clipsfr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b0e5b19a02cd6a7933939e9"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "type": "clip_court",
+  "streamer": "Altair",
+  "file": "clips/2026-12-02/altair_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "altair FastOptimisticOryxYouWHY (ours géants, cut 7-28.5s)"
+  ],
+  "pops": [
+   "Baignade surprise 🏊"
+  ],
+  "genre": "decouverte",
+  "hashtags": {
+   "tiktok": "#gtavi #altair #gta6gameplay #leonida #vicecity",
+   "youtube": "#GTA6 #ViceCity #Altair"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b0facbd12126b6c4aecf8f8",
+   "youtube_20:15": "6b0faccdf77e1a4f4ab3ed44"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "type": "clip_court",
+  "streamer": "Domingo",
+  "file": "clips/2026-12-02/domingo_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "domingo SuspiciousAntsyKumquatBlargNaut (pont, cut 18.5-39.5s)"
+  ],
+  "pops": [
+   "Pont 1, Domingo 0 😂"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #domingo #gta6fr #gtacrash #clipsfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #Domingo"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b0facbe24f716916cb66936",
+   "youtube_03/12_18:05": "6b0faccd4d8d8b8a7368860d"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "type": "clip_long",
+  "streamer": "Chowh1",
+  "file": "clips/2026-12-02/chowh1_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "chowh1 DelightfulSilkyOilNotLikeThis (moto, 8-60s)",
+   "chowh1 AntediluvianEnthusiasticSnakeDancingBanana (hélico, 0-7.5s)"
+  ],
+  "pops": [
+   "Mission impossible ? 🏍️",
+   "L'hélico a dit non 🚁"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gta6 #chowh1 #gta6gameplay #gtacars #gtapolice"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b0facbe3d58337e6332583e"
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "type": "clip_court",
+  "streamer": "Michou",
+  "file": "clips/2026-12-03/michou_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "michou EagerDignifiedTruffleBrainSlug (billard, cut 26.5-47s)"
+  ],
+  "pops": [
+   "Si près, si loin 🤏"
+  ],
+  "genre": "reaction",
+  "hashtags": {
+   "tiktok": "#gta6 #michou #gta6gameplay #streamerreaction #twitchfr",
+   "youtube": "#GTA6 #GTA6Reaction #Michou"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b10fc2f580499d9eb19be4d",
+   "youtube_04/12_18:30": "6b10fc3229c7a3183cd12890"
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "type": "clip_court",
+  "streamer": "Hctuan",
+  "file": "clips/2026-12-03/hctuan_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "hctuan InexpensiveHedonisticKimchiYouDontSay (avion, cut 3-23s)"
+  ],
+  "pops": [
+   "Créneau à revoir 🅿️"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gta6 #hctuan #gta6gameplay #gtacrash #twitchfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #Hctuan"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b10fc30626c15ea56ccc71c",
+   "youtube_20:40": "6b10fc31d3dcc50e951968fe"
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "type": "clip_long",
+  "streamer": "Jiraya",
+  "file": "clips/2026-12-03/jiraya_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "jiraya BombasticPlausibleGoatMoreCowbell (voiture en feu, 1-30s)",
+   "jiraya SavoryColdbloodedWaffleVoHiYo (véhicule abîmé, 0-29s)"
+  ],
+  "pops": [
+   "Écolo mais inflammable 🔋",
+   "Deuxième caisse, même sort ? 👀",
+   "On pousse tous ensemble 💪"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gta6 #jiraya #gta6gameplay #gtacars #twitchfr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b10fc30adf32680e8ef1e43"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "source": "clips Twitch publics",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "streamer": "Antoine Daniel",
+  "file": "clips/2026-12-04/antoine_court.mp4",
+  "clip_ids": [
+   "antoinedaniel SucculentSincereChowderPrimeMe (drone, cut 5-23.5s)"
+  ],
+  "pops": [
+   "Pilote de l'année 🏆",
+   "Retour à la camionnette 🚐"
+  ],
+  "genre": "drole",
+  "hashtags": {
+   "tiktok": "#gtavi #antoinedaniel #gta6gameplay #momentculte #twitchclips",
+   "youtube": "#GTA6 #GTA6FunnyMoments #AntoineDaniel"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b124d2afc086d240f25d25a",
+   "youtube_21:05": "6b124d2cf33bf60cfdaf3169"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "source": "clips Twitch publics",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "streamer": "IShowSpeed",
+  "file": "clips/2026-12-04/speed_court.mp4",
+  "clip_ids": [
+   "ishowspeed SaltyNurturingLemurTheTarFu (alligator, cut 21-43s)"
+  ],
+  "pops": [
+   "Le marais a des dents 🦷",
+   "Respect, le croco 🫡"
+  ],
+  "genre": "decouverte",
+  "hashtags": {
+   "tiktok": "#gtavi #ishowspeed #gta6gameplay #openworld #twitchclips",
+   "youtube": "#GTA6 #ViceCity #IShowSpeed"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b124d2bfc086d240f25d261",
+   "youtube_05/12_18:55": "6b124d2da18c5738a0189dca"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "source": "clips Twitch publics",
+  "music": null,
+  "layout": "split",
+  "type": "clip_long",
+  "streamer": "MisterMV",
+  "file": "clips/2026-12-04/mistermv_long.mp4",
+  "clip_ids": [
+   "mistermv MagnificentEvilWolfPipeHype (pick-up, 2-26s)",
+   "mistermv ProductivePiercingBunnyTheRinger (moto, 5-18s)",
+   "mistermv NaiveNeighborlyChickenJebaited (hélico, 8-31s)"
+  ],
+  "pops": [
+   "Les roues vers le ciel 🙃",
+   "Les rails : 2, lui : 0 🛤️",
+   "Là, ça devient sérieux 😬"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #mistermv #gta6gameplay #gtachase #twitchclips"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b124d2c26d491603714f792"
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "type": "clip_court",
+  "streamer": "Anyme",
+  "file": "clips/2026-12-05/anyme_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "anyme023 ColdbloodedSlipperyPieSquadGoals (parachute, cut 0-19.8s)"
+  ],
+  "pops": [
+   "Atterrissage : 2/10 🌿",
+   "Le public adore 👏"
+  ],
+  "genre": "drole",
+  "hashtags": {
+   "tiktok": "#gta6 #anyme #gta6clips #funnygaming #twitchfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #Anyme"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b139e1b49ae8d6613848c1e",
+   "youtube_21:30": "6b139e1d7dfe7571aa2e9f2e"
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "type": "clip_court",
+  "streamer": "Berlu",
+  "file": "clips/2026-12-05/berlu_court.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "berlu HotRoundRaisinTheTarFu (éjecté sur le pont, cut 10-30s)"
+  ],
+  "pops": [
+   "Balade tranquille 🌙",
+   "Sans la voiture 🫠",
+   "C'était court 🪦"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #berlu #gta6fr #gtacrash #streamerfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #Berlu"
+  },
+  "posts": {
+   "tiktok_auto_17:00": "6b139e1bfe86ae8840af00e3",
+   "youtube_06/12_19:20": "6b139e1e791eaf0af2538d89"
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "type": "clip_long",
+  "streamer": "Chowh1",
+  "file": "clips/2026-12-05/chowh1_long.mp4",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "clip_ids": [
+   "chowh1 RelentlessLuckyWrenShazBotstix (voiture à l'eau, 3-24s)",
+   "chowh1 ProductiveHotBisonLeeroyJenkins (vélo, 1-16s)",
+   "chowh1 MoistAmorphousDuckFreakinStinkin (carrière, 0-22s)"
+  ],
+  "pops": [
+   "Rouge en travers 🚗",
+   "Salto offert 🤸",
+   "Option sous-marin 🐟",
+   "À vélo, prudemment 🚲",
+   "Fin de parcours 💀",
+   "La carrière, tout droit ⛏️",
+   "Pause inventaire 🎒",
+   "Négociation tendue 😬"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gta6 #chowh1 #gta6gameplay #gtacars #twitchclips"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b139e1cfe86ae8840af00eb"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "tribunal_long",
+  "serie": "tribunal",
+  "streamer": "Skyrroz + Michou",
+  "file": "clips/2026-12-06/tribunal.mp4",
+  "clip_ids": [
+   "skyrroztv LongFurtiveKoalaTBCheesePull-24XmsTDGsiI (inconnue dans la caisse, 0-22s)",
+   "michou CovertAffluentChickpeaDoritosChip-vbnFFo (accident, 0-20s)"
+  ],
+  "genre": "reaction",
+  "hashtags": {
+   "tiktok": "#gtavi #skyrroztv #gta6gameplay #clipsfr #twitchfr"
+  },
+  "posts": {
+   "tiktok_auto_18:00": "6b14efd29d3e332d6f9ed1a5"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 plantages en véhicule",
+  "streamer": "Altair, Anyme, Kai Cenat",
+  "file": "clips/2026-12-06/classement.mp4",
+  "clip_ids": [
+   "altair VainPleasantBaconFeelsBadMan-QELNFEBb2qL (n°3, 0-19s)",
+   "anyme023 TsundereCrowdedSeahorsePartyTime--jl6jYF (n°2, 1-21s)",
+   "kaicenat GentleCredulousCattleTBTacoRight-0LK0Cvu (n°1, 9-29s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #kaicenat #gta6gameplay #gtacrash #clipsfr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b14efd3841e299154e3865a"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Kai Cenat",
+  "file": "clips/2026-12-06/kai_court.mp4",
+  "clip_ids": [
+   "kaicenat GentleCredulousCattleTBTacoRight (9-29s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6FunnyMoments #KaiCenat"
+  },
+  "posts": {
+   "youtube_06/12_22:00": "6b14efd1917a597feb8e2662"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Skyrroz",
+  "file": "clips/2026-12-06/skyrroz_court.mp4",
+  "clip_ids": [
+   "skyrroztv LongFurtiveKoalaTBCheesePull (8-31s, verdict INNOCENT)"
+  ],
+  "genre": "reaction",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6Reaction #Skyrroz"
+  },
+  "posts": {
+   "youtube_07/12_19:50": "6b14efd21c202fc1dc5737c4"
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "tribunal_long",
+  "serie": "tribunal",
+  "streamer": "Tonton + Jiraya",
+  "file": "clips/2026-12-07/tribunal.mp4",
+  "clip_ids": [
+   "tonton HelpfulRacyGazelleTwitchRaid (pare-choc, 3-24.5s, INNOCENT)",
+   "jiraya IcyExuberantTriangleBuddhaBar (poursuite, 0-16.5s, COUPABLE)"
+  ],
+  "genre": "reaction",
+  "hashtags": {
+   "tiktok": "#gtavi #tonton #gta6clips #gamingreaction #twitchfr"
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 moments les plus fous",
+  "streamer": "Domingo, Wisethug, Kai Cenat",
+  "file": "clips/2026-12-07/classement.mp4",
+  "clip_ids": [
+   "domingo HumbleAffluentSandpiperRitzMitz (n°3, 0-20s)",
+   "wisethug ProductiveSuspiciousWaspGingerPower (n°2, 2-22s)",
+   "kaicenat KathishStupidSkunkBuddhaBar (n°1, 8-28s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #kaicenat #gta6clips #leonida #vicecity"
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Kai Cenat",
+  "file": "clips/2026-12-07/kai_court.mp4",
+  "clip_ids": [
+   "kaicenat KathishStupidSkunkBuddhaBar (8-28s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6FunnyMoments #KaiCenat"
+  },
+  "posts": {
+   "youtube_07/12_22:25": "6b164147117ae9adccf4da80"
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "music": null,
+  "source": "clips Twitch publics",
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Tonton",
+  "file": "clips/2026-12-07/tonton_court.mp4",
+  "clip_ids": [
+   "tonton HelpfulRacyGazelleTwitchRaid (10-34s, INNOCENT)"
+  ],
+  "genre": "reaction",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6Reaction #Tonton"
+  },
+  "posts": {
+   "youtube_08/12_20:15": "6b164148117ae9adccf4dac2"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Souenito",
+  "source": "youtube:gYQmnwxaKp4",
+  "file": "clips/2026-12-08/souenito_court.mp4",
+  "clip_ids": [
+   "gYQmnwxaKp4 Idizy best-of (souenito, 148-170s)"
+  ],
+  "genre": "drole",
+  "hashtags": {
+   "tiktok": "#gtavi #souenito #gta6fr #gamingmoments #streamerfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #Souenito"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b179632878d129d8541a7f4",
+   "youtube_09/12_14:30": "6b179634a28b87b0a418f09c"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "music": null,
+  "layout": "split",
+  "type": "tribunal_long",
+  "serie": "tribunal",
+  "streamer": "Michou + Etoiles",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-12-08/tribunal.mp4",
+  "clip_ids": [
+   "michou AmericanAbstemiousPlumSuperVinlin (fusillade, 2-28s, COUPABLE)",
+   "etoiles FrozenAbnegateCasetteYouDontSay (feinte accident, 0-17.5s, COUPABLE)"
+  ],
+  "genre": "reaction",
+  "hashtags": {
+   "tiktok": "#gtavi #michou #gta6fr #gamingreaction #streamerfr"
+  },
+  "posts": {
+   "tiktok_auto_18:00": "6b179632bfc69dccf97add31"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "music": null,
+  "layout": "split",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 pires galères de la semaine",
+  "streamer": "Skyrroz, Gom4rt, Altair",
+  "source": "Twitch + youtube:gYQmnwxaKp4",
+  "file": "clips/2026-12-08/classement.mp4",
+  "clip_ids": [
+   "skyrroztv FunRelatedScallionFailFish (n°3, 6-26s)",
+   "gYQmnwxaKp4 gom4rt (n°2, 119-139s)",
+   "altair SpikyPoliteFishSaltBae (n°1, 9-30s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gta6 #altair #gta6clips #gtacrash #twitchfr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b179633c19fc92d78f5e0f1"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Altair",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-12-08/altair_court.mp4",
+  "clip_ids": [
+   "altair SpikyPoliteFishSaltBae (9-30s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6FunnyMoments #Altair"
+  },
+  "posts": {
+   "youtube_09/12_20:40": "6b17963594f7f1d40f71c403"
+  }
+ }
 ]
