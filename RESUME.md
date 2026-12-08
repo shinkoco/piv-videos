@@ -1,4 +1,4 @@
-# Partners in Vice : résumé opérationnel (RUNBOOK.md reste la référence ; réécrit le 06/12/2026)
+# Partners in Vice : résumé opérationnel (RUNBOOK.md reste la référence ; réécrit le 08/12/2026)
 ## Priorités
 - ACCROCHE (06/12) : la bulle d'accroche ne couvre jamais la tête du streamer (split : au milieu y=790), réglé dans make_reaction.py, ne pas forcer "hook_y". Cam = crop au ratio ~1,42 (vérifier sur image).
 - TOUT EN AUTOMATIQUE, jamais de brouillon ni de rappel manuel. Refus : ne pas contourner, réessayer, puis alerts. channel.drafts = [].
@@ -9,11 +9,13 @@
 - TikTok : Zernio 6afc525031be0a779a30b36e (jamais Tamko 6af7635df038e4d78c1b8569). YouTube : Buffer 6afa0f34ece6dfde5fd78fb8 (org 6afa0ec6b734c24f5af94d04). Ne pas toucher aux autres chaînes.
 - Vidéos : clips/AAAA-MM-JJ/*.mp4, servies par https://raw.githubusercontent.com/shinkoco/piv-videos/main/<chemin> ; supprimer celles de plus de 7 jours.
 - Installation : pip install --break-system-packages -q yt-dlp faster-whisper numpy pillow ; vérifier ffmpeg.
-## NOUVEL ANGLE « SÉRIES » (05/12, prime sur tout format antérieur) : 2 vidéos/jour, TOUTES de 61-70 s (plus aucun court TikTok), 5 streamers distincts/jour, 1 US max
+## NOUVEL ANGLE « SÉRIES » (05/12 + 07/12) : 3 TikTok/jour, 6 créateurs distincts/jour, 1 US max
+- 12:00 COURT standard (07/12) : 15-25 s, beau clip de préférence d'un YOUTUBEUR (release « sources »), "tease", make_reaction "short": true + "streamer" (étiquette « GTA 6 · <créateur> ») ; part aussi en Short YouTube.
+- CHARTE v3 (07/12) : carte d'accroche alignée à gauche avec étiquette de série (violet Classement, magenta Tribunal), sous-titres encart blanc mot violet ; géré par make_reaction.py ("serie", "label", "streamer"). Vérifier la résolution de la source (certains clips Twitch sont en 2560x1440 : cam en pixels de la source).
 - 21:00 « CLASSEMENT DE VICE CITY » : thème libre choisi d'après les meilleurs clips (jamais imposé, jamais répété dans la semaine) ; 3 clips de 3 streamers de 19-21 s (n°3, n°2, n°1 le meilleur en dernier) ; spec {theme, next "Demain : …", items[rank 3,2,1 = spec make_reaction avec hook, cam, parts[1 src+cut 19-21 s, subs, emojis, pops], PAS de tease]} ; python3 tools/make_classement.py spec.json out.mp4 (erreur si hors 61-70 s). Légende : « Classement de Vice City : <thème> dans GTA 6 (n°3 X, n°2 Y, n°1 Z). Ton n°1 ? 👇 ».
 - 18:00 « TRIBUNAL DE VICE CITY » : 2 affaires de 2 streamers différents ; spec {next, affaires[2]{hook "Coupable ou innocent ? ⚖️", cam, src, cut ~20-22 s avant la chute, verdict_cut 6-7 s, verdict "COUPABLE 🔨"|"INNOCENT ✅", subs, emojis, pops}} ; python3 tools/make_tribunal.py spec.json out.mp4. Légende : « Tribunal de Vice City : 2 affaires, 2 verdicts dans GTA 6. Ton verdict ? 👇 ».
 - BONUS « Ce que tu n'as pas vu dans GTA 6 » : max 1/semaine, à la place du Tribunal, seulement si un détail est vérifié.
-- YouTube : 2 Shorts courts (15-25 s, make_reaction "short": true) = extraits des 2 vidéos (n°1 du classement ; une affaire + verdict). Les longs restent TikTok.
+- YouTube : 2 Shorts courts/24 h = le court de 12:00 + le n°1 du classement ("serie": "classement", "label": "Classement · N°1"). Les longs restent TikTok.
 - Sources : `python3 tools/clips.py LAST_WEEK` (+ LAST_DAY ; Twitch publics, tools/streamers.json ; l'erreur d'enum vient d'un argument invalide). Choisir les thèmes d'après les clips. cam = crop dans la source 1280x720 (vérifier sur une image). FR d'abord, 1 US/jour max (sous-titres FR). Jamais un moment de published.json. "serie" dans published.json = classement|tribunal|backup|extrait.
 - Sources YouTube en complément (jamais bloquant, sans alerte) : release « sources » (gh api repos/shinkoco/piv-videos/releases), ignorer ids de sources/done.txt ; légende « 🎥 <Créateur> sur YouTube », "source": "youtube:<id>" ; ajouter jusqu'à 4 lignes « id | lien | début | fin » à sources/todo.txt si < 4 en attente (10 max ; vidéos horizontales de créateurs, extrait ≤ 10 min ; recherche : yt-dlp --flat-playlist --print ...) ; épuisée = id dans done.txt ; une phrase dans les notes.
 - OBJECTIF > 1 000 vues de moyenne, bilan mi-janvier ; VERDICT FERME le 19/12 (abonnés vs 61 du 23/11).
