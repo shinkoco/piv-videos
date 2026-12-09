@@ -1418,5 +1418,91 @@
   "posts": {
    "youtube_09/12_20:40": "6b17963594f7f1d40f71c403"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Xari",
+  "source": "youtube:sQ-C42FZ3Sk",
+  "file": "clips/2026-12-09/xari_court.mp4",
+  "clip_ids": [
+   "sQ-C42FZ3Sk xari (211-233s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #xari #gta6gameplay #twitchfr #streamerfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #Xari"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b18f2ef58aafb17406c25d1",
+   "youtube": "non programmé (Buffer refuse l'upload)"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "music": null,
+  "layout": "split",
+  "type": "tribunal_long",
+  "serie": "tribunal",
+  "streamer": "Michou + Chowh1",
+  "source": "youtube:sQ-C42FZ3Sk",
+  "file": "clips/2026-12-09/tribunal.mp4",
+  "clip_ids": [
+   "sQ-C42FZ3Sk michou (271-294s, COUPABLE)",
+   "sQ-C42FZ3Sk chowh1 (241-270s, INNOCENT)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #michou #gta6gameplay #gtapolice #twitchfr"
+  },
+  "posts": {
+   "tiktok_auto_18:00": "6b18f2f09d29a80c69ffd7e5"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "music": null,
+  "layout": "split",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 crashs les plus fous",
+  "streamer": "Gotaga, Squeezie, Kameto",
+  "source": "youtube:sQ-C42FZ3Sk",
+  "file": "clips/2026-12-09/classement.mp4",
+  "clip_ids": [
+   "sQ-C42FZ3Sk gotaga (n°3, 340-360s)",
+   "sQ-C42FZ3Sk squeezie (n°2, 193-213s)",
+   "sQ-C42FZ3Sk kameto (n°1, 140-152+160-168s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #kameto #gta6gameplay #gtacrash #twitchfr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b18f2f19d29a80c69ffd7f5"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Kameto",
+  "source": "youtube:sQ-C42FZ3Sk",
+  "file": "clips/2026-12-09/kameto_court.mp4",
+  "clip_ids": [
+   "sQ-C42FZ3Sk kameto (140-152+160-168s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6FunnyMoments #Kameto"
+  },
+  "posts": {
+   "youtube": "non programmé (Buffer refuse l'upload)"
+  }
  }
 ]

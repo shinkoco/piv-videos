@@ -2,15 +2,15 @@
   "updated": "2026-12-08T06:35:00+01:00",
   "date_label": "Lundi 7 décembre",
   "alerts": [
-    "Partners in Vice : les vidéos du 09/12 n'ont pas pu être faites (court 12:00, Tribunal 18:00, Classement 21:00) : les clips Twitch publics du jour sont trop faibles ou inutilisables (scènes explicites, séquences sans action, créateurs déjà utilisés) et je n'ai pas publié de contenu à moitié fini. Rien n'est programmé sur TikTok aujourd'hui ; les 2 Shorts YouTube du 09/12 (14:30 et 20:40) partent normalement."
+    "Partners in Vice : les 2 Shorts YouTube du 10/12 (Xari et Kameto) n'ont pas pu être programmés : le connecteur Buffer refuse l'envoi des vidéos (« permission supplémentaire requise »). Mathieu doit reconnecter Buffer dans les réglages des connecteurs avec l'accès complet ; les vidéos sont prêtes dans clips/2026-12-09/ (xari_court.mp4, kameto_court.mp4)."
   ],
   "channel": {
     "name": "Partners in Vice",
     "headline": [
       "3 TikTok programmés aujourd'hui,",
-      "2 Shorts YouTube demain"
+      "YouTube bloqué (Buffer à reconnecter)"
     ],
-    "summary": "Court Souenito à midi, Tribunal à 18:00, Classement « pires galères » à 21:00.",
+    "summary": "Court Xari à midi, Tribunal Michou/Chowh1 à 18:00, Classement « Les 3 crashs les plus fous » à 21:00.",
     "followers": {
       "label": "Abonnés TikTok",
       "value": 61,
@@ -20,40 +20,35 @@
       {
         "platform": "TikTok",
         "time": "12:00",
-        "title": "Court : Souenito « c'est pas moi »",
+        "title": "Court : Xari « Tout explose »",
         "status": "programmé"
       },
       {
         "platform": "TikTok",
         "time": "18:00",
-        "title": "Tribunal de Vice City : Michou, Etoiles",
+        "title": "Tribunal de Vice City : Michou, Chowh1",
         "status": "programmé"
       },
       {
         "platform": "TikTok",
         "time": "21:00",
-        "title": "Classement : les 3 pires galères de la semaine",
+        "title": "Classement : les 3 crashs les plus fous",
         "status": "programmé"
       },
       {
         "platform": "YouTube",
-        "time": "20:15",
-        "title": "Short Tonton (programmé hier)",
+        "time": "14:30",
+        "title": "Short Souenito (programmé hier)",
         "status": "programmé"
-      }
-    ],
-    "upcoming": [
-      {
-        "platform": "YouTube",
-        "date": "09/12 14:30",
-        "title": "Short Souenito"
       },
       {
         "platform": "YouTube",
-        "date": "09/12 20:40",
-        "title": "Short Altair (n°1 du classement)"
+        "time": "20:40",
+        "title": "Short Altair (programmé hier)",
+        "status": "programmé"
       }
     ],
+    "upcoming": [],
     "trend": {
       "labels": [
         "29/11",
@@ -1573,10 +1568,11 @@
       ]
     },
     "notes": [
-      "09/12 : aucun post en erreur la veille (Zernio et Buffer propres).",
-      "Clips écartés : Anyme « C'est de l'art » (scène suggestive), 2 clips de piscine et une scène explicite (Kai Cenat, Noah Lunsi/autre), moto d'Altair sans moment fort, singes de Berlu trop faible.",
-      "Sources YouTube : 6 vidéos en attente dans la release (La Crème de Twitch, L'Extra, GTA 6 Clips, Guavamations, Zynxize), non exploitées ce passage ; Idizy (gYQmnwxaKp4) épuisée, ajoutée à done.txt.",
-      "Piste pour Mathieu : si ça se répète, relâcher la règle des 6 créateurs distincts par jour ou accepter plus de sources YouTube."
+      "Reprise après une 1re tentative ratée : les clips Twitch du jour étaient faibles, les vidéos ont été faites à partir des sources YouTube (L'Extra, release « sources »).",
+      "Classement du jour : « Les 3 crashs les plus fous » (Gotaga, Squeezie, Kameto). Court : Xari. Tribunal : Michou (coupable) et Chowh1 (innocent).",
+      "Sources YouTube : L'Extra (sQ-C42FZ3Sk) utilisée pour les 6 clips ; 5 autres sources en attente (La Crème de Twitch, GTA 6 Clips, Guavamations, Zynxize), todo.txt déjà à 6 lignes.",
+      "Shorts YouTube Xari et Kameto prêts mais non programmés (Buffer refuse l'envoi des vidéos) : à reprogrammer dès la reconnexion, à partir du 10/12 15:00 et 21:10.",
+      "Clips écartés : Anyme « C'est de l'art », scènes de piscine et scène explicite (Kai Cenat, Noah Lunsi)."
     ],
     "analyses": [
       {
