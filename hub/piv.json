@@ -1,14 +1,12 @@
 {
   "updated": "2026-12-08T06:35:00+01:00",
   "date_label": "Lundi 7 décembre",
-  "alerts": [
-    "Partners in Vice : les 2 Shorts YouTube du 10/12 (Xari et Kameto) n'ont pas pu être programmés : le connecteur Buffer refuse l'envoi des vidéos (« permission supplémentaire requise »). Mathieu doit reconnecter Buffer dans les réglages des connecteurs avec l'accès complet ; les vidéos sont prêtes dans clips/2026-12-09/ (xari_court.mp4, kameto_court.mp4)."
-  ],
+  "alerts": [],
   "channel": {
     "name": "Partners in Vice",
     "headline": [
       "3 TikTok programmés aujourd'hui,",
-      "YouTube bloqué (Buffer à reconnecter)"
+      "2 Shorts YouTube demain"
     ],
     "summary": "Court Xari à midi, Tribunal Michou/Chowh1 à 18:00, Classement « Les 3 crashs les plus fous » à 21:00.",
     "followers": {
@@ -48,7 +46,18 @@
         "status": "programmé"
       }
     ],
-    "upcoming": [],
+    "upcoming": [
+      {
+        "platform": "YouTube",
+        "date": "10/12 15:00",
+        "title": "Short Xari « Tout explose »"
+      },
+      {
+        "platform": "YouTube",
+        "date": "10/12 21:10",
+        "title": "Short Kameto (n°1 du classement)"
+      }
+    ],
     "trend": {
       "labels": [
         "29/11",
@@ -1571,8 +1580,8 @@
       "Reprise après une 1re tentative ratée : les clips Twitch du jour étaient faibles, les vidéos ont été faites à partir des sources YouTube (L'Extra, release « sources »).",
       "Classement du jour : « Les 3 crashs les plus fous » (Gotaga, Squeezie, Kameto). Court : Xari. Tribunal : Michou (coupable) et Chowh1 (innocent).",
       "Sources YouTube : L'Extra (sQ-C42FZ3Sk) utilisée pour les 6 clips ; 5 autres sources en attente (La Crème de Twitch, GTA 6 Clips, Guavamations, Zynxize), todo.txt déjà à 6 lignes.",
-      "Shorts YouTube Xari et Kameto prêts mais non programmés (Buffer refuse l'envoi des vidéos) : à reprogrammer dès la reconnexion, à partir du 10/12 15:00 et 21:10.",
-      "Clips écartés : Anyme « C'est de l'art », scènes de piscine et scène explicite (Kai Cenat, Noah Lunsi)."
+      "Clips écartés : Anyme « C'est de l'art », scènes de piscine et scène explicite (Kai Cenat, Noah Lunsi).",
+      "Shorts YouTube Xari (10/12 15:00) et Kameto (10/12 21:10) programmés après reconnexion de Buffer, règle des 24 h glissantes respectée."
     ],
     "analyses": [
       {
