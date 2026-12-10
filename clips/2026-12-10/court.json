@@ -1,0 +1,5 @@
+{"short": true, "serie": "court", "streamer": "ZeratoR", "layout": "split", "music": null,
+ "hook": "Il repeint un mur", "cam": [1472, 580, 330, 232], "tease": [11, 13.5],
+ "parts": [{"src": "creme.mp4", "cut": [393, 413.5],
+   "subs": [[1, 3, "« Dommage qu'il y ait les ", "raccords", " ! »"], [6, 11, "« Ils ont dit : je veux voler des ", "voitures", " ! »"], [11, 13.5, "« J'ai pas attendu ", "13 ans", " pour ça ! »"], [13.5, 17, "« Fais un peu de ", "placo", " ! »"]],
+   "emojis": [[11.5, 13, "😭"]], "pops": [[3.5, 5.5, "LE RÊVE 🎨"]]}]}
