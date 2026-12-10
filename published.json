@@ -1504,5 +1504,91 @@
   "posts": {
    "youtube_10/12_21:10": "6b18f39b03621d507175193a"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "ZeratoR",
+  "source": "youtube:yiUcnQKe4Cs",
+  "file": "clips/2026-12-10/zerator_court.mp4",
+  "clip_ids": [
+   "yiUcnQKe4Cs zerator (393-413.5s)"
+  ],
+  "genre": "drole",
+  "hashtags": {
+   "tiktok": "#gtavi #zerator #gta6clips #fourire #gamingfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #ZeratoR"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b1a3986b9af9b857f8f9180",
+   "youtube_11/12_15:20": "6b1a399c263843d08b41fda3"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "music": null,
+  "layout": "split",
+  "type": "tribunal_long",
+  "serie": "tribunal",
+  "streamer": "Hctuan + IShowSpeed",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-12-10/tribunal.mp4",
+  "clip_ids": [
+   "hctuan FastBenevolentOysterLeeroyJenkins (moto trottoir, 0-29s, COUPABLE)",
+   "ishowspeed PoorFantasticCatDatBoi (scooter, 0-29s, COUPABLE)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #hctuan #gta6clips #gtapolice #twitchfr"
+  },
+  "posts": {
+   "tiktok_auto_18:00": "6b1a3988b9af9b857f8f918c"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "music": null,
+  "layout": "split",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 pires chauffards de Vice City",
+  "streamer": "Squeezie, Itachi, Altair",
+  "source": "Twitch + youtube:yiUcnQKe4Cs",
+  "file": "clips/2026-12-10/classement.mp4",
+  "clip_ids": [
+   "yiUcnQKe4Cs squeezie (n°3, 436-456s)",
+   "yiUcnQKe4Cs itachi (n°2, 31-51s)",
+   "altair TallTangentialHedgehogPunchTrees (n°1, 1-21.8s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #altair #gta6clips #gtacars #gamingfr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b1a398ae277ff1409a6db3e"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Altair",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-12-10/altair_court.mp4",
+  "clip_ids": [
+   "altair TallTangentialHedgehogPunchTrees (1-21.8s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6FunnyMoments #Altair"
+  },
+  "posts": {
+   "youtube_11/12_21:35": "6b1a399cc0e3979f17c9a229"
+  }
  }
 ]
