@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T06:35:00+01:00",
- "date_label": "Lundi 7 décembre",
+ "updated": "2026-12-11T06:40:00+01:00",
+ "date_label": "Vendredi 11 décembre 2026",
  "alerts": [],
  "channel": {
   "name": "Partners in Vice",
   "headline": [
-   "Jeudi 10/12 : 3 TikTok programmés (ZeratoR, Tribunal, Chauffards).",
+   "Vendredi 11/12 : 3 TikTok programmés (Samuel Étienne, Tribunal, Virées qui finissent mal).",
    "2 Shorts YouTube prêts pour demain"
   ],
   "summary": "Court de midi tiré du best-of YouTube de La Crème de Twitch (ZeratoR), Tribunal Hctuan / IShowSpeed, Classement des 3 pires chauffards (Squeezie, Itachi, Altair).",
@@ -18,44 +18,44 @@
    {
     "time": "12:00",
     "platform": "TikTok",
-    "title": "Court : ZeratoR repeint un mur",
+    "title": "Court : Samuel Étienne saute d'un parking",
     "status": "programmé"
    },
    {
     "time": "18:00",
     "platform": "TikTok",
-    "title": "Tribunal de Vice City : Hctuan et IShowSpeed",
+    "title": "Tribunal de Vice City : AVAMind et SkyrrozTV",
     "status": "programmé"
    },
    {
     "time": "21:00",
     "platform": "TikTok",
-    "title": "Classement : les 3 pires chauffards de Vice City",
+    "title": "Classement : les 3 virées qui finissent mal",
     "status": "programmé"
    },
    {
-    "time": "15:00",
+    "time": "15:20",
     "platform": "YouTube",
-    "title": "Short Xari (programmé hier)",
+    "title": "Short ZeratoR (programmé hier)",
     "status": "programmé"
    },
    {
-    "time": "21:10",
+    "time": "21:35",
     "platform": "YouTube",
-    "title": "Short Kameto (programmé hier)",
+    "title": "Short Altair (programmé hier)",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "date": "2026-12-11 15:20",
+    "date": "2026-12-12 15:45",
     "platform": "YouTube",
-    "title": "Short ZeratoR"
+    "title": "Short Samuel Étienne"
    },
    {
-    "date": "2026-12-11 21:35",
+    "date": "2026-12-12 22:00",
     "platform": "YouTube",
-    "title": "Short Altair (n°1 du classement)"
+    "title": "Short Gom4rt (n°1 du classement)"
    }
   ],
   "trend": {
@@ -1577,11 +1577,11 @@
    ]
   },
   "notes": [
-   "Thème du classement : les 3 pires chauffards de Vice City (n°3 Squeezie, n°2 Itachi, n°1 Altair).",
-   "Sources YouTube : 4 vidéos US reçues (HbcLlcUz0TU, HmIPVeEceHc, IO9NlaC1yGw, QjDZkWwGkMw) gardées en réserve pour le créneau US ; La Crème de Twitch (yiUcnQKe4Cs) utilisée aujourd'hui ; L'Extra (sQ-C42FZ3Sk) épuisée ; 4 best-of FR ajoutés à la liste d'attente.",
-   "Shorts YouTube décalés par la règle des 24 h : ZeratoR demain 15:20, Altair demain 21:35.",
-   "Clips écartés : Anyme « C'est de l'art » et Jiraya (scènes suggestives).",
-   "IShowSpeed = le seul créateur US du jour (sous-titres FR)."
+   "Thème du classement : les 3 virées qui finissent mal (n°3 MoMaN, n°2 Domingo, n°1 Gom4rt).",
+   "Sources YouTube : le TOP 40 de L'Extra (fkU83BKvxa8) a fourni les 6 clips du jour, il en reste de la matière ; 8 autres sources en attente dans la release, liste d'attente suffisante (rien ajouté).",
+   "Shorts YouTube décalés par la règle des 24 h : Samuel Étienne demain 15:45, Gom4rt demain 22:00.",
+   "Clip MisterMV du TOP 40 écarté (pas de caméra visible).",
+   "Aucun créateur US aujourd'hui, aucun post en erreur à replanifier."
   ],
   "analyses": [
    {

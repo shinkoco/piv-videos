@@ -1590,5 +1590,91 @@
   "posts": {
    "youtube_11/12_21:35": "6b1a399cc0e3979f17c9a229"
   }
+ },
+ {
+  "date": "2026-12-11",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Samuel Étienne",
+  "source": "youtube:fkU83BKvxa8",
+  "file": "clips/2026-12-11/samuel_court.mp4",
+  "clip_ids": [
+   "fkU83BKvxa8 samueletienne (saut parking, 469-490s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #samueletienne #gta6fr #gtacrash #clipsfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #SamuelEtienne"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b1b8c1d224d8f15f09005c7",
+   "youtube_12/12_15:45": "6b1b8c31661563a3c286e4ac"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "music": null,
+  "layout": "split",
+  "type": "tribunal_long",
+  "serie": "tribunal",
+  "streamer": "AVAMind + SkyrrozTV",
+  "source": "youtube:fkU83BKvxa8",
+  "file": "clips/2026-12-11/tribunal.mp4",
+  "clip_ids": [
+   "fkU83BKvxa8 avamind (hydravion marina, 228-257s, INNOCENT)",
+   "fkU83BKvxa8 skyrroztv (fusillade campement, 502-531s, COUPABLE)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #avamind #gta6fr #gamingfails #clipsfr"
+  },
+  "posts": {
+   "tiktok_auto_18:00": "6b1b8c1eb1760da8e54fda6f"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "music": null,
+  "layout": "split",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 virées qui finissent mal",
+  "streamer": "MoMaN, Domingo, Gom4rt",
+  "source": "youtube:fkU83BKvxa8",
+  "file": "clips/2026-12-11/classement.mp4",
+  "clip_ids": [
+   "fkU83BKvxa8 moman (n°3, 90-110s)",
+   "fkU83BKvxa8 domingo (n°2, 207-227s)",
+   "fkU83BKvxa8 gom4rt (n°1, 113-134s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #gom4rt #gta6fr #gtacars #clipsfr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b1b8c20b1760da8e54fda79"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Gom4rt",
+  "source": "youtube:fkU83BKvxa8",
+  "file": "clips/2026-12-11/gom4rt_court.mp4",
+  "clip_ids": [
+   "fkU83BKvxa8 gom4rt (113-134s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6FunnyMoments #Gom4rt"
+  },
+  "posts": {
+   "youtube_12/12_22:00": "6b1b8c31f8a960ad80ecf69f"
+  }
  }
 ]
