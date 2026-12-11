@@ -1,0 +1,4 @@
+{"theme": "Les 3 virées qui finissent mal", "next": "Demain : un nouveau classement", "layout": "split", "items": [
+ {"rank": 3, "serie": "classement", "hook": "La voiture volée", "cam": [16, 240, 344, 240], "parts": [{"src": "fk.mp4", "cut": [90, 110], "subs": [], "emojis": [[9, 10.5, "💥"]], "pops": [[3, 5, "IL PIQUE LA CAISSE"], [11, 13, "MOTEUR ENDOMMAGÉ"]]}]},
+ {"rank": 2, "serie": "classement", "hook": "De la moto à l'hélico", "cam": [1450, 120, 400, 282], "parts": [{"src": "fk.mp4", "cut": [207, 227], "subs": [[6, 8, "« Oh, la ", "commotion", " »"], [13, 15, "« Commotion ", "cérébrale", " »"]], "emojis": [[9, 10.5, "🚁"]], "pops": [[3, 5, "ÇA VA MAL FINIR"]]}]},
+ {"rank": 1, "serie": "classement", "hook": "Le scooter du pont", "cam": [1490, 0, 410, 290], "parts": [{"src": "fk.mp4", "cut": [113, 134], "subs": [], "emojis": [[3, 4.5, "💀"]], "pops": [[2, 4, "LA GLISSADE 🛵"], [10, 12, "ON REMONTE"]], "bw": [[3, 6]]}]}]}

@@ -1,0 +1,5 @@
+{"short": true, "serie": "court", "streamer": "Samuel Étienne", "layout": "split", "music": null,
+ "hook": "Il saute du parking", "cam": [1530, 806, 334, 234], "tease": [9, 12],
+ "parts": [{"src": "fk.mp4", "cut": [469, 490],
+  "subs": [[0.5, 3, "« On va se ", "planter", " dedans »"], [3, 5.5, "« Autant ", "tenter", " ! »"], [10, 12, "« Je m'y attendais ", "pas", " »"], [15, 18, "« Ça, c'est le ", "gameplay", " »"]],
+  "emojis": [[9, 10.5, "😱"]], "pops": [[12.5, 14.5, "ATTERRISSAGE PARFAIT ?"]]}]}

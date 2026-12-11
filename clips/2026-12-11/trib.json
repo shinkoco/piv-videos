@@ -1,0 +1,5 @@
+{"next": "Demain : nouvelle affaire", "layout": "split", "affaires": [
+ {"hook": "Coupable ou innocent ? ⚖️", "cam": [1640, 170, 270, 190], "src": "fk.mp4", "cut": [228, 250], "verdict_cut": [250, 257], "verdict": "INNOCENT ✅",
+  "subs": [[19, 21.5, "« Ça ", "passe", ", ça passe ! »"]], "emojis": [[6, 7.5, "✈️"]], "pops": [[10, 12, "AMERRISSAGE EN VILLE ?!"]]},
+ {"hook": "Coupable ou innocent ? ⚖️", "cam": [1470, 110, 400, 280], "src": "fk.mp4", "cut": [502, 524], "verdict_cut": [524, 531], "verdict": "COUPABLE 🔨",
+  "subs": [[3, 5, "« ", "Bordel", " ! »"], [11, 14, "« ", "Réanimé", " ! »"]], "emojis": [[8, 9.5, "🔫"]], "pops": [[14, 16, "IL TIRE SUR TOUT LE MONDE"]]}]}
