@@ -1,0 +1,7 @@
+{"theme": "Les 3 coups de folie de Vice City", "next": "Demain : un nouveau classement", "layout": "split", "items": [
+ {"rank": 3, "serie": "classement", "hook": "Le pick-up fou", "cam": [20,10,430,300], "parts": [{"src": "/tmp/src/Uqz6cItDMdk.mp4", "cut": [21,41],
+  "subs": [[10,11.2,"« ","Merde"," ! »"],[11.4,14.5,"« Va te mettre à ","couvert"," ! »"]], "emojis": [[3,4.5,"💥"]], "pops": [[4,6,"IL LE PERCUTE"]]}]},
+ {"rank": 2, "serie": "classement", "hook": "Le saut de moto", "cam": [30,80,520,365], "parts": [{"src": "/tmp/src/7qzDE9ACZvs.mp4", "cut": [390.5,410.5],
+  "subs": [[3.5,5.5,"« Oh, il est ","beau"," celui-là ! »"],[6.5,8.5,"« Tu vas prendre la ","barrière"," ! »"],[15.5,17.5,"« Une ","cascade"," après le saut »"]], "emojis": [[12,13.5,"🏍️"]], "pops": [[9.5,11.5,"LE SAUT PARFAIT"]]}]},
+ {"rank": 1, "serie": "classement", "hook": "La bête libérée", "cam": [1450,120,420,296], "parts": [{"src": "/tmp/src/Uqz6cItDMdk.mp4", "cut": [280.5,300.5],
+  "subs": [[0,2.5,"« C'est du ","Rockstar"," dans le texte »"],[2.6,4.5,"« Il va le ","déglinguer"," »"],[4.7,6.7,"« On veut croire à l'","amitié"," »"],[12.5,15,"« Il va ","rebouffer"," un ou deux autres »"]], "emojis": [[13,14.5,"🐾"]], "pops": [[8,10,"ILS LIBÈRENT LA BÊTE"]]}]}]}
