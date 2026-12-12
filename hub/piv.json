@@ -1,61 +1,61 @@
 {
- "updated": "2026-12-11T06:40:00+01:00",
- "date_label": "Vendredi 11 décembre 2026",
+ "updated": "2026-12-12T06:45:00+01:00",
+ "date_label": "Samedi 12 décembre 2026",
  "alerts": [],
  "channel": {
   "name": "Partners in Vice",
   "headline": [
-   "Vendredi 11/12 : 3 TikTok programmés (Samuel Étienne, Tribunal, Virées qui finissent mal).",
+   "Samedi 12/12 : 3 TikTok programmés (StundZow, Tribunal, Classement des coups de folie).",
    "2 Shorts YouTube prêts pour demain"
   ],
-  "summary": "Court de midi tiré du best-of YouTube de La Crème de Twitch (ZeratoR), Tribunal Hctuan / IShowSpeed, Classement des 3 pires chauffards (Squeezie, Itachi, Altair).",
+  "summary": "Court de midi : StundZow braque un distributeur (Le Daily Leonida). Tribunal : San4San et Chowh1 (L'Extra). Classement des 3 coups de folie : xo_trizy, Amixem, Domingo.",
   "followers": {
    "label": "Abonnés TikTok",
-   "value": 61,
+   "value": 63,
    "goal": 1000
   },
   "today": [
    {
     "time": "12:00",
     "platform": "TikTok",
-    "title": "Court : Samuel Étienne saute d'un parking",
+    "title": "Court : StundZow braque un distributeur",
     "status": "programmé"
    },
    {
     "time": "18:00",
     "platform": "TikTok",
-    "title": "Tribunal de Vice City : AVAMind et SkyrrozTV",
+    "title": "Tribunal de Vice City : San4San et Chowh1",
     "status": "programmé"
    },
    {
     "time": "21:00",
     "platform": "TikTok",
-    "title": "Classement : les 3 virées qui finissent mal",
+    "title": "Classement : les 3 coups de folie de Vice City",
     "status": "programmé"
    },
    {
-    "time": "15:20",
+    "time": "15:45",
     "platform": "YouTube",
-    "title": "Short ZeratoR (programmé hier)",
+    "title": "Short Samuel Étienne (programmé hier)",
     "status": "programmé"
    },
    {
-    "time": "21:35",
+    "time": "22:00",
     "platform": "YouTube",
-    "title": "Short Altair (programmé hier)",
+    "title": "Short Gom4rt (programmé hier)",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "date": "2026-12-12 15:45",
+    "date": "2026-12-13 16:10",
     "platform": "YouTube",
-    "title": "Short Samuel Étienne"
+    "title": "Short StundZow"
    },
    {
-    "date": "2026-12-12 22:00",
+    "date": "2026-12-13 22:25",
     "platform": "YouTube",
-    "title": "Short Gom4rt (n°1 du classement)"
+    "title": "Short Domingo (n°1 du classement)"
    }
   ],
   "trend": {
@@ -109,10 +109,10 @@
   ],
   "drafts": [],
   "growth": {
-   "followers": 61,
+   "followers": 63,
    "goal": 1000,
-   "followers_delta": 0,
-   "followers_note": "61 le 27/11 → 61 le 06/12",
+   "followers_delta": 2,
+   "followers_note": "61 le 27/11 → 63 le 11/12",
    "views_7d": 13140,
    "views_prev_7d": 10109,
    "avg_views": 657,
@@ -1573,14 +1573,35 @@
     [
      "2026-12-06",
      61
+    ],
+    [
+     "2026-12-07",
+     63
+    ],
+    [
+     "2026-12-08",
+     63
+    ],
+    [
+     "2026-12-09",
+     63
+    ],
+    [
+     "2026-12-10",
+     63
+    ],
+    [
+     "2026-12-11",
+     63
     ]
    ]
   },
   "notes": [
-   "Thème du classement : les 3 virées qui finissent mal (n°3 MoMaN, n°2 Domingo, n°1 Gom4rt).",
-   "Sources YouTube : le TOP 40 de L'Extra (fkU83BKvxa8) a fourni les 6 clips du jour, il en reste de la matière ; 8 autres sources en attente dans la release, liste d'attente suffisante (rien ajouté).",
-   "Shorts YouTube décalés par la règle des 24 h : Samuel Étienne demain 15:45, Gom4rt demain 22:00.",
-   "Clip MisterMV du TOP 40 écarté (pas de caméra visible).",
+   "Thème du classement : les 3 coups de folie de Vice City (n°3 xo_trizy, n°2 Amixem, n°1 Domingo).",
+   "Sources YouTube : le Daily Leonida (Uqz6cItDMdk) et L'Extra « les streamers pètent les plombs » (7qzDE9ACZvs) ont fourni les 6 clips du jour ; elles recoupent en partie le TOP 40 d'hier, les moments déjà utilisés ont été évités. 7 autres sources en attente dans la release, rien ajouté à la liste d'attente.",
+   "Shorts YouTube décalés par la règle des 24 h : StundZow demain 16:10, Domingo demain 22:25 (les deux créneaux du jour sont pris par les Shorts d'hier).",
+   "Pas de test du 3e Short ce dimanche : aucun créneau libre dans la fenêtre.",
+   "Clip Gotaga (course de nuit), Wankil (combat au parc) et Kameto (cinématique) écartés : moments sans punch ou trop violents.",
    "Aucun créateur US aujourd'hui, aucun post en erreur à replanifier."
   ],
   "analyses": [
