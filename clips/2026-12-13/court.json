@@ -1,0 +1,71 @@
+{
+ "short": true,
+ "serie": "court",
+ "streamer": "LaPatience",
+ "layout": "split",
+ "music": null,
+ "hook": "Le missclic fatal",
+ "cam": [
+  1400,
+  64,
+  416,
+  292
+ ],
+ "tease": [
+  9,
+  11.5
+ ],
+ "parts": [
+  {
+   "src": "/tmp/claude-0/-home-claude-piv-videos/a9c708d7-c1fb-5afa-b060-99714976198b/scratchpad/src/eybSKFgszvc.mp4",
+   "cut": [
+    318,
+    334
+   ],
+   "subs": [
+    [
+     0,
+     2,
+     "« J'ai les ",
+     "flics",
+     " derrière ! »"
+    ],
+    [
+     2.2,
+     4,
+     "« J'ai la ",
+     "police",
+     " derrière ! »"
+    ],
+    [
+     4.2,
+     6,
+     "« Je veux juste rentrer chez ",
+     "moi",
+     " ! »"
+    ],
+    [
+     6.2,
+     8.5,
+     "« ",
+     "Laissez-moi",
+     " ! »"
+    ]
+   ],
+   "emojis": [
+    [
+     10,
+     11.5,
+     "😭"
+    ]
+   ],
+   "pops": [
+    [
+     11.8,
+     13.5,
+     "MAUVAIS BOUTON"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "theme": "Les 3 pires surprises de Vice City",
+ "next": "Demain : un nouveau classement",
+ "layout": "split",
+ "items": [
+  {
+   "rank": 3,
+   "serie": "classement",
+   "label": "Classement · N°3",
+   "streamer": "Antoine Daniel",
+   "hook": "La cliente furieuse",
+   "cam": [
+    1504,
+    40,
+    412,
+    290
+   ],
+   "parts": [
+    {
+     "src": "/tmp/claude-0/-home-claude-piv-videos/a9c708d7-c1fb-5afa-b060-99714976198b/scratchpad/src/7qzDE9ACZvs.mp4",
+     "cut": [
+      288.5,
+      308.5
+     ],
+     "subs": [
+      [
+       2.3,
+       4,
+       "« Ça t'a ",
+       "suffi",
+       " ? »"
+      ],
+      [
+       9.3,
+       11,
+       "« Va ",
+       "crever",
+       " en enfer ! »"
+      ],
+      [
+       12.3,
+       14,
+       "« Ça fait ",
+       "quoi",
+       " ? »"
+      ]
+     ],
+     "emojis": [
+      [
+       11,
+       12.5,
+       "💥"
+      ]
+     ],
+     "pops": [
+      [
+       5,
+       7,
+       "ÇA DÉGÉNÈRE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "serie": "classement",
+   "label": "Classement · N°2",
+   "streamer": "Altair",
+   "hook": "La moto amphibie",
+   "cam": [
+    50,
+    990,
+    600,
+    423
+   ],
+   "parts": [
+    {
+     "src": "/tmp/claude-0/-home-claude-piv-videos/a9c708d7-c1fb-5afa-b060-99714976198b/scratchpad/src/GentleTrappedNikudonFeelsBadMan-yYREGdWuniBZJAza.mp4",
+     "cut": [
+      1.5,
+      21.5
+     ],
+     "subs": [
+      [
+       3.5,
+       5,
+       "« ",
+       "Yes",
+       " ! »"
+      ],
+      [
+       5.5,
+       7.5,
+       "« Sanchez, vue ",
+       "intérieure",
+       " »"
+      ],
+      [
+       9.5,
+       12,
+       "« Oh my ",
+       "god",
+       " ! »"
+      ]
+     ],
+     "emojis": [
+      [
+       12.5,
+       14,
+       "😱"
+      ]
+     ],
+     "pops": [
+      [
+       16.5,
+       18.5,
+       "PLOUF"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 1,
+   "serie": "classement",
+   "label": "Classement · N°1",
+   "streamer": "Tonton",
+   "hook": "Le gros chat",
+   "cam": [
+    20,
+    640,
+    500,
+    352
+   ],
+   "parts": [
+    {
+     "src": "/tmp/claude-0/-home-claude-piv-videos/a9c708d7-c1fb-5afa-b060-99714976198b/scratchpad/src/MoistSuaveShrewYee-uZD2IgtTj-3d8dr5.mp4",
+     "cut": [
+      1,
+      21
+     ],
+     "subs": [
+      [
+       3,
+       5,
+       "« Je te laisse ",
+       "gérer",
+       " ça »"
+      ],
+      [
+       6.8,
+       8.8,
+       "« T'es un putain de gros ",
+       "chat",
+       " »"
+      ],
+      [
+       9,
+       11,
+       "« Tu combats les ",
+       "félins",
+       " ? »"
+      ],
+      [
+       17.8,
+       19.8,
+       "« T'as pas vu le ",
+       "tigre",
+       " ? »"
+      ]
+     ],
+     "emojis": [
+      [
+       5,
+       6.5,
+       "🐅"
+      ]
+     ],
+     "pops": [
+      [
+       11.5,
+       13.5,
+       "IL EST LÀ"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

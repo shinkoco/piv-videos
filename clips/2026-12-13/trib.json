@@ -1,0 +1,120 @@
+{
+ "next": "Demain : nouvelle affaire",
+ "layout": "split",
+ "affaires": [
+  {
+   "hook": "Coupable ou innocent ? ⚖️",
+   "streamer": "Gom4rt",
+   "cam": [
+    1480,
+    120,
+    430,
+    303
+   ],
+   "src": "/tmp/claude-0/-home-claude-piv-videos/a9c708d7-c1fb-5afa-b060-99714976198b/scratchpad/src/7qzDE9ACZvs.mp4",
+   "cut": [
+    421,
+    443
+   ],
+   "verdict_cut": [
+    443,
+    451.2
+   ],
+   "verdict": "COUPABLE 🔨",
+   "subs": [
+    [
+     3,
+     5,
+     "« Faut qu'on ",
+     "vole",
+     " un véhicule ! »"
+    ],
+    [
+     10.5,
+     13,
+     "« Jason, on se ",
+     "sépare",
+     " ! »"
+    ],
+    [
+     16.5,
+     19,
+     "« On peut pas se ",
+     "séparer",
+     " ! »"
+    ]
+   ],
+   "emojis": [
+    [
+     7,
+     8.5,
+     "🚗"
+    ]
+   ],
+   "pops": [
+    [
+     8,
+     10,
+     "ELLE VOLE LE SUV"
+    ]
+   ]
+  },
+  {
+   "hook": "Coupable ou innocent ? ⚖️",
+   "streamer": "Locklear",
+   "cam": [
+    1272,
+    740,
+    420,
+    296
+   ],
+   "src": "/tmp/claude-0/-home-claude-piv-videos/a9c708d7-c1fb-5afa-b060-99714976198b/scratchpad/src/7qzDE9ACZvs.mp4",
+   "cut": [
+    211,
+    229
+   ],
+   "verdict_cut": [
+    229,
+    237
+   ],
+   "verdict": "INNOCENT ✅",
+   "subs": [
+    [
+     2,
+     4,
+     "« Voilà les ",
+     "collègues",
+     " ! »"
+    ],
+    [
+     4.2,
+     6,
+     "« Parfait, on peut ",
+     "continuer",
+     " »"
+    ],
+    [
+     13,
+     15,
+     "« C'est ",
+     "quoi",
+     " ça ? »"
+    ]
+   ],
+   "emojis": [
+    [
+     10,
+     11.5,
+     "🚨"
+    ]
+   ],
+   "pops": [
+    [
+     8.5,
+     10.5,
+     "IL VOLE LA VOITURE DE POLICE"
+    ]
+   ]
+  }
+ ]
+}
