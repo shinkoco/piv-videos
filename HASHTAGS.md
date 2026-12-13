@@ -1,3 +1,4 @@
+# ⚠️ HASHTAGS v3 (13/12, Mathieu) : REMPLACE la v2. TikTok = #gta6 #gta6clips #gta6funnymoments + 1 tag de genre (#gta6fails | #gta6reaction | #gta6police | #gta6gameplay) + #<streamer> SEULEMENT s'il est très connu (liste dans tools/hashtags.py), sinon #gta6fr. YouTube = #GTA6 #GTA6FunnyMoments + le tag de genre. Toujours via tools/hashtags.py, sans retouche. JAMAIS #gtavi, petits pseudos, #twitchfr #streamerfr #clipsfr #gamingfr #fourire #momentculte #gamingmoments. La règle « pas deux hashtags de la même famille » est ABANDONNÉE pour la famille gta6.
 # Mots-clés et hashtags Partners in Vice : stratégie v2 (30/11/2026, FAIT FOI)
 Remplace la rotation VidIQ du 18/11 (section « Mots-clés et hashtags » du RUNBOOK, devenue obsolète). Sources : l'étude de Mathieu du 30/11 (hashtags_source.txt), recoupée avec vidIQ en version France (30/11) et nos propres stats TikTok / YouTube.
 
