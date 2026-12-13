@@ -1718,7 +1718,8 @@
   },
   "date": "2026-12-12",
   "music": null,
-  "layout": "split"
+  "layout": "split",
+  "note": "Crédit erroné à la publication : affaire 1 = Kamet0 (étiquette de la compilation), début de l'affaire 2 = Gotaga puis Chowh1"
  },
  {
   "type": "classement_long",
@@ -1762,5 +1763,91 @@
   "date": "2026-12-12",
   "music": null,
   "layout": "split"
+ },
+ {
+  "date": "2026-12-13",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "LaPatience",
+  "source": "youtube:eybSKFgszvc",
+  "file": "clips/2026-12-13/lapatience_court.mp4",
+  "clip_ids": [
+   "eybSKFgszvc lapatience (missclic, 318-334s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #lapatience #gta6clips #gtapolice #streamerfr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #LaPatience"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b1e2cdbfa53f10d8f87aca0",
+   "youtube_14/12_16:32": "6b1e2ceb57640054285a3d9c"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "music": null,
+  "layout": "split",
+  "type": "tribunal_long",
+  "serie": "tribunal",
+  "streamer": "Gom4rt + Locklear",
+  "source": "youtube:7qzDE9ACZvs",
+  "file": "clips/2026-12-13/tribunal.mp4",
+  "clip_ids": [
+   "7qzDE9ACZvs gom4rt (SUV, 421-451s, COUPABLE)",
+   "7qzDE9ACZvs locklear (police, 211-237s, INNOCENT)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #gom4rt #gta6clips #gtapolice #streamerfr"
+  },
+  "posts": {
+   "tiktok_auto_18:00": "6b1e2cdcfa53f10d8f87aca9"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "music": null,
+  "layout": "split",
+  "type": "classement_long",
+  "serie": "classement",
+  "streamer": "Antoine Daniel, Altair, Tonton",
+  "source": "youtube:7qzDE9ACZvs + clips Twitch publics",
+  "file": "clips/2026-12-13/classement.mp4",
+  "clip_ids": [
+   "7qzDE9ACZvs antoinedaniel (n°3, 288.5-308.5s)",
+   "altair GentleTrappedNikudonFeelsBadMan (n°2, 1.5-21.5s)",
+   "tonton MoistSuaveShrewYee (n°1, 1-21s)"
+  ],
+  "genre": "chaos",
+  "hashtags": {
+   "tiktok": "#gtavi #tonton #gta6clips #gamingmoments #streamerfr"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b1e2cdefa53f10d8f87acb8"
+  },
+  "theme": "Les 3 pires surprises de Vice City"
+ },
+ {
+  "date": "2026-12-13",
+  "music": null,
+  "layout": "split",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Tonton",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-12-13/tonton_court.mp4",
+  "clip_ids": [
+   "tonton MoistSuaveShrewYee (1-21s)"
+  ],
+  "genre": "drole",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6FunnyMoments #Tonton"
+  },
+  "posts": {
+   "youtube_15/12_14:35": "6b1e2ceb74fb133409334ff6"
+  }
  }
 ]
