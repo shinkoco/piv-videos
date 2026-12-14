@@ -1,23 +1,19 @@
-"""Hashtags PIV v3 (13/12/2026, décision de Mathieu : « les hashtags sont nuls et non recherchés »).
-Les Français cherchent GTA 6 en ANGLAIS (étude vidIQ du 30/11 : gta 6 funny moments ~27 900/mois, gta 6 clips ~16 700, gta 6 reaction ~14 200 ; « gta 6 réaction » <750).
-TikTok (5) = #gta6 #gta6clips #gta6funnymoments + 1 tag de genre + 1 tag streamer CONNU (sinon #gta6fr).
-YouTube (3) = #GTA6 #GTA6FunnyMoments + le tag de genre.
-JAMAIS : #gtavi, pseudos peu connus, génériques Twitch/gaming FR (#twitchfr #streamerfr #clipsfr #gamingfr #fourire #momentculte #gamingmoments), #fyp #pourtoi #viral #shorts.
-usage: python3 tools/hashtags.py --genre chaos|drole|reaction|decouverte [--theme police] --streamer "<Nom>"   (--specific et --index acceptés et ignorés)
+"""Hashtags PIV v3.1 (14/12/2026, décision de Mathieu : on ne garde que les hashtags VUS dans sa recherche TikTok du 14/12).
+Publications TikTok relevées : #gta6clips 611 K, #twitchmoments 901 K, #twitchstream 266 K, #twitchstreamers 182 K, #gta6cars 24,5 K, #gta6memes 17 K, #gta6hype 14 K, #gta6graphics 7,4 K.
+TikTok (5) = #gta6 #gta6clips #twitchmoments #twitchstreamers + 1 tag de genre (#gta6memes | #gta6cars | #gta6graphics).
+YouTube (3) = #GTA6 #GTA6FunnyMoments (étude vidIQ du 30/11 : ~27 900 recherches/mois) + le tag de genre.
+Retirés (non vus, non vérifiés) : #gta6funnymoments (TikTok), #gta6fails, #gta6reaction, #gta6police, #gta6gameplay, #gta6fr, tags streamer.
+JAMAIS : #gtavi, #gta6news #gta6leaks, #twitchfr #streamerfr #clipsfr #gamingfr #fourire #momentculte #gamingmoments, #fyp #pourtoi #viral #shorts.
+usage: python3 tools/hashtags.py --genre chaos|drole|reaction|decouverte [--theme police]   (--streamer, --specific et --index acceptés et ignorés)
 """
-import argparse, json, re, unicodedata
-GENRE = {"chaos": "#gta6fails", "drole": "#gta6reaction", "reaction": "#gta6reaction", "decouverte": "#gta6gameplay"}
-YT = {"#gta6fails": "#GTA6Fails", "#gta6reaction": "#GTA6Reaction", "#gta6gameplay": "#GTA6Gameplay", "#gta6police": "#GTA6Police"}
-# streamers assez connus pour être recherchés (à compléter seulement avec des noms très connus)
-CONNUS = {"michou", "zerator", "kameto", "gotaga", "squeezie", "inoxtag", "amine", "anyme", "anyme023", "locklear", "domingo", "joyca", "mastu", "sardoche", "kaatsup", "rebeudeter", "aminematue", "chowh1", "tonton"}
+import argparse, json
+GENRE = {"chaos": "#gta6memes", "drole": "#gta6memes", "reaction": "#gta6memes", "decouverte": "#gta6graphics"}
+YT = {"#gta6memes": "#GTA6Memes", "#gta6cars": "#GTA6Cars", "#gta6graphics": "#GTA6Graphics"}
 ap = argparse.ArgumentParser()
 ap.add_argument("--genre", required=True, choices=list(GENRE)); ap.add_argument("--streamer", default="")
 ap.add_argument("--theme", action="append", default=[]); ap.add_argument("--specific", action="append", default=[]); ap.add_argument("--index", type=int, default=0)
 a = ap.parse_args()
 g = GENRE[a.genre]
-if any("police" in t.lower() or "chase" in t.lower() for t in a.theme): g = "#gta6police"
-slug = re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", a.streamer.lower()).encode("ascii", "ignore").decode())
-st = "#" + slug if slug in CONNUS else "#gta6fr"
-tiktok = ["#gta6", "#gta6clips", "#gta6funnymoments", g, st]
-print(json.dumps({"tiktok": tiktok, "youtube": ["#GTA6", "#GTA6FunnyMoments", YT[g]],
-                  "avertissements": [] if slug in CONNUS or not slug else [f"{a.streamer} pas assez connu : #gta6fr à la place"]}, ensure_ascii=False))
+if any(k in t.lower() for t in a.theme for k in ("police", "chase", "course", "moto", "voiture", "car")): g = "#gta6cars"
+tiktok = ["#gta6", "#gta6clips", "#twitchmoments", "#twitchstreamers", g]
+print(json.dumps({"tiktok": tiktok, "youtube": ["#GTA6", "#GTA6FunnyMoments", YT[g]], "avertissements": []}, ensure_ascii=False))
