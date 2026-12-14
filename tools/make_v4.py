@@ -6,7 +6,9 @@ COURT (spec "mode": "court", 12-25 s) : le moment fort d'abord (tease), puis le 
 { "mode": "court", "src": "clip.mp4", "cam": [x,y,w,h] (zone webcam dans la source, pour la photo de la bulle ; null = pas de photo),
   "streamer": "Antoine Daniel", "quote": "« Elle l'a un peu cherché… »", "key": "cherché",   # citation EXACTE + mot clé coloré
   "cut": [a, b], "chute": t, "tease": [t1, t2], "focus": 0.5,   # temps en s dans la source ; focus = centre horizontal du recadrage (0-1)
-  "subs": [[t0, t1, "texte", "mot"]] }                          # temps source ; "mot" en violet (optionnel)
+  "subs": [[t0, t1, "texte", "mot"]],                          # NOS sous-titres (encart blanc, mot violet)
+  "source_subs": false }                                        # true si la vidéo source a DÉJÀ ses sous-titres incrustés : on n'ajoute pas les nôtres
+La bulle reste 3 s après le début du moment (après la chute d'ouverture pour un court), puis disparaît.                          # temps source ; "mot" en violet (optionnel)
 
 LONG (mode "classement" ou "extrait", 61-70 s, contrôlé) : "items" = liste de specs courts (sans tease) joués à la suite ; chacun a
 "cut", "chute", "quote", "key", "streamer", "cam", "focus", "subs", et en plus "score": "8/10" (note de la chaîne affichée après la chute)
@@ -99,8 +101,9 @@ def item(it, idx, label_name, with_tease, replay=True):
     if with_tease:
         ch0 = it.get("chute", it["cut"][1] - 1.0); te = it.get("tease") or [max(it["cut"][0], ch0 - 1.0), min(it["cut"][1], ch0 + 1.3)]
         t += seg(src, te[0], te[1], foc, f"t{idx}")  # LA CHUTE d'abord (coupée), puis on reprend du début
+    bub_end = t + 3.0  # 14/12 (Mathieu) : la bulle ne reste que 3 s après le début du moment, jamais toute la vidéo
     a, b = it["cut"]; base = t; t += seg(src, a, b, foc, f"m{idx}")
-    for k, s in enumerate(it.get("subs", [])):
+    for k, s in enumerate([] if it.get("source_subs") else it.get("subs", [])):  # source déjà sous-titrée : pas de doublon
         p = f"{T}/s{idx}_{k}.png"; sub_png(s[2], s[3] if len(s) > 3 else None, p); ovl.append((p, 80, 1330, base + s[0] - a, base + s[1] - a))
     for k, c in enumerate(it.get("chat", [])[:3]):
         p = f"{T}/c{idx}_{k}.png"; chat_png(c[1], c[2], p); ovl.append((p, 60, 1180 + 0 * k, base + c[0] - a, min(base + c[0] - a + 2.6, base + b - a)))
@@ -112,7 +115,7 @@ def item(it, idx, label_name, with_tease, replay=True):
         p = f"{T}/rep{idx}.png"; tag_png("REPLAY ×0,5", VIO, p, 46); ovl.append((p, 60, 1220, rp, t))
     if it.get("score"):
         p = f"{T}/sc{idx}.png"; tag_png(f"NOTE PIV : {it['score']}", MAG, p, 64); ovl.append((p, 60, 1220, t - 1.8, t))
-    ovl.insert(0, (bub, 60, 250, start, t))
+    ovl.insert(0, (bub, 60, 250, start, min(t, bub_end)))
 
 mode = spec.get("mode", "court")
 if mode == "court":
