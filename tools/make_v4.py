@@ -78,6 +78,7 @@ def sfx():
     run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anoisesrc=d=0.7:c=pink:a=0.6", "-af",
          "highpass=f=400,afade=t=in:d=0.35,afade=t=out:st=0.4:d=0.3,aformat=sample_rates=48000:channel_layouts=stereo", f"{T}/whoosh.wav"])
 sfx()
+Image.new("RGBA", (1080, 1920), (255, 255, 255, 230)).save(f"{T}/flash.png")
 
 segs, ovl, fx = [], [], []   # segs: fichiers ; ovl: (png, x, y, t0, t1) en temps de sortie ; fx: (wav, t)
 def seg(src, a, b, focus, name, speed=1.0, zoom=1.0, zx=0.5, zy=0.5):
@@ -95,8 +96,9 @@ def item(it, idx, label_name, with_tease, replay=True):
     src = it["src"]; run(["ffmpeg", "-y", "-ss", str(it["cut"][0] + 1), "-i", src, "-frames:v", "1", f"{T}/frame.png"])
     bub = f"{T}/bub{idx}.png"; bubble_png(it, bub, label_name)
     start = t; foc = it.get("focus", 0.5)
-    if with_tease and it.get("tease"):
-        t += seg(src, it["tease"][0], it["tease"][1], foc, f"t{idx}")
+    if with_tease:
+        ch0 = it.get("chute", it["cut"][1] - 1.0); te = it.get("tease") or [max(it["cut"][0], ch0 - 1.0), min(it["cut"][1], ch0 + 1.3)]
+        t += seg(src, te[0], te[1], foc, f"t{idx}")  # LA CHUTE d'abord (coupée), puis on reprend du début
     a, b = it["cut"]; base = t; t += seg(src, a, b, foc, f"m{idx}")
     for k, s in enumerate(it.get("subs", [])):
         p = f"{T}/s{idx}_{k}.png"; sub_png(s[2], s[3] if len(s) > 3 else None, p); ovl.append((p, 80, 1330, base + s[0] - a, base + s[1] - a))
@@ -105,7 +107,7 @@ def item(it, idx, label_name, with_tease, replay=True):
     ch = it.get("chute", b - 1.0); fx.append((f"{T}/impact.wav", base + ch - a))
     if replay:
         r0, r1 = max(a, ch - 1.2), min(b, ch + 0.9)
-        rp = t; fx.append((f"{T}/whoosh.wav", max(0, rp - 0.3)))
+        rp = t; ovl.append((f"{T}/flash.png", 0, 0, rp, rp + 0.12)); fx.append((f"{T}/whoosh.wav", max(0, rp - 0.3)))
         t += seg(src, r0, r1, foc, f"r{idx}", speed=0.5, zoom=1.45, zx=it.get("zx", foc), zy=it.get("zy", 0.5))
         p = f"{T}/rep{idx}.png"; tag_png("REPLAY ×0,5", VIO, p, 46); ovl.append((p, 60, 1220, rp, t))
     if it.get("score"):
@@ -126,7 +128,10 @@ lst = f"{T}/list.txt"; open(lst, "w").write("".join(f"file '{s}'\n" for s in seg
 base = f"{T}/base.mp4"; run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", base])
 ins = ["-i", base]; fcs = []; last = "0:v"
 for k, (p, x, y, a, b) in enumerate(ovl):
-    ins += ["-i", p]; fcs.append(f"[{last}][{k + 1}:v]overlay={x}:{y}:enable='between(t,{a:.2f},{b:.2f})'[o{k}]"); last = f"o{k}"
+    ins += ["-i", p]
+    if "/bub" in p: y = f"'{y}-60*max(0,1-(t-{a:.2f})/0.25)'"            # bulle : arrive du haut en 0,25 s
+    elif "/sc" in p or "/rep" in p or "/c" in p.split("/")[-1][:2]: x = f"'{x}-900*max(0,1-(t-{a:.2f})/0.2)'"  # tags et tchat : glissent depuis la gauche
+    fcs.append(f"[{last}][{k + 1}:v]overlay={x}:{y}:enable='between(t,{a:.2f},{b:.2f})'[o{k}]"); last = f"o{k}"
 n = len(ovl) + 1; amix = ["[0:a]volume=1.0[a0]"]
 for k, (w, tt) in enumerate(fx):
     ins += ["-i", w]; d = int(max(0, tt) * 1000); amix.append(f"[{n + k}:a]adelay={d}|{d},volume=0.9[f{k}]")
