@@ -1,5 +1,7 @@
-# Partners in Vice : résumé opérationnel (RUNBOOK.md reste la référence ; réécrit le 08/12/2026)
+# Partners in Vice : résumé opérationnel (RUNBOOK.md reste la référence ; réécrit le 14/12/2026)
 ## Priorités
+- ⚠️ ACCROCHES CURIOSITÉ (13/12, PRIORITÉ) : "hook" = QUESTION ou CHUTE annoncée sans la révéler, 6 mots max, français parlé (« Il pensait sauter le pont… ») ; jamais le résultat ni « nom + action ». "tease" = la TENSION, jamais le résultat. Tribunal : « Coupable ou innocent ? ». Classement : hook curiosité par item (n°1 le plus fort). 1re phrase de légende = question/suspense + « GTA 6 ». Noter chaque jour les 3 hooks dans les notes du HUB ; bilan du lundi avant/après 14/12.
+- ⚠️ HASHTAGS v3 (13/12, remplace v2) : TikTok = #gta6 #gta6clips #gta6funnymoments + 1 tag genre + #streamer si très connu sinon #gta6fr ; YouTube = #GTA6 #GTA6FunnyMoments + tag genre ; via tools/hashtags.py sans retouche ; jamais #gtavi ni génériques.
 - ACCROCHE (06/12) : la bulle d'accroche ne couvre jamais la tête du streamer (split : au milieu y=790), réglé dans make_reaction.py, ne pas forcer "hook_y". Cam = crop au ratio ~1,42 (vérifier sur image).
 - TOUT EN AUTOMATIQUE, jamais de brouillon ni de rappel manuel. Refus : ne pas contourner, réessayer, puis alerts. channel.drafts = [].
 - SILENCE : réponse finale d'une ligne « PIV : OK » (2-3 phrases seulement si erreur ou gros blocage). Pas de Slack ni de mail.
@@ -32,10 +34,10 @@
 - Zones sûres : texte dans x 130-950, y 230-1500 ; rien à droite de x=930 entre y 1000 et 1700. Vérifier : tools/safezone_check.py video.mp4 <s> check.jpg. Accroche ≤ 20 caractères.
 - Police Inter Display ; sous-titres mot-clé rose ; noir et blanc sur la désolation. Musique originale (tools/music.py), jamais de phonk ; "music": null si le stream a déjà de la musique ; noter "music" dans published.json.
 ## TITRES ET LÉGENDES v2 (HASHTAGS.md)
-- Genre : chaos|drole|reaction|decouverte ; tools/hashtags.py --genre G --streamer "Nom" [--theme/--specific] : 5 TikTok, 3 YouTube.
+- Genre : chaos|drole|reaction|decouverte ; tools/hashtags.py --genre G --streamer "Nom" [--theme police].
 - TikTok : 1re phrase avec « GTA 6 », streamer, action ; question ; crédit ; hashtags.
 - YouTube (95 car. max) : « GTA 6 » dans les 40 premiers ; description : phrase avec « GTA 6 », streamer, « extrait du live » ; crédit ; ligne ≤ 2 expressions vraies (chaos/drôle « GTA 6 funny moments », réaction « GTA 6 streamer reaction », découverte « GTA 6 Vice City ») ; 3 hashtags.
-- Jamais #gta6infos #gta6news #rockstargames #gta6nouveautés #Shorts #FYP #PourToi #Viral ; ni « actualités », « nouveautés », « leak ».
+- Jamais #Shorts #FYP #PourToi #Viral ; ni « actualités », « nouveautés », « leak ». « GTA 6 » jamais absent.
 ## Publication
 - Lister les posts Zernio avant d'envoyer. posts_create_post : platforms [{platform:"tiktok",accountId}], media_items 1 vidéo, scheduled_for heure locale, timezone "Europe/Paris", tiktok_settings {privacyLevel:"PUBLIC_TO_EVERYONE", allowComment, allowDuet, allowStitch, contentPreviewConfirmed, expressConsentGiven: true, videoCoverTimestampMs, draft:false}. Vérifier statut scheduled.
 - Buffer YouTube : schedulingType automatic, mode customScheduled, dueAt +01:00, metadata.youtube {title, categoryId "20", privacy "public", madeForKids false}.
