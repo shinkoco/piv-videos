@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-13T06:35:00+01:00",
- "date_label": "Dimanche 13 décembre 2026",
+ "updated": "2026-12-14T07:35:00+01:00",
+ "date_label": "Lundi 14 décembre",
  "alerts": [
   "Partners in Vice : mauvais crédit sur le Tribunal publié le 12/12. L'affaire 1, annoncée « San4San », est un extrait de Kamet0, et le début de l'affaire 2 est de Gotaga. Corrige la légende dans TikTok si l'application le permet."
  ],
  "channel": {
   "name": "Partners in Vice",
   "headline": [
-   "Dimanche 13/12 : 3 TikTok programmés (LaPatience, Tribunal, Classement des surprises).",
-   "2 Shorts YouTube en attente aujourd'hui"
+   "Lundi 14/12 : 3 TikTok programmés (Rivenzi, Tribunal, Classement des vols).",
+   "Premier jour des nouveaux hashtags et des accroches à suspense"
   ],
-  "summary": "Court de midi : le missclic de LaPatience. Tribunal : Gom4rt et Locklear. Classement des 3 pires surprises : Antoine Daniel, Altair, Tonton.",
+  "summary": "Court de midi : le vol plané de Rivenzi. Tribunal : Hctuan et XababTV. Classement des 3 plus gros vols : Gotaga, Domingo, Chowh1.",
   "followers": {
    "label": "Abonnés TikTok",
    "value": 63,
@@ -20,93 +20,92 @@
    {
     "time": "12:00",
     "platform": "TikTok",
-    "title": "Court : le missclic fatal de LaPatience",
+    "title": "Court : le vol plané de Rivenzi",
     "status": "programmé"
    },
    {
     "time": "18:00",
     "platform": "TikTok",
-    "title": "Tribunal de Vice City : Gom4rt et Locklear",
+    "title": "Tribunal de Vice City : Hctuan et XababTV",
     "status": "programmé"
    },
    {
     "time": "21:00",
     "platform": "TikTok",
-    "title": "Classement : les 3 pires surprises de Vice City",
+    "title": "Classement : les 3 plus gros vols",
     "status": "programmé"
    },
    {
-    "time": "16:10",
+    "time": "16:32",
     "platform": "YouTube",
-    "title": "Short StundZow (programmé hier)",
-    "status": "programmé"
-   },
-   {
-    "time": "22:25",
-    "platform": "YouTube",
-    "title": "Short Domingo (programmé hier)",
+    "title": "Short LaPatience (programmé hier)",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "date": "2026-12-14 16:32",
-    "platform": "YouTube",
-    "title": "Short LaPatience"
-   },
-   {
     "date": "2026-12-15 14:35",
     "platform": "YouTube",
-    "title": "Short Tonton (n°1 du classement)"
+    "title": "Short Tonton"
+   },
+   {
+    "date": "2026-12-15 20:10",
+    "platform": "YouTube",
+    "title": "Short Rivenzi"
+   },
+   {
+    "date": "2026-12-16 15:00",
+    "platform": "YouTube",
+    "title": "Short Chowh1"
    }
   ],
   "trend": {
    "labels": [
-    "06/12",
     "07/12",
     "08/12",
     "09/12",
     "10/12",
     "11/12",
-    "12/12"
+    "12/12",
+    "13/12"
    ],
    "series": {
     "TikTok": [
-     1350,
      1318,
-     1824,
-     1930,
-     1901,
-     1802,
-     1767
+     1826,
+     1935,
+     1904,
+     1804,
+     1870,
+     1621
     ]
    }
   },
   "warmup": [
    {
-    "label": "#gta6clips : les clips du jour",
-    "url": "https://www.tiktok.com/tag/gta6clips",
-    "comment": "La fin je ne l'avais pas vue venir 😂"
+    "label": "#gta6funnymoments : les moments drôles",
+    "url": "https://www.tiktok.com/tag/gta6funnymoments",
+    "comment": "Je m'attendais à tout sauf à ça 😂"
    },
    {
-    "label": "Recherche « GTA 6 parachute »",
-    "url": "https://www.tiktok.com/search?q=gta%206%20parachute",
-    "comment": "L'atterrissage, c'est tout un art 🪂"
+    "label": "Recherche « GTA 6 char d'assaut »",
+    "url": "https://www.tiktok.com/search?q=gta%206%20char%20d%27assaut",
+    "comment": "Le tank en ville, personne ne négocie 😅"
    },
    {
     "label": "Michou (@michouoff)",
     "url": "https://www.tiktok.com/@michouoff",
-    "comment": "Quel est ton véhicule préféré dans le jeu ?"
+    "comment": "Tu es plutôt voiture ou avion dans le jeu ?"
    },
    {
     "label": "Anyme (@anyme023)",
     "url": "https://www.tiktok.com/@anyme023",
-    "comment": "Les passants qui commentent tout, c'est trop fort"
+    "comment": "La réaction vaut tout le clip"
    },
    {
-    "label": "Chris Klippel (@chris_klippel)",
-    "url": "https://www.tiktok.com/@chris_klippel",
-    "comment": "Tu as un détail préféré sur la carte ? 🌴"
+    "label": "Sniryt (@sniryt)",
+    "url": "https://www.tiktok.com/@sniryt",
+    "comment": "Ce détail, je l'avais complètement raté 👀"
    }
   ],
   "drafts": [],
@@ -115,15 +114,15 @@
    "goal": 1000,
    "followers_delta": 0,
    "followers_note": "Référence 61 (23/11) → 63 depuis le 07/12",
-   "views_7d": 11892,
-   "views_prev_7d": 13933,
-   "avg_views": 626,
-   "avg_watch": 8.0,
-   "avg_note": "19 TikTok du 06/12 au 12/12",
-   "yt_views_7d": 15757,
-   "yt_views_prev_7d": 16211,
-   "yt_avg_views": 1313,
-   "yt_note": "12 Shorts publiés du 06/12 au 12/12"
+   "views_7d": 12278,
+   "views_prev_7d": 13211,
+   "avg_views": 614,
+   "avg_watch": 7.7,
+   "avg_note": "20 TikTok du 07/12 au 13/12 (le dernier a moins de 12 h)",
+   "yt_views_7d": 18327,
+   "yt_views_prev_7d": 15757,
+   "yt_avg_views": 1527,
+   "yt_note": "12 Shorts publiés du 07/12 au 13/12 (dernier exclu, moins de 24 h)"
   },
   "insights": {
    "streamers": [
@@ -220,14 +219,19 @@
    ],
    "formats": [
     {
-     "label": "Court < 30 s",
-     "value": 542,
-     "detail": "TikTok · 8,7 s regardées · 14,6 % vus en entier · YouTube 1206"
+     "label": "Court 12:00",
+     "value": 652,
+     "detail": "6 vidéos · 9,6 s regardées · 14 % vus en entier"
     },
     {
-     "label": "Long 60-100 s",
-     "value": 528,
-     "detail": "TikTok · 10,8 s regardées · 0,6 % vus en entier · YouTube 905"
+     "label": "Tribunal",
+     "value": 630,
+     "detail": "7 vidéos · 5,4 s regardées · moins de 1 % en entier"
+    },
+    {
+     "label": "Classement",
+     "value": 565,
+     "detail": "7 vidéos · 8,8 s regardées · environ 1 % en entier"
     }
    ],
    "slots": [
@@ -268,13 +272,82 @@
     }
    ],
    "takeaways": [
-    "On garde 2 courts + 1 long de plus d'une minute : le long est rarement vu en entier, les courts portent la rétention.",
-    "Sur YouTube, on continue avec 2 courts par 24 h (courts 1206 vues en moyenne depuis le 19/11).",
-    "Le moment fort reste en ouverture de chaque clip.",
-    "Avec peu de clips par streamer, on continue la rotation sans trancher."
+    "Garder le court de midi : c'est le seul format vu en entier.",
+    "Tribunal : l'ouverture retient mal (5,4 s), à surveiller avec les accroches à suspense.",
+    "YouTube : continuer les Shorts courts (environ 1 500 vues de moyenne)."
    ]
   },
   "videos": [
+   {
+    "date": "2026-12-13T15:10:11Z",
+    "platform": "YouTube",
+    "title": "Short StundZow",
+    "views": 1040,
+    "likes": 6,
+    "comments": 0,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "duration": 19,
+    "completion": null,
+    "type": "vidéo"
+   },
+   {
+    "date": "2026-12-13T21:25:04Z",
+    "platform": "YouTube",
+    "title": "Short Domingo",
+    "views": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "duration": 23,
+    "completion": null,
+    "type": "vidéo"
+   },
+   {
+    "date": "2026-12-13T11:01:23Z",
+    "platform": "TikTok",
+    "title": "Court : le missclic de LaPatience",
+    "views": 629,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 6.3,
+    "duration": 19,
+    "completion": 0.061,
+    "type": "vidéo"
+   },
+   {
+    "date": "2026-12-13T17:02:12Z",
+    "platform": "TikTok",
+    "title": "Tribunal : Gom4rt et Locklear",
+    "views": 645,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 5.9,
+    "duration": 62,
+    "completion": 0.003,
+    "type": "vidéo"
+   },
+   {
+    "date": "2026-12-13T20:01:15Z",
+    "platform": "TikTok",
+    "title": "Classement : les 3 pires surprises",
+    "views": 347,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 8.8,
+    "duration": 66,
+    "completion": 0.0056,
+    "type": "vidéo"
+   },
    {
     "date": "2026-12-12T21:01:33Z",
     "platform": "YouTube",
@@ -284,14 +357,15 @@
     "saves": null,
     "watch": null,
     "completion": null,
-    "duration": 24
+    "duration": 24,
+    "views": 1182
    },
    {
     "date": "2026-12-12T20:02:01Z",
     "platform": "TikTok",
     "title": "Classement de Vice City : les 3 coups de folie dans GTA 6 (n°3 xo_triz",
     "type": "vidéo",
-    "views": 490,
+    "views": 590,
     "likes": 5,
     "comments": 0,
     "shares": 0,
@@ -305,7 +379,7 @@
     "platform": "TikTok",
     "title": "Tribunal de Vice City : 2 affaires, 2 verdicts dans GTA 6. Ton verdict",
     "type": "vidéo",
-    "views": 647,
+    "views": 650,
     "likes": 2,
     "comments": 0,
     "shares": 0,
@@ -324,7 +398,7 @@
     "watch": null,
     "completion": null,
     "duration": 24,
-    "views": 1118,
+    "views": 2746,
     "likes": 12,
     "comments": 0
    },
@@ -352,7 +426,7 @@
     "watch": null,
     "completion": null,
     "duration": 23,
-    "views": 895,
+    "views": 1014,
     "likes": 6,
     "comments": 0
    },
@@ -394,7 +468,7 @@
     "watch": null,
     "completion": null,
     "duration": 23,
-    "views": 3768,
+    "views": 4419,
     "likes": 54,
     "comments": 0
    },
@@ -2114,19 +2188,46 @@
     [
      "2026-12-12",
      63
+    ],
+    [
+     "2026-12-13",
+     63
     ]
    ]
   },
   "notes": [
-   "Thème du classement : les 3 pires surprises de Vice City (n°3 Antoine Daniel, n°2 Altair, n°1 Tonton).",
-   "Sources YouTube : LaPatience (eybSKFgszvc) et L'Extra (7qzDE9ACZvs) utilisées ; 9 vidéos restent disponibles dans la release, rien ajouté à la liste d'attente.",
-   "Shorts YouTube décalés par la règle des 24 h : LaPatience lundi 16:32, Tonton mardi 14:35.",
-   "Pas de test du 3e Short ce dimanche : aucun créneau libre.",
-   "Scène de bagarre au couteau (Jiraya) écartée : trop violente.",
-   "Verdict ferme samedi 19/12 : 63 abonnés pour l'instant, contre 61 pris comme référence au 23/11.",
-   "Les noms des créateurs viennent désormais des étiquettes affichées dans les compilations."
+   "Thème du classement : les 3 plus gros vols de Vice City (n°3 Gotaga, n°2 Domingo, n°1 Chowh1).",
+   "Accroches du jour : « Il n'a rien vu venir… », « Coupable ou innocent ? », « Personne ne devait toucher ça… ».",
+   "Sources YouTube : L'Extra (fkU83BKvxa8 et 7qzDE9ACZvs) utilisées ; 9 vidéos restent disponibles, rien ajouté à la liste d'attente.",
+   "Shorts YouTube décalés par la règle des 24 h : Tonton mardi 14:35, Rivenzi mardi 20:10, Chowh1 mercredi 15:00.",
+   "Bagarre au couteau (Jiraya) remplacée dans le Tribunal avant publication : trop violente.",
+   "Verdict ferme samedi 19/12 : 63 abonnés pour l'instant, contre 61 au 23/11."
   ],
   "analyses": [
+   {
+    "date": "2026-12-14",
+    "title": "Bilan de la semaine 07/12 → 13/12",
+    "tag": "Bilan hebdo",
+    "summary": "TikTok : 614 vues de moyenne sur 20 vidéos, loin de l'objectif de 1 000. Abonnés : 63 toute la semaine (61 au 23/11). YouTube : environ 1 530 vues par Short, l'objectif y est dépassé.",
+    "points": [
+     "TikTok : 12 278 vues en 7 jours, contre 13 211 la semaine d'avant.",
+     "Court de midi (6) : 652 vues, 9,6 s regardées, 14 % vus en entier.",
+     "Tribunal (7) : 630 vues, 5,4 s regardées, moins de 1 % vus en entier.",
+     "Classement (7) : 565 vues (environ 600 sans celui d'hier soir, trop récent), 8,8 s regardées, environ 1 % vus en entier.",
+     "Abonnés gagnés par format : non mesurable (+0 sur la semaine).",
+     "Sources : vidéos 100 % Twitch (4) 637 vues, 100 % YouTube (13) 633 : aucune différence nette. Échantillon Twitch trop petit pour conclure.",
+     "Hashtags : la v3 démarre le 14/12 ; la semaine écoulée (v2, 614 vues) sert de référence.",
+     "Vues moyennes par genre (nombre de vidéos) : chaos 601 (14), drole 658 (3), reaction 576 (1).",
+     "Vues moyennes par créateur (nombre de vidéos) : Gom4rt 602 (3), Altair 501 (3), Michou 608 (2), Chowh1 645 (2), Squeezie 600 (2), Domingo 587 (2). Moins de 6 vidéos : pas de conclusion.",
+     "YouTube : 18 327 vues sur 12 Shorts, contre 15 757 la semaine d'avant ; meilleur Short : ZeratoR, 4 419 vues. Abonnés YouTube non disponibles."
+    ],
+    "decisions": [
+     "Garder : le court de midi et les 2 Shorts courts sur YouTube.",
+     "Tester : hashtags v3 et accroches à suspense depuis le 14/12, à comparer lundi prochain.",
+     "Surveiller : le Tribunal, si le temps regardé reste vers 5 s.",
+     "Verdict ferme samedi 19/12 : sans mouvement des abonnés (63 aujourd'hui), la recommandation sera pilote automatique minimal ou arrêt."
+    ]
+   },
    {
     "date": "2026-12-07",
     "title": "Bilan de la semaine 30/11 → 06/12",

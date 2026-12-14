@@ -1849,5 +1849,99 @@
   "posts": {
    "youtube_15/12_14:35": "6b1e2ceb74fb133409334ff6"
   }
+ },
+ {
+  "date": "2026-12-14",
+  "music": null,
+  "layout": "split",
+  "genre": "chaos",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Rivenzi",
+  "source": "youtube:fkU83BKvxa8",
+  "file": "clips/2026-12-14/rivenzi_court.mp4",
+  "clip_ids": [
+   "fkU83BKvxa8 rivenzi (vol plané à moto, 545.8-559.8s)"
+  ],
+  "hook": "Il n'a rien vu venir…",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #gta6funnymoments #gta6fails #gta6fr",
+   "youtube": "#GTA6 #GTA6FunnyMoments #GTA6Fails"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b1f7e0f558ea38ce0a0b6e2",
+   "youtube_15/12_20:10": "6b1f7e1f5f81751efe4dbd34"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "music": null,
+  "layout": "split",
+  "genre": "chaos",
+  "type": "tribunal_long",
+  "serie": "tribunal",
+  "streamer": "Hctuan + XababTV",
+  "source": "youtube:fkU83BKvxa8",
+  "file": "clips/2026-12-14/tribunal_v2.mp4",
+  "clip_ids": [
+   "fkU83BKvxa8 hctuan (carambolage, 314.6-344.2s, INNOCENT)",
+   "fkU83BKvxa8 xababtv (quad, 420.2-447s, COUPABLE)"
+  ],
+  "hook": "Coupable ou innocent ?",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #gta6funnymoments #gta6fails #gta6fr"
+  },
+  "posts": {
+   "tiktok_auto_18:00": "6b1f7f201851ba26ddf47fdc"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "music": null,
+  "layout": "split",
+  "genre": "chaos",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 plus gros vols",
+  "streamer": "Gotaga, Domingo, Chowh1",
+  "source": "youtube:fkU83BKvxa8 + youtube:7qzDE9ACZvs",
+  "file": "clips/2026-12-14/classement.mp4",
+  "clip_ids": [
+   "fkU83BKvxa8 gotaga (n°3, 169.5-189.5s)",
+   "7qzDE9ACZvs domingo (n°2, 312.4-332.4s)",
+   "fkU83BKvxa8 chowh1 (n°1, 57.5-78s)"
+  ],
+  "hooks": [
+   "Ça va passer… ou pas ?",
+   "Il est monté dans quoi ?!",
+   "Personne ne devait toucher ça…"
+  ],
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #gta6funnymoments #gta6police #gotaga"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b1f7e12226bd379d4b0437a"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "music": null,
+  "layout": "split",
+  "genre": "chaos",
+  "type": "clip_court",
+  "serie": "extrait",
+  "streamer": "Chowh1",
+  "source": "youtube:fkU83BKvxa8",
+  "file": "clips/2026-12-14/chowh1_court.mp4",
+  "clip_ids": [
+   "fkU83BKvxa8 chowh1 (57.5-78s)"
+  ],
+  "hook": "Personne ne devait toucher ça…",
+  "hashtags": {
+   "youtube": "#GTA6 #GTA6FunnyMoments #GTA6Police"
+  },
+  "posts": {
+   "youtube_16/12_15:00": "6b1f7e1f409ff95798b2adcc"
+  }
  }
 ]
