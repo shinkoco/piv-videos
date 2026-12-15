@@ -1,16 +1,14 @@
 {
- "updated": "2026-12-14T07:35:00+01:00",
- "date_label": "Lundi 14 décembre",
- "alerts": [
-  "Partners in Vice : mauvais crédit sur le Tribunal publié le 12/12. L'affaire 1, annoncée « San4San », est un extrait de Kamet0, et le début de l'affaire 2 est de Gotaga. Corrige la légende dans TikTok si l'application le permet."
- ],
+ "updated": "2026-12-15T06:35:00+01:00",
+ "date_label": "Mardi 15 décembre",
+ "alerts": [],
  "channel": {
   "name": "Partners in Vice",
   "headline": [
-   "Lundi 14/12 : 3 TikTok programmés (Rivenzi, Tribunal, Classement des vols).",
-   "Premier jour des nouveaux hashtags et des accroches à suspense"
+   "Mardi 15/12 : 3 TikTok programmés (Altair, Jiraya, classement des fins qui tournent mal)",
+   "Premier jour du format v4 « repost amélioré »"
   ],
-  "summary": "Court de midi : le vol plané de Rivenzi. Tribunal : Hctuan et XababTV. Classement des 3 plus gros vols : Gotaga, Domingo, Chowh1.",
+  "summary": "Court de midi : la cascade en quad d'Altair. Court de 18 h : Jiraya et « un mec simple ». Long de 21 h : 3 fins qui tournent mal (Souenito, Marex, Domingo).",
   "followers": {
    "label": "Abonnés TikTok",
    "value": 63,
@@ -20,43 +18,44 @@
    {
     "time": "12:00",
     "platform": "TikTok",
-    "title": "Court : le vol plané de Rivenzi",
+    "title": "Court : la cascade d'Altair",
     "status": "programmé"
    },
    {
     "time": "18:00",
     "platform": "TikTok",
-    "title": "Tribunal de Vice City : Hctuan et XababTV",
+    "title": "Court : Jiraya, « un mec simple »",
     "status": "programmé"
    },
    {
     "time": "21:00",
     "platform": "TikTok",
-    "title": "Classement : les 3 plus gros vols",
+    "title": "Classement : les 3 fins qui tournent mal",
     "status": "programmé"
    },
    {
-    "time": "16:32",
+    "time": "14:35",
     "platform": "YouTube",
-    "title": "Short LaPatience (programmé hier)",
+    "title": "Short Tonton",
+    "status": "programmé"
+   },
+   {
+    "time": "20:10",
+    "platform": "YouTube",
+    "title": "Short Rivenzi",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "date": "2026-12-15 14:35",
-    "platform": "YouTube",
-    "title": "Short Tonton"
-   },
-   {
-    "date": "2026-12-15 20:10",
-    "platform": "YouTube",
-    "title": "Short Rivenzi"
-   },
-   {
     "date": "2026-12-16 15:00",
     "platform": "YouTube",
     "title": "Short Chowh1"
+   },
+   {
+    "date": "2026-12-17 15:30",
+    "platform": "YouTube",
+    "title": "Short Altair"
    }
   ],
   "trend": {
@@ -2081,6 +2080,48 @@
     "duration": 81,
     "completion": null,
     "type": "vidéo"
+   },
+   {
+    "date": "2026-12-15",
+    "platform": "TikTok",
+    "title": "Court : la cascade d'Altair",
+    "views": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "duration": null,
+    "completion": null,
+    "type": "Court"
+   },
+   {
+    "date": "2026-12-15",
+    "platform": "TikTok",
+    "title": "Court : Jiraya, un mec simple",
+    "views": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "duration": null,
+    "completion": null,
+    "type": "Court"
+   },
+   {
+    "date": "2026-12-15",
+    "platform": "TikTok",
+    "title": "Classement : les 3 fins qui tournent mal",
+    "views": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "duration": null,
+    "completion": null,
+    "type": "Long"
    }
   ],
   "followers_history": {
@@ -2196,12 +2237,11 @@
    ]
   },
   "notes": [
-   "Thème du classement : les 3 plus gros vols de Vice City (n°3 Gotaga, n°2 Domingo, n°1 Chowh1).",
-   "Accroches du jour : « Il n'a rien vu venir… », « Coupable ou innocent ? », « Personne ne devait toucher ça… ».",
-   "Sources YouTube : L'Extra (fkU83BKvxa8 et 7qzDE9ACZvs) utilisées ; 9 vidéos restent disponibles, rien ajouté à la liste d'attente.",
-   "Shorts YouTube décalés par la règle des 24 h : Tonton mardi 14:35, Rivenzi mardi 20:10, Chowh1 mercredi 15:00.",
-   "Bagarre au couteau (Jiraya) remplacée dans le Tribunal avant publication : trop violente.",
-   "Verdict ferme samedi 19/12 : 63 abonnés pour l'instant, contre 61 au 23/11."
+   "Hooks du jour : « Très artistique celui-là… » (Altair) ; « J'suis un mec simple, hein » (Jiraya) ; citations du classement : « Oula, il est gros lui », « Faut que j'aille reset en ville », « Clairement tu m'as foncé dedans ».",
+   "Long du jour : classement « Les 3 fins qui tournent mal » (Souenito n°3, Marex n°2, Domingo n°1), 66 s, sans tchat (pas de VOD, aucun message inventé).",
+   "Short YouTube de Jiraya non programmé : la file est pleine (1 Short par 24 h glissantes côté Buffer). Short d'Altair décalé au 17/12 15:30.",
+   "Sources YouTube : 3 moments tirés du best-of Le Daily Leonida (Uqz6cItDMdk), aucune source épuisée ; todo.txt a déjà plus de 4 sources en attente.",
+   "Rappel : l'alerte du 14/12 (crédit du Tribunal du 12/12) a été retirée, le format Tribunal n'existe plus."
   ],
   "analyses": [
    {

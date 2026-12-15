@@ -1943,5 +1943,79 @@
   "posts": {
    "youtube_16/12_15:00": "6b1f7e1f409ff95798b2adcc"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "music": null,
+  "layout": "v4",
+  "genre": "chaos",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Altair",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-12-15/altair_court.mp4",
+  "clip_ids": [
+   "altair AltruisticHelplessOysterUWot-5QFdTvpQI54yagXw (cascade quad, 1-17.3s)"
+  ],
+  "hook": "Très artistique celui-là…",
+  "citation": "Très artistique celui-là",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6cars",
+   "youtube": "#GTA6 #GTA6Clips #TwitchMoments #TwitchStreamers #GTA6Cars"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b20d08e5ea8b345f6046c32",
+   "youtube_17/12_15:30": "6b20d0a376fbc494e9a27eb2"
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "music": null,
+  "layout": "v4",
+  "genre": "drole",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Jiraya",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-12-15/jiraya_court.mp4",
+  "clip_ids": [
+   "jirayalecochon SavageSlickKimchiStoneLightning-vK0zfycq0XdU5LTQ (2.5-17.2s)"
+  ],
+  "hook": "Un mec simple, qu'il disait…",
+  "citation": "J'suis un mec simple, hein",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "posts": {
+   "tiktok_auto_18:00": "6b20d08f51fd563181ffbfb1"
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "music": null,
+  "layout": "v4",
+  "genre": "chaos",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 fins qui tournent mal",
+  "streamer": "Souenito, Marex, Domingo",
+  "source": "youtube:Uqz6cItDMdk",
+  "file": "clips/2026-12-15/classement.mp4",
+  "clip_ids": [
+   "Uqz6cItDMdk souenito (n°3, 223.3-242s)",
+   "Uqz6cItDMdk marex (n°2, 173-190.6s)",
+   "Uqz6cItDMdk domingo (n°1, 498.3-515.6s)"
+  ],
+  "hooks": [
+   "Oula, il est gros lui",
+   "Faut que j'aille reset en ville",
+   "Clairement tu m'as foncé dedans"
+  ],
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b20d0902219a04c898edd22"
+  }
  }
 ]
