@@ -28,7 +28,7 @@
 - Lister les posts Zernio avant d'envoyer. posts_create_post : platforms [{platform:"tiktok",accountId}], media_items 1 vidéo, scheduled_for heure locale, timezone "Europe/Paris", tiktok_settings {privacyLevel:"PUBLIC_TO_EVERYONE", allowComment, allowDuet, allowStitch, contentPreviewConfirmed, expressConsentGiven: true, videoCoverTimestampMs, draft:false}. Vérifier statut scheduled.
 - Buffer YouTube : schedulingType automatic, mode customScheduled, dueAt +01:00, metadata.youtube {title, categoryId "20", privacy "public", madeForKids false}.
 - Chaque matin : replanifier les posts en erreur. Short à 0 vue après 24 h : noter, jamais republier.
-- YouTube (Buffer) : les 2 COURTS du jour en Shorts ; le long reste TikTok. 2 par 24 h GLISSANTES : dueAt ≥ sentAt de l'avant-dernier envoyé + 24 h 20 ; max 2 par jour calendaire ; ne programmer que J et J+1 (10 en attente max).
+- YouTube (Buffer) : les 2 COURTS du jour en Shorts ; le long reste TikTok. Constat du 16/12 : Buffer refuse plus d'1 Short programmé par jour calendaire (ne pas contourner, noter). 2 par 24 h GLISSANTES : dueAt ≥ sentAt de l'avant-dernier envoyé + 24 h 20 ; max 2 par jour calendaire ; ne programmer que J et J+1 (10 en attente max).
 ## COMMUNICATION : TOUT PASSE PAR LE HUB (hub/piv.json, relire avant d'écrire)
 - alerts (racine, « Partners in Vice : … ») : seulement erreurs/gros blocages non résolus ; vide sinon.
 - channel.notes : le reste, phrases courtes, remplacées à chaque passage (Short décalé, 0 vue, clip écarté, 3 TikTok de suite < 150 vues, perte d'abonnés 2 jours, actions pour Mathieu).

@@ -2017,5 +2017,73 @@
   "posts": {
    "tiktok_auto_21:00": "6b20d0902219a04c898edd22"
   }
+ },
+ {
+  "date": "2026-12-16",
+  "music": null,
+  "layout": "v4",
+  "genre": "chaos",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Antoine Daniel",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-12-16/antoine_court.mp4",
+  "clip_ids": [
+   "antoinedaniel SuperPlausibleOrangePeoplesChamp-ki0Iynv1drnmm2n2 (camion retourné, 1-15.6s)"
+  ],
+  "hook": "Monsieur, vous êtes au milieu de la route",
+  "citation": "Monsieur, vous êtes au milieu de la route",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6cars"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b2224971040f354c0d46fba"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "music": null,
+  "layout": "v4",
+  "genre": "drole",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "LaPatience",
+  "source": "youtube:eybSKFgszvc",
+  "file": "clips/2026-12-16/lapatience_court.mp4",
+  "clip_ids": [
+   "eybSKFgszvc lapatience (avion, 254-266.4s)"
+  ],
+  "hook": "Pourquoi je suis en train de m'écraser ?",
+  "citation": "Pourquoi je suis en train de m'écraser ?",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "posts": {
+   "tiktok_auto_18:00": "6b2224988243b5ea5d0ae8f2"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "music": null,
+  "layout": "v4",
+  "genre": "chaos",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 pires imprévus",
+  "streamer": "Gom4rt, Laink, Domingo",
+  "source": "youtube:7qzDE9ACZvs",
+  "file": "clips/2026-12-16/classement.mp4",
+  "clip_ids": [
+   "7qzDE9ACZvs gom4rt (n°3, 435-452.5s)",
+   "7qzDE9ACZvs laink (n°2, 110-127.6s)",
+   "7qzDE9ACZvs domingo (n°1, 148.8-167.2s)"
+  ],
+  "citation": "Ah merde, c'est un mur ça / Je peux pas prendre ce tremplin / C'est devenu un mutant Kyle !",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b22249953e54add875c008a"
+  }
  }
 ]

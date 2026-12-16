@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-15T06:35:00+01:00",
- "date_label": "Mardi 15 décembre",
+ "updated": "2026-12-16T07:00:00+01:00",
+ "date_label": "Mercredi 16 décembre",
  "alerts": [],
  "channel": {
   "name": "Partners in Vice",
   "headline": [
-   "Mardi 15/12 : 3 TikTok programmés (Altair, Jiraya, classement des fins qui tournent mal)",
-   "Premier jour du format v4 « repost amélioré »"
+   "Mercredi 16/12 : 3 TikTok programmés (Antoine Daniel, LaPatience, classement des pires imprévus)",
+   "Aucun nouveau Short : Buffer n'en accepte plus qu'un par jour"
   ],
-  "summary": "Court de midi : la cascade en quad d'Altair. Court de 18 h : Jiraya et « un mec simple ». Long de 21 h : 3 fins qui tournent mal (Souenito, Marex, Domingo).",
+  "summary": "Court de midi : le camion d'Antoine Daniel. Court de 18 h : LaPatience aux commandes d'un avion. Long de 21 h : les 3 pires imprévus (Gom4rt, Laink, Domingo).",
   "followers": {
    "label": "Abonnés TikTok",
    "value": 63,
@@ -18,65 +18,59 @@
    {
     "time": "12:00",
     "platform": "TikTok",
-    "title": "Court : la cascade d'Altair",
+    "title": "Court : Antoine Daniel, le camion",
     "status": "programmé"
    },
    {
     "time": "18:00",
     "platform": "TikTok",
-    "title": "Court : Jiraya, « un mec simple »",
+    "title": "Court : LaPatience en avion",
     "status": "programmé"
    },
    {
     "time": "21:00",
     "platform": "TikTok",
-    "title": "Classement : les 3 fins qui tournent mal",
+    "title": "Classement : les 3 pires imprévus",
     "status": "programmé"
    },
    {
-    "time": "14:35",
+    "time": "15:00",
     "platform": "YouTube",
-    "title": "Short Tonton",
-    "status": "programmé"
-   },
-   {
-    "time": "20:10",
-    "platform": "YouTube",
-    "title": "Short Rivenzi",
+    "title": "Short Chowh1",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "date": "2026-12-16 15:00",
-    "platform": "YouTube",
-    "title": "Short Chowh1"
-   },
-   {
     "date": "2026-12-17 15:30",
     "platform": "YouTube",
     "title": "Short Altair"
+   },
+   {
+    "date": "2026-12-18 15:55",
+    "platform": "YouTube",
+    "title": "Short Tonton"
    }
   ],
   "trend": {
    "labels": [
-    "07/12",
-    "08/12",
     "09/12",
     "10/12",
     "11/12",
     "12/12",
-    "13/12"
+    "13/12",
+    "14/12",
+    "15/12"
    ],
    "series": {
     "TikTok": [
-     1318,
-     1826,
      1935,
-     1904,
-     1804,
-     1870,
-     1621
+     1911,
+     1805,
+     1877,
+     1900,
+     2299,
+     676
     ]
    }
   },
@@ -113,15 +107,15 @@
    "goal": 1000,
    "followers_delta": 0,
    "followers_note": "Référence 61 (23/11) → 63 depuis le 07/12",
-   "views_7d": 12278,
-   "views_prev_7d": 13211,
-   "avg_views": 614,
-   "avg_watch": 7.7,
-   "avg_note": "20 TikTok du 07/12 au 13/12 (le dernier a moins de 12 h)",
-   "yt_views_7d": 18327,
-   "yt_views_prev_7d": 15757,
-   "yt_avg_views": 1527,
-   "yt_note": "12 Shorts publiés du 07/12 au 13/12 (dernier exclu, moins de 24 h)"
+   "views_7d": 12403,
+   "views_prev_7d": 12486,
+   "avg_views": 591,
+   "avg_watch": 8.8,
+   "avg_note": "21 TikTok du 09/12 au 15/12 (ceux du 15/12 ont moins de 24 h)",
+   "yt_views_7d": 18536,
+   "yt_views_prev_7d": 14975,
+   "yt_avg_views": 1589,
+   "yt_note": "12 Shorts publiés du 09/12 au 15/12 ; moyenne hors Short de moins de 24 h"
   },
   "insights": {
    "streamers": [
@@ -231,6 +225,11 @@
      "label": "Classement",
      "value": 565,
      "detail": "7 vidéos · 8,8 s regardées · environ 1 % en entier"
+    },
+    {
+     "label": "v4 (15/12, moins de 24 h)",
+     "value": 225,
+     "detail": "3 vidéos · trop tôt pour conclure"
     }
    ],
    "slots": [
@@ -281,8 +280,8 @@
     "date": "2026-12-13T15:10:11Z",
     "platform": "YouTube",
     "title": "Short StundZow",
-    "views": 1040,
-    "likes": 6,
+    "views": 1290,
+    "likes": 8,
     "comments": 0,
     "shares": null,
     "saves": null,
@@ -295,8 +294,8 @@
     "date": "2026-12-13T21:25:04Z",
     "platform": "YouTube",
     "title": "Short Domingo",
-    "views": null,
-    "likes": null,
+    "views": 1012,
+    "likes": 7,
     "comments": null,
     "shares": null,
     "saves": null,
@@ -309,26 +308,26 @@
     "date": "2026-12-13T11:01:23Z",
     "platform": "TikTok",
     "title": "Court : le missclic de LaPatience",
-    "views": 629,
+    "views": 631,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 6.3,
     "duration": 19,
-    "completion": 0.061,
+    "completion": 0.062,
     "type": "vidéo"
    },
    {
     "date": "2026-12-13T17:02:12Z",
     "platform": "TikTok",
     "title": "Tribunal : Gom4rt et Locklear",
-    "views": 645,
+    "views": 656,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 5.9,
+    "watch": 6.1,
     "duration": 62,
     "completion": 0.003,
     "type": "vidéo"
@@ -337,14 +336,14 @@
     "date": "2026-12-13T20:01:15Z",
     "platform": "TikTok",
     "title": "Classement : les 3 pires surprises",
-    "views": 347,
-    "likes": 2,
+    "views": 613,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
-    "saves": 0,
-    "watch": 8.8,
+    "saves": 1,
+    "watch": 9.3,
     "duration": 66,
-    "completion": 0.0056,
+    "completion": 0.006,
     "type": "vidéo"
    },
    {
@@ -357,33 +356,34 @@
     "watch": null,
     "completion": null,
     "duration": 24,
-    "views": 1182
+    "views": 1254,
+    "likes": 13
    },
    {
     "date": "2026-12-12T20:02:01Z",
     "platform": "TikTok",
     "title": "Classement de Vice City : les 3 coups de folie dans GTA 6 (n°3 xo_triz",
     "type": "vidéo",
-    "views": 590,
-    "likes": 5,
+    "views": 591,
+    "likes": 6,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 7.46,
+    "watch": 8.1,
     "duration": 66,
-    "completion": 0.004
+    "completion": 0.005
    },
    {
     "date": "2026-12-12T17:02:44Z",
     "platform": "TikTok",
     "title": "Tribunal de Vice City : 2 affaires, 2 verdicts dans GTA 6. Ton verdict",
     "type": "vidéo",
-    "views": 650,
+    "views": 652,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 6.19,
+    "watch": 6.2,
     "duration": 63,
     "completion": 0.006
    },
@@ -397,8 +397,8 @@
     "watch": null,
     "completion": null,
     "duration": 24,
-    "views": 2746,
-    "likes": 12,
+    "views": 3167,
+    "likes": 15,
     "comments": 0
    },
    {
@@ -406,14 +406,14 @@
     "platform": "TikTok",
     "title": "GTA 6 : StundZow braque un distributeur de billets pour payer ses verr",
     "type": "vidéo",
-    "views": 630,
+    "views": 634,
     "likes": 7,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 6.79,
+    "watch": 6.8,
     "duration": 19,
-    "completion": 0.0988
+    "completion": 0.1
    },
    {
     "date": "2026-12-11T20:35:03Z",
@@ -425,8 +425,8 @@
     "watch": null,
     "completion": null,
     "duration": 23,
-    "views": 1014,
-    "likes": 6,
+    "views": 1015,
+    "likes": 7,
     "comments": 0
    },
    {
@@ -434,28 +434,28 @@
     "platform": "TikTok",
     "title": "Classement de Vice City : les 3 virées qui finissent mal dans GTA 6 (n",
     "type": "vidéo",
-    "views": 584,
+    "views": 585,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 7.22,
+    "watch": 7.2,
     "duration": 67,
-    "completion": 0.0016
+    "completion": 0.002
    },
    {
     "date": "2026-12-11T17:01:47Z",
     "platform": "TikTok",
     "title": "Tribunal de Vice City : 2 affaires, 2 verdicts dans GTA 6. Un hydravio",
     "type": "vidéo",
-    "views": 581,
+    "views": 582,
     "likes": 1,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saves": 0,
-    "watch": 5.32,
+    "watch": 5.3,
     "duration": 64,
-    "completion": 0.0016
+    "completion": 0.002
    },
    {
     "date": "2026-12-11T14:20:10Z",
@@ -467,8 +467,8 @@
     "watch": null,
     "completion": null,
     "duration": 23,
-    "views": 4419,
-    "likes": 54,
+    "views": 4667,
+    "likes": 71,
     "comments": 0
    },
    {
@@ -476,14 +476,14 @@
     "platform": "TikTok",
     "title": "GTA 6 : Samuel Étienne saute du dernier étage d'un parking en voiture…",
     "type": "vidéo",
-    "views": 637,
+    "views": 638,
     "likes": 8,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 15.78,
+    "watch": 15.7,
     "duration": 24,
-    "completion": 0.3463
+    "completion": 0.345
    },
    {
     "date": "2026-12-10T20:10:13Z",
@@ -509,23 +509,23 @@
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": 9.25,
+    "watch": 9.2,
     "duration": 67,
-    "completion": 0.0133
+    "completion": 0.013
    },
    {
     "date": "2026-12-10T17:01:56Z",
     "platform": "TikTok",
     "title": "Tribunal de Vice City : 2 affaires, 2 verdicts dans GTA 6. Ton verdict",
     "type": "vidéo",
-    "views": 653,
+    "views": 656,
     "likes": 7,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 6.78,
+    "watch": 6.8,
     "duration": 64,
-    "completion": 0.0043
+    "completion": 0.004
    },
    {
     "date": "2026-12-10T14:03:23Z",
@@ -546,14 +546,14 @@
     "platform": "TikTok",
     "title": "GTA 6 : ZeratoR passe son live à repeindre un mur… et il adore ça 🎨 « ",
     "type": "vidéo",
-    "views": 669,
+    "views": 676,
     "likes": 44,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 10.57,
+    "watch": 10.5,
     "duration": 23,
-    "completion": 0.1619
+    "completion": 0.16
    },
    {
     "date": "2026-12-09T20:02:21Z",
@@ -565,9 +565,9 @@
     "comments": 0,
     "shares": 0,
     "saves": 1,
-    "watch": 7.29,
+    "watch": 7.3,
     "duration": 66,
-    "completion": 0.0031
+    "completion": 0.003
    },
    {
     "date": "2026-12-09T19:40:07Z",
@@ -588,12 +588,12 @@
     "platform": "TikTok",
     "title": "Tribunal de Vice City : 2 affaires, 2 verdicts dans GTA 6 (Michou et C",
     "type": "vidéo",
-    "views": 639,
+    "views": 640,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 4.07,
+    "watch": 4.1,
     "duration": 63,
     "completion": 0.009
    },
@@ -616,28 +616,28 @@
     "platform": "TikTok",
     "title": "Sur GTA 6, Xari tire sur une chaîne et tout explose autour de lui : un",
     "type": "vidéo",
-    "views": 669,
+    "views": 673,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": 7.84,
+    "watch": 7.8,
     "duration": 25,
-    "completion": 0.0718
+    "completion": 0.072
    },
    {
     "date": "2026-12-08T20:02:37Z",
     "platform": "TikTok",
     "title": "Classement de Vice City : les 3 pires galères de la semaine dans GTA 6",
     "type": "vidéo",
-    "views": 577,
+    "views": 578,
     "likes": 6,
     "comments": 0,
     "shares": 0,
     "saves": 2,
-    "watch": 10.61,
+    "watch": 10.6,
     "duration": 67,
-    "completion": 0.0117
+    "completion": 0.012
    },
    {
     "date": "2026-12-08T19:15:30Z",
@@ -663,23 +663,23 @@
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 5.05,
+    "watch": 5.0,
     "duration": 64,
-    "completion": 0.0017
+    "completion": 0.002
    },
    {
     "date": "2026-12-08T11:02:48Z",
     "platform": "TikTok",
     "title": "GTA 6 : Souenito sème le chaos sur la plage puis jure à la police « c'",
     "type": "vidéo",
-    "views": 671,
+    "views": 673,
     "likes": 23,
     "comments": 0,
     "shares": 1,
     "saves": 1,
-    "watch": 10.39,
+    "watch": 10.4,
     "duration": 25,
-    "completion": 0.1203
+    "completion": 0.12
    },
    {
     "date": "2026-12-07T21:25:05Z",
@@ -705,9 +705,9 @@
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": 10.19,
+    "watch": 10.2,
     "duration": 66,
-    "completion": 0.0072
+    "completion": 0.007
    },
    {
     "date": "2026-12-07T18:50:07Z",
@@ -728,14 +728,14 @@
     "platform": "TikTok",
     "title": "Tribunal de Vice City : 2 affaires, 2 verdicts dans GTA 6. Ton verdict",
     "type": "vidéo",
-    "views": 662,
+    "views": 663,
     "likes": 10,
     "comments": 0,
     "shares": 0,
     "saves": 1,
-    "watch": 4.72,
+    "watch": 4.5,
     "duration": 64,
-    "completion": 0.0043
+    "completion": 0.004
    },
    {
     "date": "2026-12-06T21:00:36Z",
@@ -761,9 +761,9 @@
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 7.64,
+    "watch": 7.4,
     "duration": 65,
-    "completion": 0.0072
+    "completion": 0.007
    },
    {
     "date": "2026-12-06T18:20:08Z",
@@ -789,9 +789,9 @@
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 7.98,
+    "watch": 8.0,
     "duration": 64,
-    "completion": 0.0113
+    "completion": 0.011
    },
    {
     "date": "2026-12-05T20:30:15Z",
@@ -812,14 +812,14 @@
     "platform": "TikTok",
     "title": "GTA 6 : Chowh1 enchaîne la voiture à l'eau, la chute à vélo et la viré",
     "type": "vidéo",
-    "views": 672,
+    "views": 673,
     "likes": 10,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 11.85,
+    "watch": 11.3,
     "duration": 64,
-    "completion": 0.0098
+    "completion": 0.01
    },
    {
     "date": "2026-12-05T17:55:06Z",
@@ -845,23 +845,23 @@
     "comments": 0,
     "shares": 0,
     "saves": 1,
-    "watch": 8.04,
+    "watch": 7.8,
     "duration": 23,
-    "completion": 0.0726
+    "completion": 0.073
    },
    {
     "date": "2026-12-05T11:01:42Z",
     "platform": "TikTok",
     "title": "GTA 6 : Anyme saute en parachute et finit sa course dans les jardinièr",
     "type": "vidéo",
-    "views": 667,
+    "views": 668,
     "likes": 15,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 7.75,
+    "watch": 7.4,
     "duration": 23,
-    "completion": 0.0788
+    "completion": 0.079
    },
    {
     "date": "2026-12-04T20:05:09Z",
@@ -888,8 +888,8 @@
     "comments": 0,
     "shares": 0,
     "saves": 1,
-    "watch": 13.54,
-    "completion": 0.0109
+    "watch": 13.5,
+    "completion": 0.011
    },
    {
     "date": "2026-12-04T17:31:46Z",
@@ -916,7 +916,7 @@
     "comments": 0,
     "shares": 0,
     "saves": 1,
-    "watch": 7.36,
+    "watch": 7.0,
     "completion": 0.042
    },
    {
@@ -925,13 +925,13 @@
     "title": "Antoine Daniel et le drone repéré",
     "type": "vidéo",
     "duration": 21,
-    "views": 706,
+    "views": 707,
     "likes": 21,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 11.51,
-    "completion": 0.2422
+    "watch": 11.0,
+    "completion": 0.242
    },
    {
     "date": "2026-12-03T20:01:52Z",
@@ -944,8 +944,8 @@
     "comments": 0,
     "shares": 0,
     "saves": 1,
-    "watch": 9.55,
-    "completion": 0.0056
+    "watch": 9.6,
+    "completion": 0.006
    },
    {
     "date": "2026-12-03T19:40:09Z",
@@ -986,8 +986,8 @@
     "comments": 0,
     "shares": 0,
     "saves": 1,
-    "watch": 6.67,
-    "completion": 0.0507
+    "watch": 6.7,
+    "completion": 0.051
    },
    {
     "date": "2026-12-03T11:01:27Z",
@@ -995,13 +995,13 @@
     "title": "Michou et le coup de billard",
     "type": "vidéo",
     "duration": 23,
-    "views": 674,
+    "views": 675,
     "likes": 15,
     "comments": 0,
     "shares": 0,
     "saves": 1,
-    "watch": 10.61,
-    "completion": 0.1404
+    "watch": 10.6,
+    "completion": 0.14
    },
    {
     "date": "2026-12-02T20:02:05Z",
@@ -1012,7 +1012,7 @@
     "comments": 0,
     "shares": 0,
     "saves": 1,
-    "watch": 11.58,
+    "watch": 11.5,
     "duration": 65,
     "completion": 0,
     "type": "vidéo"
@@ -1054,23 +1054,23 @@
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": 9.02,
+    "watch": 9.0,
     "duration": 24,
-    "completion": 0.0822,
+    "completion": 0.082,
     "type": "vidéo"
    },
    {
     "date": "2026-12-02T11:03:12Z",
     "platform": "TikTok",
     "title": "Altair et les ours géants",
-    "views": 676,
+    "views": 677,
     "likes": 10,
     "comments": 0,
     "shares": 1,
     "saves": 1,
-    "watch": 7.29,
+    "watch": 7.3,
     "duration": 24,
-    "completion": 0.0591,
+    "completion": 0.059,
     "type": "vidéo"
    },
    {
@@ -2082,46 +2082,116 @@
     "type": "vidéo"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-15T11:02:26Z",
     "platform": "TikTok",
     "title": "Court : la cascade d'Altair",
-    "views": null,
-    "likes": null,
-    "comments": null,
-    "shares": null,
-    "saves": null,
-    "watch": null,
-    "duration": null,
-    "completion": null,
+    "views": 212,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 9.2,
+    "duration": 22,
+    "completion": 0.036,
     "type": "Court"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-15T17:02:30Z",
     "platform": "TikTok",
     "title": "Court : Jiraya, un mec simple",
-    "views": null,
-    "likes": null,
-    "comments": null,
-    "shares": null,
-    "saves": null,
-    "watch": null,
-    "duration": null,
-    "completion": null,
+    "views": 235,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 9.4,
+    "duration": 21,
+    "completion": 0.074,
     "type": "Court"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-15T20:02:46Z",
     "platform": "TikTok",
     "title": "Classement : les 3 fins qui tournent mal",
-    "views": null,
-    "likes": null,
-    "comments": null,
+    "views": 229,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 16.6,
+    "duration": 66,
+    "completion": 0.03,
+    "type": "Long"
+   },
+   {
+    "date": "2026-12-15T19:10:00Z",
+    "platform": "YouTube",
+    "title": "Short Rivenzi",
+    "views": 1059,
+    "likes": 2,
+    "comments": 0,
     "shares": null,
     "saves": null,
     "watch": null,
-    "duration": null,
+    "duration": 16,
     "completion": null,
-    "type": "Long"
+    "type": "vidéo"
+   },
+   {
+    "date": "2026-12-14T15:32:00Z",
+    "platform": "YouTube",
+    "title": "Short LaPatience",
+    "views": 833,
+    "likes": 9,
+    "comments": 0,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "duration": 19,
+    "completion": null,
+    "type": "vidéo"
+   },
+   {
+    "date": "2026-12-14T20:02:01Z",
+    "platform": "TikTok",
+    "title": "Classement de Vice City : les 3 plus gros vols dans GTA 6 (n",
+    "views": 769,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 12.9,
+    "duration": 67,
+    "completion": 0.013,
+    "type": "vidéo"
+   },
+   {
+    "date": "2026-12-14T17:03:11Z",
+    "platform": "TikTok",
+    "title": "Tribunal de Vice City : 2 affaires, 2 verdicts dans GTA 6. T",
+    "views": 729,
+    "likes": 5,
+    "comments": 2,
+    "shares": 0,
+    "saves": 0,
+    "watch": 8.4,
+    "duration": 63,
+    "completion": 0.016,
+    "type": "vidéo"
+   },
+   {
+    "date": "2026-12-14T11:02:52Z",
+    "platform": "TikTok",
+    "title": "Sur GTA 6, il roule tranquille à moto… tu vois venir le prob",
+    "views": 801,
+    "likes": 22,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 10.9,
+    "duration": 16,
+    "completion": 0.384,
+    "type": "vidéo"
    }
   ],
   "followers_history": {
@@ -2233,15 +2303,23 @@
     [
      "2026-12-13",
      63
+    ],
+    [
+     "2026-12-14",
+     63
+    ],
+    [
+     "2026-12-15",
+     63
     ]
    ]
   },
   "notes": [
-   "Hooks du jour : « Très artistique celui-là… » (Altair) ; « J'suis un mec simple, hein » (Jiraya) ; citations du classement : « Oula, il est gros lui », « Faut que j'aille reset en ville », « Clairement tu m'as foncé dedans ».",
-   "Long du jour : classement « Les 3 fins qui tournent mal » (Souenito n°3, Marex n°2, Domingo n°1), 66 s, sans tchat (pas de VOD, aucun message inventé).",
-   "Short YouTube de Jiraya non programmé : la file est pleine (1 Short par 24 h glissantes côté Buffer). Short d'Altair décalé au 17/12 15:30.",
-   "Sources YouTube : 3 moments tirés du best-of Le Daily Leonida (Uqz6cItDMdk), aucune source épuisée ; todo.txt a déjà plus de 4 sources en attente.",
-   "Rappel : l'alerte du 14/12 (crédit du Tribunal du 12/12) a été retirée, le format Tribunal n'existe plus."
+   "Hooks du jour : « Monsieur, vous êtes au milieu de la route » (Antoine Daniel) ; « Pourquoi je suis en train de m'écraser ? » (LaPatience) ; long : « Ah merde, c'est un mur ça », « Je peux pas prendre ce tremplin », « C'est devenu un mutant Kyle ! ».",
+   "Long du jour : classement « Les 3 pires imprévus » (Gom4rt n°3, Laink n°2, Domingo n°1), 66 s, sans tchat (pas de VOD, aucun message inventé).",
+   "Shorts d'Antoine Daniel et de LaPatience non programmés : Buffer refuse plus d'un Short YouTube par jour, et les 16 et 17/12 sont déjà pris. Short de Tonton déplacé au 18/12 à 15:55.",
+   "Les 3 premières vidéos v4 (15/12) : entre 212 et 235 vues après moins de 24 h. À suivre avant de conclure.",
+   "Sources YouTube : moments tirés de L'Extra (7qzDE9ACZvs) et du best-of de LaPatience (eybSKFgszvc), aucune source marquée épuisée ; assez de sources en attente."
   ],
   "analyses": [
    {
