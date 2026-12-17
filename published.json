@@ -2085,5 +2085,73 @@
   "posts": {
    "tiktok_auto_21:00": "6b22249953e54add875c008a"
   }
+ },
+ {
+  "date": "2026-12-17",
+  "music": null,
+  "layout": "v4",
+  "genre": "drole",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Jiraya",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-12-17/jiraya.mp4",
+  "clip_ids": [
+   "jirayalecochon FastWittyDelicataPrimeMe-B6p8K5E3cJxuz9y9 (parachute, 23.2-36.5s)"
+  ],
+  "hook": "Vous êtes prêts les amis ?",
+  "citation": "Vous êtes prêts les amis ?",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "posts": {
+   "tiktok_auto_12:00": "6b2374f8067a7d5e834e6feb"
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "music": null,
+  "layout": "v4",
+  "genre": "chaos",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Berlu",
+  "source": "clips Twitch publics",
+  "file": "clips/2026-12-17/berlu.mp4",
+  "clip_ids": [
+   "berlu RelievedSmoggySkirretPhilosoraptor-yVH_kA344hPo9-FO (étang, 0.4-17.6s)"
+  ],
+  "hook": "Je pense que c'est ça.",
+  "citation": "Je pense que c'est ça.",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6cars"
+  },
+  "posts": {
+   "tiktok_auto_18:00": "6b2374f9067a7d5e834e6ff4"
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "music": null,
+  "layout": "v4",
+  "genre": "chaos",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 moments où tout dérape",
+  "streamer": "Chowh1, Squeezie, Xari & MariePanka",
+  "source": "youtube:yiUcnQKe4Cs + youtube:7qzDE9ACZvs",
+  "file": "clips/2026-12-17/long.mp4",
+  "clip_ids": [
+   "yiUcnQKe4Cs chowh1 (n°3, 412-430.5s)",
+   "7qzDE9ACZvs squeezie (n°2, 517.6-531.8s)",
+   "yiUcnQKe4Cs xari+mariepanka (n°1, 369.2-386.4s)"
+  ],
+  "citation": "Mon premier 4 étoiles / Elle a pété les plombes / Je peux pas faire ça",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "posts": {
+   "tiktok_auto_21:00": "6b2374fb789ab336e768cffa"
+  }
  }
 ]
