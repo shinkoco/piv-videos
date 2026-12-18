@@ -47,7 +47,7 @@ def bubble_png(it, path, name):
         s = 100; c = c.resize((int(s * c.width / c.height), s)); c = c.crop(((c.width - s) // 2, 0, (c.width - s) // 2 + s, s))
         m = Image.new("L", (s, s), 0); ImageDraw.Draw(m).ellipse((0, 0, s - 1, s - 1), fill=255)
         d.ellipse((40, 30, 148, 138), fill=VIO); im.paste(c, (44, 34), m); x0 = 175
-    d.text((x0, 42), name, font=F(40), fill=INK); d.text((x0, 92), "en live sur GTA 6", font=B(30), fill=(120, 110, 140))
+    d.text((x0, 42), name, font=F(40), fill=INK); d.text((x0, 92), it.get("label", "en live sur GTA 6"), font=B(30), fill=(120, 110, 140))
     key = (it.get("key") or "").lower()
     for i, l in enumerate(lines):
         x = 45
