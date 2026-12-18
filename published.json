@@ -2153,5 +2153,74 @@
   "posts": {
    "tiktok_auto_21:00": "6b2374fb789ab336e768cffa"
   }
+ },
+ {
+  "date": "2026-12-18",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "chaos",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Wankil Studio",
+  "source": "youtube:7qzDE9ACZvs",
+  "file": "clips/2026-12-18/wankil_court.mp4",
+  "clip_ids": [
+   "7qzDE9ACZvs wankilstudio (mission échec, 345.5-361.5s)"
+  ],
+  "hook": "Mais non… t'es sérieux ?",
+  "citation": "Mais non… t'es sérieux ?",
+  "posts": {
+   "tiktok_auto_12:00": "6b24c6f07ed93895dec7a9f1",
+   "youtube_2026-12-19_12:00": "6b24c72bc0c7ba1de17c2312"
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "drole",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Emese",
+  "source": "youtube:fkU83BKvxa8",
+  "file": "clips/2026-12-18/emese_court.mp4",
+  "clip_ids": [
+   "fkU83BKvxa8 emese (métro, 347.5-364.5s)"
+  ],
+  "hook": "Allez, bougez plus ! Donne ton argent !",
+  "citation": "Allez, bougez plus ! Donne ton argent !",
+  "posts": {
+   "tiktok_auto_18:00": "6b24c6f8e9792393f1c4b83b"
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "chaos",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Les 3 bagarres qui dégénèrent",
+  "streamer": "Hctuan, Wankil Studio, Jirayalecochon",
+  "source": "twitch clip + youtube:7qzDE9ACZvs",
+  "file": "clips/2026-12-18/long.mp4",
+  "clip_ids": [
+   "hctuan OriginalVictoriousWaspBabyRage-W2VYHp7pumXXD7p5 (n°3, 29-40s)",
+   "7qzDE9ACZvs wankilstudio (n°2, 570.5-589s)",
+   "7qzDE9ACZvs jirayalecochon (n°1, 456.5-477.5s)"
+  ],
+  "citation": "Oh non, non, non, non ! / Il veut se battre ? / Pas de téléphone, j'ai dit",
+  "posts": {
+   "tiktok_auto_21:00": "6b24c6f9291919b850feac4a"
+  }
  }
 ]

@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-17T06:45:00+01:00",
- "date_label": "Jeudi 17 décembre",
+ "updated": "2026-12-18T06:45:00+01:00",
+ "date_label": "Vendredi 18 décembre 2026",
  "alerts": [
-  "Partners in Vice : Buffer refuse plus d'un Short YouTube par jour ; les courts du 17/12 (Jiraya, Berlu) ne sont pas sur YouTube. Les 3 TikTok sont bien programmés."
+  "Partners in Vice : le post Buffer « Tonton » (ancien format, hashtags obsolètes) est en erreur (limite quotidienne) sur le 18/12 et bloque le créneau Short ; à supprimer dans Buffer (ID 6b1e2ceb74fb133409334ff6)."
  ],
  "channel": {
   "name": "Partners in Vice",
   "headline": [
-   "Jeudi 17/12 : 3 TikTok programmés (Jiraya, Berlu, classement des moments où tout dérape)",
-   "Aucun nouveau Short : Buffer n'en accepte qu'un par jour"
+   "Vendredi 18/12 : 3 TikTok programmés (Wankil Studio, Emese, classement des bagarres)",
+   "1 seul Short YouTube programmé (19/12) : le créneau du 18/12 est bloqué"
   ],
-  "summary": "Court de midi : le saut de Jiraya. Court de 18 h : le raccourci de Berlu. Long de 21 h : les 3 moments où tout dérape (Chowh1, Squeezie, Xari et MariePanka).",
+  "summary": "Court de midi : Wankil Studio, une mission qui tourne mal. Court de 18 h : Emese, un hold-up dans le métro. Long de 21 h : les 3 bagarres qui dégénèrent (Hctuan n°3, Wankil Studio n°2, Jirayalecochon n°1).",
   "followers": {
    "label": "Abonnés TikTok",
    "value": 63,
@@ -20,33 +20,27 @@
    {
     "time": "12:00",
     "platform": "TikTok",
-    "title": "Court : le saut de Jiraya",
+    "title": "Court : Wankil Studio, « Mais non… t'es sérieux ? »",
     "status": "programmé"
    },
    {
     "time": "18:00",
     "platform": "TikTok",
-    "title": "Court : le raccourci de Berlu",
+    "title": "Court : Emese, le hold-up dans le métro",
     "status": "programmé"
    },
    {
     "time": "21:00",
     "platform": "TikTok",
-    "title": "Classement : les 3 moments où tout dérape",
-    "status": "programmé"
-   },
-   {
-    "time": "21:00",
-    "platform": "YouTube",
-    "title": "Short Altair",
+    "title": "Classement : les 3 bagarres qui dégénèrent",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "date": "2026-12-18 21:00",
+    "date": "2026-12-19 12:00",
     "platform": "YouTube",
-    "title": "Short Tonton"
+    "title": "Short Wankil Studio"
    }
   ],
   "trend": {
@@ -2374,11 +2368,12 @@
    ]
   },
   "notes": [
-   "Hooks du jour : « Vous êtes prêts les amis ? » (Jiraya) ; « Je pense que c'est ça. » (Berlu) ; long : « Mon premier 4 étoiles… », « Elle a pété les plombes ! », « Je peux pas faire ça ! ».",
-   "Long du jour : « Les 3 moments où tout dérape » (Chowh1 n°3, Squeezie n°2, Xari et MariePanka n°1), 62 s, sans tchat (pas de VOD, aucun message inventé).",
-   "Shorts de Jiraya et Berlu non programmés : Buffer refuse plus d'un Short YouTube par jour, et les 17 et 18/12 sont déjà pris.",
-   "Vidéos v4 des 15 et 16/12 : 234 vues de moyenne, loin des environ 600 d'avant. Bilan lundi.",
-   "Sources : 9 vidéos YouTube disponibles dans la release, 2 épuisées écartées ; assez de réserve, rien ajouté."
+   "Hooks du jour : « Mais non… t'es sérieux ? » (Wankil Studio) ; « Allez, bougez plus ! Donne ton argent ! » (Emese) ; long : « Oh non, non, non, non ! », « Il veut se battre ? », « Pas de téléphone, j'ai dit ».",
+   "Long du jour : « Les 3 bagarres qui dégénèrent » (Hctuan n°3, Wankil Studio n°2, Jirayalecochon n°1), 63 s, sans tchat (pas de VOD, aucun message inventé). Scène du n°1 un peu violente (PNJ au couteau) : à surveiller côté modération.",
+   "Twitch d'hier très faible (clips à moins de 70 vues, Helydia hors jeu, IShowSpeed écarté car scène suggestive) : tout le lot vient de la source YouTube L'Extra et d'un clip Hctuan.",
+   "Short Emese non programmé : Buffer n'accepte qu'un Short par jour, le 18/12 est occupé par l'ancien post Tonton en erreur (suppression refusée par le système), le 19/12 par le Short Wankil Studio.",
+   "Sources : 5 vidéos YouTube en attente ; fkU83BKvxa8 épuisée ajoutée à done.txt ; rien ajouté à todo.txt (11 en attente).",
+   "Chiffres de croissance et vidéos non remis à jour ce matin (bilan complet lundi)."
   ],
   "analyses": [
    {
