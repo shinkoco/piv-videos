@@ -8,6 +8,7 @@ COURT (spec "mode": "court", 12-25 s) : le moment fort d'abord (tease), puis le 
   "cut": [a, b], "chute": t, "tease": [t1, t2], "focus": 0.5,   # temps en s dans la source ; focus = centre horizontal du recadrage (0-1)
   "subs": [[t0, t1, "texte", "mot"]],                          # NOS sous-titres (encart blanc, mot violet)
   "source_subs": false }                                        # true si la vidéo source a DÉJÀ ses sous-titres incrustés : on n'ajoute pas les nôtres
+"camt": temps source de l'image où prendre la photo de la bulle (défaut cut[0]+1) ; "mzoom": zoom (ex. 1.12) ancré en haut pour masquer des sous-titres déjà incrustés en bas de la source.
 La bulle reste 3 s après le début du moment (après la chute d'ouverture pour un court), puis disparaît.                          # temps source ; "mot" en violet (optionnel)
 
 LONG (mode "classement" ou "extrait", 61-70 s, contrôlé) : "items" = liste de specs courts (sans tease) joués à la suite ; chacun a
@@ -95,14 +96,14 @@ def seg(src, a, b, focus, name, speed=1.0, zoom=1.0, zx=0.5, zy=0.5):
 t = 0.0
 def item(it, idx, label_name, with_tease, replay=True):
     global t
-    src = it["src"]; run(["ffmpeg", "-y", "-ss", str(it["cut"][0] + 1), "-i", src, "-frames:v", "1", f"{T}/frame.png"])
+    src = it["src"]; run(["ffmpeg", "-y", "-ss", str(it.get("camt", it["cut"][0] + 1)), "-i", src, "-frames:v", "1", f"{T}/frame.png"])
     bub = f"{T}/bub{idx}.png"; bubble_png(it, bub, label_name)
     start = t; foc = it.get("focus", 0.5)
     if with_tease:
         ch0 = it.get("chute", it["cut"][1] - 1.0); te = it.get("tease") or [max(it["cut"][0], ch0 - 1.0), min(it["cut"][1], ch0 + 1.3)]
-        t += seg(src, te[0], te[1], foc, f"t{idx}")  # LA CHUTE d'abord (coupée), puis on reprend du début
+        t += seg(src, te[0], te[1], foc, f"t{idx}", zoom=it.get("mzoom", 1.0), zx=foc, zy=0.0)  # LA CHUTE d'abord (coupée), puis on reprend du début
     bub_end = t + 3.0  # 14/12 (Mathieu) : la bulle ne reste que 3 s après le début du moment, jamais toute la vidéo
-    a, b = it["cut"]; base = t; t += seg(src, a, b, foc, f"m{idx}")
+    a, b = it["cut"]; base = t; t += seg(src, a, b, foc, f"m{idx}", zoom=it.get("mzoom", 1.0), zx=foc, zy=0.0)
     for k, s in enumerate([] if it.get("source_subs") else it.get("subs", [])):  # source déjà sous-titrée : pas de doublon
         p = f"{T}/s{idx}_{k}.png"; sub_png(s[2], s[3] if len(s) > 3 else None, p); ovl.append((p, 80, 1330, base + s[0] - a, base + s[1] - a))
     for k, c in enumerate(it.get("chat", [])[:3]):
