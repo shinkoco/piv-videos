@@ -2196,7 +2196,7 @@
   "hook": "Allez, bougez plus ! Donne ton argent !",
   "citation": "Allez, bougez plus ! Donne ton argent !",
   "posts": {
-   "tiktok_auto_18:00": "6b24c6f8e9792393f1c4b83b"
+   "tiktok_auto_18:00": "6b2617f643ac0ffad603ee52 (reprogrammé 19/12 15:00)"
   }
  },
  {
@@ -2221,6 +2221,75 @@
   "citation": "Oh non, non, non, non ! / Il veut se battre ? / Pas de téléphone, j'ai dit",
   "posts": {
    "tiktok_auto_21:00": "6b24c6f9291919b850feac4a"
+  }
+ },
+ {
+  "date": "2026-12-19",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "drole",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Michou",
+  "source": "twitch clip HealthyLongGoblinBigBrother-0Dnp63X3iVUmRpab",
+  "file": "clips/2026-12-19/court1.mp4",
+  "clip_ids": [
+   "michou HealthyLongGoblinBigBrother-0Dnp63X3iVUmRpab (supérette fermée, 9.2-23.8s)"
+  ],
+  "hook": "Ce PNJ voulait braquer la supérette…",
+  "citation": "Oh mais elle est fermée, frérot !",
+  "posts": {
+   "tiktok_auto_12:00": "6b2617e25975dbbcdb96e23d"
+  }
+ },
+ {
+  "date": "2026-12-19",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "reaction",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "LaPatience",
+  "source": "youtube:eybSKFgszvc",
+  "file": "clips/2026-12-19/court2.mp4",
+  "clip_ids": [
+   "eybSKFgszvc lapatience (sauvegarde, 538.3-547.4s)"
+  ],
+  "hook": "Il ne sait plus comment quitter GTA 6…",
+  "citation": "Mais comment je sauvegarde ?",
+  "posts": {
+   "tiktok_auto_18:00": "6b2617e31ee6f8d4b950a3b8",
+   "youtube_2026-12-20_12:20": "6b26181226775268ff2c34fb"
+  }
+ },
+ {
+  "date": "2026-12-19",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "chaos",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Quand ça dérape",
+  "streamer": "Domingo, Marex, Anyme",
+  "source": "youtube:yiUcnQKe4Cs + twitch clip GlamorousViscousLatteCoolCat-QOTalf4vdUS-2vxd",
+  "file": "clips/2026-12-19/long.mp4",
+  "clip_ids": [
+   "yiUcnQKe4Cs domingo (n°3, 265.4-280.4s)",
+   "yiUcnQKe4Cs marex (n°2, 498.6-508.9s)",
+   "anyme GlamorousViscousLatteCoolCat-QOTalf4vdUS-2vxd (n°1, 4.5-29.8s)"
+  ],
+  "citation": "On l'avait déposé chez lui, non ? / Laisse-moi analyser vite fait / Elle voulait me casser la gueule",
+  "posts": {
+   "tiktok_auto_21:00": "6b2617e45975dbbcdb96e245"
   }
  }
 ]

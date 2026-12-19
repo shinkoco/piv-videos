@@ -1,38 +1,42 @@
 {
- "updated": "2026-12-18T06:45:00+01:00",
- "date_label": "Vendredi 18 décembre 2026",
- "alerts": [
-  "Partners in Vice : le post Buffer « Tonton » (ancien format, hashtags obsolètes) est en erreur (limite quotidienne) sur le 18/12 et bloque le créneau Short ; à supprimer dans Buffer (ID 6b1e2ceb74fb133409334ff6)."
- ],
+ "updated": "2026-12-19T06:40:00+01:00",
+ "date_label": "Samedi 19 décembre 2026",
+ "alerts": [],
  "channel": {
   "name": "Partners in Vice",
   "headline": [
-   "Vendredi 18/12 : 3 TikTok programmés (Wankil Studio, Emese, classement des bagarres)",
-   "1 seul Short YouTube programmé (19/12) : le créneau du 18/12 est bloqué"
+   "Samedi 19/12 : 3 TikTok programmés + 1 repost (Michou, LaPatience, classement des galères)",
+   "Short YouTube : 1 par jour accepté par Buffer, celui de Michou reste à placer"
   ],
-  "summary": "Court de midi : Wankil Studio, une mission qui tourne mal. Court de 18 h : Emese, un hold-up dans le métro. Long de 21 h : les 3 bagarres qui dégénèrent (Hctuan n°3, Wankil Studio n°2, Jirayalecochon n°1).",
+  "summary": "Court de midi : Michou, le PNJ devant la supérette fermée. Court de 18 h : LaPatience qui ne sait plus comment quitter GTA 6. Long de 21 h : les moments où ça dérape (Domingo n°3, Marex n°2, Anyme n°1). Le court d'Emese d'hier (échec réseau TikTok) est reprogrammé à 15 h.",
   "followers": {
    "label": "Abonnés TikTok",
-   "value": 63,
+   "value": 64,
    "goal": 1000
   },
   "today": [
    {
     "time": "12:00",
     "platform": "TikTok",
-    "title": "Court : Wankil Studio, « Mais non… t'es sérieux ? »",
+    "title": "Court : Michou, « Oh mais elle est fermée, frérot ! »",
+    "status": "programmé"
+   },
+   {
+    "time": "15:00",
+    "platform": "TikTok",
+    "title": "Repost : Emese, le hold-up dans le métro (échec d'hier)",
     "status": "programmé"
    },
    {
     "time": "18:00",
     "platform": "TikTok",
-    "title": "Court : Emese, le hold-up dans le métro",
+    "title": "Court : LaPatience, « Mais comment je sauvegarde ? »",
     "status": "programmé"
    },
    {
     "time": "21:00",
     "platform": "TikTok",
-    "title": "Classement : les 3 bagarres qui dégénèrent",
+    "title": "Classement : quand ça dérape (Domingo, Marex, Anyme)",
     "status": "programmé"
    }
   ],
@@ -41,6 +45,11 @@
     "date": "2026-12-19 12:00",
     "platform": "YouTube",
     "title": "Short Wankil Studio"
+   },
+   {
+    "date": "2026-12-20 12:20",
+    "platform": "YouTube",
+    "title": "Short LaPatience"
    }
   ],
   "trend": {
@@ -94,10 +103,10 @@
   ],
   "drafts": [],
   "growth": {
-   "followers": 63,
+   "followers": 64,
    "goal": 1000,
-   "followers_delta": 0,
-   "followers_note": "Référence 61 (23/11) → 63 depuis le 07/12",
+   "followers_delta": 1,
+   "followers_note": "63 (15/12) → 64 (17/12)",
    "views_7d": 11206,
    "views_prev_7d": 12493,
    "avg_views": 534,
@@ -2364,16 +2373,24 @@
     [
      "2026-12-16",
      63
+    ],
+    [
+     "2026-12-17",
+     64
+    ],
+    [
+     "2026-12-18",
+     64
     ]
    ]
   },
   "notes": [
-   "Hooks du jour : « Mais non… t'es sérieux ? » (Wankil Studio) ; « Allez, bougez plus ! Donne ton argent ! » (Emese) ; long : « Oh non, non, non, non ! », « Il veut se battre ? », « Pas de téléphone, j'ai dit ».",
-   "Long du jour : « Les 3 bagarres qui dégénèrent » (Hctuan n°3, Wankil Studio n°2, Jirayalecochon n°1), 63 s, sans tchat (pas de VOD, aucun message inventé). Scène du n°1 un peu violente (PNJ au couteau) : à surveiller côté modération.",
-   "Twitch d'hier très faible (clips à moins de 70 vues, Helydia hors jeu, IShowSpeed écarté car scène suggestive) : tout le lot vient de la source YouTube L'Extra et d'un clip Hctuan.",
-   "Short Emese non programmé : Buffer n'accepte qu'un Short par jour, le 18/12 est occupé par l'ancien post Tonton en erreur (suppression refusée par le système), le 19/12 par le Short Wankil Studio.",
-   "Sources : 5 vidéos YouTube en attente ; fkU83BKvxa8 épuisée ajoutée à done.txt ; rien ajouté à todo.txt (11 en attente).",
-   "Chiffres de croissance et vidéos non remis à jour ce matin (bilan complet lundi)."
+   "Hooks du jour : « Oh mais elle est fermée, frérot ! » (Michou) ; « Mais comment je sauvegarde ? » (LaPatience) ; long : « On l'avait déposé chez lui, non ? », « Laisse-moi analyser vite fait », « Elle voulait me casser la gueule ».",
+   "Long du jour : « Quand ça dérape » (Domingo n°3, Marex n°2, Anyme n°1), 63 s, sans tchat (sources YouTube/clip sans VOD, aucun message inventé).",
+   "Créateurs du jour : Michou, LaPatience, Domingo, Marex, Anyme (5 différents).",
+   "Short YouTube : Buffer n'accepte qu'1 Short par jour ; celui de Michou n'a pas pu être programmé (créneau du 19/12 pris, 20/12 pris par LaPatience). À replacer demain ; la vidéo est dans clips/2026-12-19/court1.mp4.",
+   "Sources : Twitch très faible (clips < 200 vues), le lot vient des sources YouTube La Crème de Twitch (yiUcnQKe4Cs) et LaPatience (eybSKFgszvc) + clips Twitch Michou et Anyme ; 11 sources en attente dans todo.txt, rien à ajouter. Sources déjà très exploitées : prévoir de les renouveler.",
+   "Post TikTok d'Emese du 18/12 en erreur réseau (fetch failed) : supprimé et reprogrammé à 15 h aujourd'hui. Sources incrustées (sous-titres de la source) masquées par un zoom 1,12 + nos sous-titres."
   ],
   "analyses": [
    {
