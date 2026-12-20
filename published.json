@@ -2291,5 +2291,72 @@
   "posts": {
    "tiktok_auto_21:00": "6b2617e45975dbbcdb96e245"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "drole",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Jiraya",
+  "source": "twitch clip AcceptableNimbleMushroomBIRB-0bPUo9LG2ktqm7KH",
+  "file": "clips/2026-12-20/court1.mp4",
+  "clip_ids": [
+   "jiraya AcceptableNimbleMushroomBIRB-0bPUo9LG2ktqm7KH (Karim, 13.0-27.5s)"
+  ],
+  "hook": "Le mec qui fabrique des bombes s'appelle comment ?…",
+  "citation": "Il s'appelle pas genre Dimitri",
+  "posts": {
+   "tiktok_auto_12:00": "6b27666722ea51676397c5da",
+   "youtube_2026-12-21_12:20": "6b2766ddba690c34a120bc79"
+  }
+ },
+ {
+  "date": "2026-12-20",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "chaos",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "LaPatience",
+  "source": "youtube:eybSKFgszvc",
+  "file": "clips/2026-12-20/court2.mp4",
+  "clip_ids": [
+   "eybSKFgszvc lapatience (cigarette aéroport, 200.0-217.4s)"
+  ],
+  "hook": "Une clope à l'aéroport de GTA 6… ça se passe mal",
+  "citation": "Je veux juste lâcher ma cigarette !",
+  "posts": {
+   "tiktok_auto_18:00": "6b2766689ad8c2e962dbfb4c"
+  }
+ },
+ {
+  "date": "2026-12-20",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "drole",
+  "type": "extrait_long",
+  "serie": "extrait",
+  "streamer": "Michou",
+  "source": "twitch clip GlutenFreeAffluentSwanCoolStoryBob-7HkXNEf0YRZFT1jz",
+  "file": "clips/2026-12-20/long.mp4",
+  "clip_ids": [
+   "michou GlutenFreeAffluentSwanCoolStoryBob-7HkXNEf0YRZFT1jz (platine, 0-59.9s)"
+  ],
+  "hook": "Une panthère noire, un coyote… et 0 % gagné",
+  "citation": "Une panthère noire et un coyote",
+  "posts": {
+   "tiktok_auto_21:00": "6b2766690d70655c3a4a8637"
+  }
  }
 ]

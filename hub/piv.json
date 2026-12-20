@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19T06:40:00+01:00",
- "date_label": "Samedi 19 décembre 2026",
+ "updated": "2026-12-20T06:30:00+01:00",
+ "date_label": "Dimanche 20 décembre 2026",
  "alerts": [],
  "channel": {
   "name": "Partners in Vice",
   "headline": [
-   "Samedi 19/12 : 3 TikTok programmés + 1 repost (Michou, LaPatience, classement des galères)",
-   "Short YouTube : 1 par jour accepté par Buffer, celui de Michou reste à placer"
+   "Dimanche 20/12 : 3 TikTok programmés (Jiraya, LaPatience, Michou)",
+   "Short YouTube : 1 par jour accepté par Buffer, Jiraya placé le 21/12"
   ],
-  "summary": "Court de midi : Michou, le PNJ devant la supérette fermée. Court de 18 h : LaPatience qui ne sait plus comment quitter GTA 6. Long de 21 h : les moments où ça dérape (Domingo n°3, Marex n°2, Anyme n°1). Le court d'Emese d'hier (échec réseau TikTok) est reprogrammé à 15 h.",
+  "summary": "Court de midi : Jiraya, le dealer de bombes qui s'appelle Karim. Court de 18 h : LaPatience arrêté à l'aéroport pour une cigarette. Long de 21 h : Michou, 3 h de chasse pour 0 % de progression platine (extrait de 64 s).",
   "followers": {
    "label": "Abonnés TikTok",
    "value": 64,
@@ -18,38 +18,32 @@
    {
     "time": "12:00",
     "platform": "TikTok",
-    "title": "Court : Michou, « Oh mais elle est fermée, frérot ! »",
-    "status": "programmé"
-   },
-   {
-    "time": "15:00",
-    "platform": "TikTok",
-    "title": "Repost : Emese, le hold-up dans le métro (échec d'hier)",
+    "title": "Court : Jiraya, « Il s'appelle pas genre Dimitri… »",
     "status": "programmé"
    },
    {
     "time": "18:00",
     "platform": "TikTok",
-    "title": "Court : LaPatience, « Mais comment je sauvegarde ? »",
+    "title": "Court : LaPatience, « Je veux juste lâcher ma cigarette ! »",
     "status": "programmé"
    },
    {
     "time": "21:00",
     "platform": "TikTok",
-    "title": "Classement : quand ça dérape (Domingo, Marex, Anyme)",
+    "title": "Long : Michou, 3 h de chasse, 0 % gagné (extrait 64 s)",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "date": "2026-12-19 12:00",
-    "platform": "YouTube",
-    "title": "Short Wankil Studio"
-   },
-   {
     "date": "2026-12-20 12:20",
     "platform": "YouTube",
-    "title": "Short LaPatience"
+    "title": "Short LaPatience (sauvegarde)"
+   },
+   {
+    "date": "2026-12-21 12:20",
+    "platform": "YouTube",
+    "title": "Short Jiraya"
    }
   ],
   "trend": {
@@ -2385,12 +2379,12 @@
    ]
   },
   "notes": [
-   "Hooks du jour : « Oh mais elle est fermée, frérot ! » (Michou) ; « Mais comment je sauvegarde ? » (LaPatience) ; long : « On l'avait déposé chez lui, non ? », « Laisse-moi analyser vite fait », « Elle voulait me casser la gueule ».",
-   "Long du jour : « Quand ça dérape » (Domingo n°3, Marex n°2, Anyme n°1), 63 s, sans tchat (sources YouTube/clip sans VOD, aucun message inventé).",
-   "Créateurs du jour : Michou, LaPatience, Domingo, Marex, Anyme (5 différents).",
-   "Short YouTube : Buffer n'accepte qu'1 Short par jour ; celui de Michou n'a pas pu être programmé (créneau du 19/12 pris, 20/12 pris par LaPatience). À replacer demain ; la vidéo est dans clips/2026-12-19/court1.mp4.",
-   "Sources : Twitch très faible (clips < 200 vues), le lot vient des sources YouTube La Crème de Twitch (yiUcnQKe4Cs) et LaPatience (eybSKFgszvc) + clips Twitch Michou et Anyme ; 11 sources en attente dans todo.txt, rien à ajouter. Sources déjà très exploitées : prévoir de les renouveler.",
-   "Post TikTok d'Emese du 18/12 en erreur réseau (fetch failed) : supprimé et reprogrammé à 15 h aujourd'hui. Sources incrustées (sous-titres de la source) masquées par un zoom 1,12 + nos sous-titres."
+   "Hooks du jour : « Il s'appelle pas genre Dimitri… » (Jiraya) ; « Je veux juste lâcher ma cigarette ! » (LaPatience) ; long : « Une panthère noire et un coyote… » (Michou).",
+   "Long du jour : extrait Michou (défi platine GTA 6), 64 s, sans tchat (aucun message disponible, rien d'inventé).",
+   "Créateurs du jour : Jiraya, LaPatience, Michou (3 différents).",
+   "TikTok : 3 posts Anyme (autre automatisation) en erreur « Spam_risk_too_many_pending_share » (19-20/12) : trop de partages en attente côté TikTok, non touchés (hors format v4). Les 3 posts du jour sont programmés ; à surveiller.",
+   "Short YouTube : 1 seul par jour accepté par Buffer ; Shorts Michou (19/12), Wankil (erreur du 19/12) et LaPatience aéroport (20/12) non placés, la file est pleine.",
+   "Sources : Twitch faible (peu de clips avec commentaire fort) ; 11 sources YouTube en attente, aucune ajoutée ni épuisée aujourd'hui. Compilations transformées (insertions mèmes) écartées."
   ],
   "analyses": [
    {
