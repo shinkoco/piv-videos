@@ -2358,5 +2358,75 @@
   "posts": {
    "tiktok_auto_21:00": "6b2766690d70655c3a4a8637"
   }
+ },
+ {
+  "date": "2026-12-21",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "drole",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Antoine Daniel",
+  "source": "twitch clip AuspiciousBravePoultryPhilosoraptor-LqrdmTgPIkbEdtAf",
+  "file": "clips/2026-12-21/court1.mp4",
+  "clip_ids": [
+   "antoine AuspiciousBravePoultryPhilosoraptor-LqrdmTgPIkbEdtAf (virement 1 million, 6.8-22.4s)"
+  ],
+  "hook": "Il fait un virement de dingue…",
+  "citation": "Dites-le aux informations !",
+  "posts": {
+   "tiktok_auto_12:00": "6b28b6b5de9aecb02c4a99a9",
+   "youtube_2026-12-22_12:20": "6b28b6c8f2c012c1b7a7021c"
+  }
+ },
+ {
+  "date": "2026-12-21",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "drole",
+  "type": "clip_court",
+  "serie": "court",
+  "streamer": "Michou",
+  "source": "twitch clip ShinyOilyWheelPermaSmug-h6VmmG4w2OP5ra--",
+  "file": "clips/2026-12-21/court2.mp4",
+  "clip_ids": [
+   "michou ShinyOilyWheelPermaSmug-h6VmmG4w2OP5ra-- (le bruit, coupure, 36.9-50.0s)"
+  ],
+  "hook": "Michou veut te faire écouter un bruit…",
+  "citation": "Tu veux l'entendre le bruit ?",
+  "posts": {
+   "tiktok_auto_18:00": "6b28b6b7184c769221c67c34",
+   "youtube_2026-12-23_12:20": "6b28b6c81ade8fa540e8e3ec"
+  }
+ },
+ {
+  "date": "2026-12-21",
+  "music": null,
+  "layout": "v4",
+  "hashtags": {
+   "tiktok": "#gta6 #gta6clips #twitchmoments #twitchstreamers #gta6memes"
+  },
+  "genre": "chaos",
+  "type": "classement_long",
+  "serie": "classement",
+  "theme": "Quand ça part en vrille",
+  "streamer": "Antoine Daniel, Berlu, Hctuan",
+  "source": "twitch clips FaintEvilPandaAMPEnergy-ozAAfmAI704TUZwx + CovertFineBatterySaltBae-f3RJ-TRSWHrFrVRo + IronicFineDurianM4xHeh-oop0DhpXnFxoQ8Ef",
+  "file": "clips/2026-12-21/long.mp4",
+  "clip_ids": [
+   "antoine FaintEvilPandaAMPEnergy-ozAAfmAI704TUZwx (n°3, 9-28s)",
+   "berlu CovertFineBatterySaltBae-f3RJ-TRSWHrFrVRo (n°2, 0-25s)",
+   "hctuan IronicFineDurianM4xHeh-oop0DhpXnFxoQ8Ef (n°1, 22-34.3s)"
+  ],
+  "citation": "Je suis dégoûté là / Lucia, on y va, en infiltration / Ça va le menton ?",
+  "posts": {
+   "tiktok_auto_21:00": "6b28b6b8184c769221c67c38"
+  }
  }
 ]
