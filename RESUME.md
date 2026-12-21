@@ -1,3 +1,13 @@
+# ⚠️ DIRECTION v5 « MOMENTS CHAUDS » (décision de Mathieu, 21/12/2026) — PRIORITAIRE SUR TOUT LE RESTE
+Raison : bilan du 21/12 (ANALYSES/2026-12-21-bilan-niche.md) : vues plafonnées à 500–800 sur TikTok, aucune vidéo >1 000. On ne poste plus « des clips GTA 6 » en général, UNIQUEMENT des moments chauds / viraux.
+- Sélection : ne prendre que des clips déjà chauds : source récente (moins de 72 h), vues bien au-dessus de la normale de la chaîne/du streamer (≥2× sa médiane, ou plusieurs dizaines de milliers de vues), ou sujet qui buzze sur GTA 6 ce jour-là (bande-annonce, annonce, bug/événement viral du jeu, streamer connu). Vérifier avec WebSearch/WebFetch/vidIQ (zéro dépense).
+- Qualité avant quantité : s'il n'y a pas assez de moments chauds, publier MOINS (minimum 1 vidéo par jour sur TikTok, 0 si rien de chaud) ; ne jamais combler avec un clip banal. Plus de classement « n°3, n°2, n°1 » de remplissage.
+- Vitesse : poster le jour même (ou dans les 24 h) tant que le moment est chaud, pas de file de plusieurs jours.
+- YouTube Shorts : envoyer les moments chauds le soir (20:00–21:00 Paris, jamais en journée : erreur « daily limit » constatée). Au besoin 2–3 par soir, tant qu'ils sont chauds.
+- Crédit à la source toujours visible ; hashtags v3.1 et légendes v4 inchangés ; hook = ce qui rend le moment chaud (sans mentir).
+- HUB : noter chaque jour pour chaque vidéo pourquoi elle est « chaude » (source, vues d'origine).
+- Test jusqu'au 04/01/2027 : objectif >1 000 vues en moyenne sur les vidéos « chaudes ». Sinon : décision (arrêt ou nouveau pivot) avec Mathieu.
+
 # Partners in Vice : résumé opérationnel (RUNBOOK.md reste la référence ; réécrit le 14/12/2026 à 10:20, FORMAT v4)
 ## Priorités
 - ⚠️⚠️ FORMAT v4 « REPOST AMÉLIORÉ » (14/12, PRIME sur tout) : 3 TikTok/jour = 12:00 COURT, 18:00 COURT, 21:00 LONG (61-70 s, jamais sous 61). Outil UNIQUE : python3 tools/make_v4.py spec.json out.mp4 (docstring = spec). Plus de Tribunal, plus de cartes de série, plus de charte v3, plus de make_reaction/make_classement/make_tribunal.
