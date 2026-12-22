@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T06:20:00+01:00",
- "date_label": "Lundi 21/12/2026",
+ "updated": "2026-12-22T06:20:00+01:00",
+ "date_label": "Mardi 22/12/2026",
  "alerts": [],
  "channel": {
   "name": "Partners in Vice",
@@ -12,30 +12,13 @@
   "followers": 64,
   "today": [
    {
-    "time": "12:00",
+    "time": "—",
     "platform": "TikTok",
-    "title": "Court : Antoine Daniel, « Dites-le aux informations ! »",
-    "status": "programmé"
-   },
-   {
-    "time": "18:00",
-    "platform": "TikTok",
-    "title": "Court : Michou, « Tu veux l'entendre le bruit ? »",
-    "status": "programmé"
-   },
-   {
-    "time": "21:00",
-    "platform": "TikTok",
-    "title": "Long : « Quand ça part en vrille » (Antoine Daniel, Berlu, Hctuan, 69 s)",
-    "status": "programmé"
+    "title": "Aucun moment chaud aujourd'hui : rien de publié (direction v5)",
+    "status": "aucun"
    }
   ],
   "upcoming": [
-   {
-    "date": "2026-12-21 12:20",
-    "platform": "YouTube",
-    "title": "Short Jiraya"
-   },
    {
     "date": "2026-12-22 12:20",
     "platform": "YouTube",
@@ -2552,12 +2535,9 @@
    ]
   },
   "notes": [
-   "Hooks du jour : « Dites-le aux informations ! » (Antoine Daniel) ; « Tu veux l'entendre le bruit ? » (Michou) ; long : « Je suis dégoûté là » / « Lucia, on y va, en infiltration » / « Ça va le menton ? ».",
-   "Long du jour : classement « Quand ça part en vrille », 69 s, sans tchat (clips Twitch sans VOD, rien d'inventé). Note : choix de moments moyens faute de clips forts.",
-   "Créateurs du jour : Antoine Daniel, Michou, Berlu, Hctuan (4 différents).",
-   "TikTok : 3 posts Anyme anciens (19-20/12, autre automatisation) en erreur « Spam_risk_too_many_pending_share » : non replanifiés (hors format v4, trop de partages en attente côté TikTok).",
-   "Short YouTube : 1 par jour pour éviter le refus de Buffer : Antoine Daniel le 22/12, Michou le 23/12 (Jiraya reste le 21/12).",
-   "Sources : release avec 8 vidéos, 4 neuves anglophones (compilations US) non utilisées ; todo.txt contient 11 lignes, aucune ajout nécessaire."
+   "22/12 : aucune vidéo publiée (direction v5). Clips Twitch FR/US des dernières 24 h : 62 vues maximum ; derniers 7 jours : meilleurs clips (MisterMV 5 710, IShowSpeed 3 629, Michou 2 829) vieux de plus de 72 h, donc plus chauds ; sources YouTube de la release datant du 7-10/12, non fraîches.",
+   "TikTok : 3 posts Anyme anciens (19-20/12, autre automatisation) toujours en erreur « Spam_risk_too_many_pending_share » : non replanifiés, hors format v4.",
+   "Shorts YouTube déjà programmés : Antoine Daniel le 22/12, Michou le 23/12."
   ],
   "analyses": [
    {
