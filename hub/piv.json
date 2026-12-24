@@ -12,22 +12,22 @@
   "followers": 64,
   "today": [
    {
-    "time": "—",
+    "time": "12:00",
     "platform": "TikTok",
-    "title": "Aucun moment chaud aujourd'hui : rien de publié (direction v5)",
-    "status": "aucun"
+    "title": "Michou : platine GTA 6 après 129 h de live (court)",
+    "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "date": "2026-12-22 12:20",
+    "date": "2026-12-24 20:05",
     "platform": "YouTube",
-    "title": "Short Antoine Daniel (virement)"
+    "title": "Short Wankil / L'Extra"
    },
    {
-    "date": "2026-12-23 12:20",
+    "date": "2026-12-25 21:10",
     "platform": "YouTube",
-    "title": "Short Michou (le bruit)"
+    "title": "Short Michou (platine)"
    }
   ],
   "trend": {
@@ -2535,9 +2535,10 @@
    ]
   },
   "notes": [
-   "23/12 : aucune vidéo publiée (direction v5, rien de chaud). Clips Twitch des dernières 24 h : 84 vues maximum (Antoine Daniel « COASSÉ »), sources YouTube de la release datées du 7-10/12, donc non fraîches.",
-   "TikTok : 3 posts Anyme anciens (19-20/12, autre automatisation) toujours en erreur « Spam_risk_too_many_pending_share » : non replanifiés, hors format v4. Aucun post TikTok programmé.",
-   "Shorts YouTube déjà programmés : Michou le 23/12 (12:20), Wankil/L'Extra le 24/12."
+   "24/12 : 1 vidéo (direction v5). Moment chaud : Michou décroche le platine GTA 6 en live (clip Twitch du 23/12, 4 256 vues d'origine contre moins de 100 pour les autres clips du jour). Hook : « 129 heures et 50 minutes de live… ».",
+   "Short YouTube du même moment décalé au 25/12 à 21:10 (Buffer refuse 2 Shorts le même jour : Wankil déjà programmé le 24/12).",
+   "Sources YouTube : 8 de la release, toutes non chaudes (vues par jour < 40 000 et plus de 28 jours), non utilisées.",
+   "TikTok : 3 posts Anyme anciens toujours en erreur (hors format v4), non replanifiés."
   ],
   "analyses": [
    {
