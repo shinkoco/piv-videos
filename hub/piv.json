@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22T06:20:00+01:00",
- "date_label": "Mardi 22/12/2026",
+ "date_label": "25/12/2026",
  "alerts": [],
  "channel": {
   "name": "Partners in Vice",
@@ -10,14 +10,7 @@
   ],
   "summary": "Court de midi : Antoine Daniel transfère 400 000 $ sur son compte épargne. Court de 18 h : Michou et le bruit qui finit par une coupure. Long de 21 h : classement « Quand ça part en vrille » (n°3 Antoine Daniel, n°2 Berlu, n°1 Hctuan, 69 s).",
   "followers": 64,
-  "today": [
-   {
-    "time": "12:00",
-    "platform": "TikTok",
-    "title": "Michou : platine GTA 6 après 129 h de live (court)",
-    "status": "programmé"
-   }
-  ],
+  "today": [],
   "upcoming": [
    {
     "date": "2026-12-24 20:05",
@@ -2535,10 +2528,10 @@
    ]
   },
   "notes": [
-   "24/12 : 1 vidéo (direction v5). Moment chaud : Michou décroche le platine GTA 6 en live (clip Twitch du 23/12, 4 256 vues d'origine contre moins de 100 pour les autres clips du jour). Hook : « 129 heures et 50 minutes de live… ».",
-   "Short YouTube du même moment décalé au 25/12 à 21:10 (Buffer refuse 2 Shorts le même jour : Wankil déjà programmé le 24/12).",
-   "Sources YouTube : 8 de la release, toutes non chaudes (vues par jour < 40 000 et plus de 28 jours), non utilisées.",
-   "TikTok : 3 posts Anyme anciens toujours en erreur (hors format v4), non replanifiés."
+   "25/12 : aucune vidéo (direction v5). Meilleur clip non publié : Michou « FIN 1 » (6 715 vues, 23/12) = fin de la platine déjà publiée le 24/12, et la transcription automatique est en panne (faster-whisper/av incompatibles) : citation exacte impossible à garantir, clip écarté. Les autres clips du jour font moins de 50 vues.",
+   "Short YouTube Michou toujours programmé le 25/12 à 21:10.",
+   "Sources YouTube : 8 de la release, toutes non chaudes, non utilisées.",
+   "À corriger : transcription (pip faster-whisper/av) avant le prochain clip nécessitant une citation."
   ],
   "analyses": [
    {
