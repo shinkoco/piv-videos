@@ -1,6 +1,6 @@
 import json
 U=lambda t,x=656:["untildawn2",t,x]; M=lambda t,x=656:["metro2039",t,x]; R=lambda t,x=656:["tombraider",t,x]
-S={"out":"PIV_long_sorties.mp4","vdir":"../vf_l","srcdir":"/home/claude/src7","label_until":3,"tail":2.6,
+S={"out":"PIV_long_sorties.mp4","vdir":"../qvl","srcdir":"/home/claude/src7","label_until":3,"tail":2.6,
 "label":"<div class=k style='transform:rotate(1.6deg)'><h2>Ça sort bientôt</h2><u></u><div class=l><span>UNTIL DAWN 2</span><span>28.01</span></div><div class=l><span>METRO 2039</span><span>04.02</span></div><div class=l><span>TOMB RAIDER</span><span>12.02</span></div><u></u><div class=l><span><b>3 JEUX</b></span><span><b>15 J</b></span></div><div class=l><span>SOMMEIL</span><span>−90 h</span></div><u></u><div class=bar></div><em>Ni repris, ni échangé.</em><div class=tx style='background-image:url(../crumple.png)'></div></div>",
 "minis":[{"t":"UNTIL DAWN 2","a":"28 janv. 2027","b":"PS5"},{"t":"METRO 2039","a":"4 févr. 2027","b":"PS5, Xbox, PC"},{"t":"TOMB RAIDER","a":"12 févr. 2027","b":"PS5, Xbox, Switch 2, PC"}],
 "lines":[
