@@ -4,4 +4,4 @@ DA étiquettes validée par Mathieu + voix off adoptée. La tâche de 6 h reste 
 - « GTA 6 » s'écrit phonétiquement « Gé, té, a, six ».
 - build.py <voix> : minutage, fond, son. ov.py : habillage animé -> pilote_gta6.mp4.
 - Images provisoires (compilation) : à remplacer par les trailers officiels nocheck_* de sources/todo.txt.
-- Axe confirmé par Mathieu le 26/12 : la chaîne passe aux FUN FACTS + TRAILERS (tous jeux). Le pilote GTA 6 n'était qu'un test de style.
+- Axe confirmé par Mathieu le 26/12 : PIV devient une chaîne d actu gaming EXPRESS, centrée sur les trailers et les jeux attendus (PAS de fun facts). Le pilote GTA 6 n'était qu'un test de style.
