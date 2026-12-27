@@ -1,0 +1,59 @@
+# RUNBOOK PIXEL FRAIS (ex-Partners in Vice) — FAIT FOI depuis le 28/12/2026
+
+Ce fichier remplace RUNBOOK.md et RESUME.md (format GTA 6, abandonné). En cas de doute, ce fichier gagne.
+
+## 1. La chaîne
+- **PIXEL FRAIS** — « Le gaming vient de sortir. » Actu gaming EXPRESS, tous jeux : trailers officiels et jeux attendus. Univers : la supérette du jeu vidéo (emballages imprimés). Ton : précis, rapide, pince-sans-rire. Les faits sont exacts, l'humour est dans la façon de les dire. Pas de jeu de mots alimentaire dans chaque phrase.
+- **PLATEFORME : TIKTOK UNIQUEMENT pour le moment** (décision de Mathieu du 27/12). Compte Zernio TikTok `6afc525031be0a779a30b36e`. **Rien sur YouTube** (ni Buffer, ni Zernio) tant que Mathieu ne l'a pas demandé.
+- Tout en automatique : posts PROGRAMMÉS, jamais de brouillon. Jamais d'Instagram. Ne touche à aucune autre chaîne, aucun autre compte Zernio/Buffer, aucun autre dépôt.
+
+## 2. Les formats (pas de fun facts)
+| Format | Durée | Emballage d'accroche (spec `label`) | Quand |
+|---|---|---|---|
+| **Nouveau trailer** (court) | 20-30 s | Étiquette nutritionnelle « Valeurs pour 1 trailer (X min) » | trailer officiel sorti il y a ≤ 7 jours |
+| **Compte à rebours** (court) | 20-30 s | Blister imprimé à points « À CONSOMMER À PARTIR DU JJ.MM.AA / LOT J-N PLATEFORMES » (tools/v7/dots.py), `label_fixed: 1` | jeu daté qui sort dans ≤ 60 jours |
+| **Prochaines sorties** (long) | 65-85 s (jamais < 62 s) | Ticket de caisse « Ça sort bientôt » (3 jeux + dates) | lundi et jeudi |
+| Rumeur | — | colis « FRAGILE » (pas encore construit) | **PAS pour l'instant** |
+
+Construction (validée) : 1) accroche 0-3 s = emballage + mot(s) géant(s) (type `big`) ; 2) corps : bandeau du jeu `minis` (jeu | date | plateformes) + sous-titres `sub` (a fin / b gras) ; 3) chute : un `big` juste avant la fin ; 4) écran de fin papier (`end`) : question (« T'y joues ou pas ? », « Tu le prends ou pas ? », « Tu prends lequel ? ») + lignes d'infos. Respirations trailer sans voix : 3-4 lignes `{"silent": 1.6-1.8, "shot": [...], "ov": {}}` par court (après l'accroche, au milieu, avant la chute) et 1 après chaque jeu dans le long. Fondus 0,3 s automatiques.
+
+Exemples VALIDÉS par Mathieu (à copier) : `tools/v7/exemples/court_nouveau_trailer.json`, `court_compte_a_rebours.json`, `long_prochaines_sorties.json`.
+
+## 3. Identité visuelle (validée, ne pas modifier)
+- Logo de Mathieu : blanc en haut à droite (`brand/pf_blanc.png`, automatique), noir + slogan sur l'écran de fin (automatique). PAS de bandeau de logo.
+- Typo : Archivo élargi partout (automatique dans eng.py). Noir et blanc, tout ferré à gauche, jamais centré. Pas de jaune.
+- Pas de bruitage sur l'écran de fin.
+
+## 4. Sources (images) = TRAILERS OFFICIELS UNIQUEMENT
+- Release GitHub « sources » de shinkoco/piv-videos : fichiers `nocheck_<slug>.mp4` + `.info.json` (déposés par le script Mac de Mathieu). Télécharge : `gh api repos/shinkoco/piv-videos/releases` puis `curl -L -H "Accept: application/octet-stream" -H "Authorization: token $(gh auth token)" <asset.url> -o sources/<slug>.mp4` (sans le préfixe nocheck_).
+- **Jamais la vidéo d'un autre créateur** (réaction, réupload, compilation). Vérifie la chaîne : `curl -s "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<id>&format=json"` → `author_name` doit être l'éditeur, la console (PlayStation, Xbox, Nintendo, IGN pour une première, The Game Awards) ou la chaîne officielle du jeu.
+- Garnir : chaque jour, cherche les nouveaux trailers officiels (WebSearch « trailer officiel <date> », sites PlayStation Blog, Xbox Wire, Nintendo, chaînes officielles) et ajoute jusqu'à 4 lignes à la fin de `sources/todo.txt` : `nocheck_<slug> | https://www.youtube.com/watch?v=<id> | 0 | 240`. Le Mac les télécharge au prochain lancement. Commit + push.
+- Ne monte jamais une vidéo sans source disponible dans la Release ce jour-là.
+
+## 5. Les faits
+- Chaque info (date, plateformes, acteur, contenu) : au moins 1 source sérieuse (site officiel, description du trailer, presse jeu vidéo) — 2 pour une info surprenante. Sinon on ne la dit pas. Aucune date inventée : « sortie prévue en 2028 » si seule l'année est connue.
+- Compte à rebours : nombre de jours calculé le jour même (date de sortie − date de PUBLICATION).
+- Jamais « leak », jamais de rumeur présentée comme un fait.
+
+## 6. La voix (validée) = voix clonée de Mathieu (référence TRAME)
+- Installation (en arrière-plan dès le début) : `uv venv /tmp/qw && uv pip install --python /tmp/qw/bin/python qwen-tts soundfile numpy` (sans uv : `python3 -m venv /tmp/qw && /tmp/qw/bin/pip install -q qwen-tts soundfile`).
+- `lignes.json` = une phrase par plan (lignes non `silent` uniquement, dans l'ordre). Génère TOUTES les voix du jour en un appel par vidéo : `/tmp/qw/bin/python tools/v7/voix.py lignes.json voix/`. Contrôle : `python3 tools/v7/verif_voix.py lignes.json voix/` ; score < 0,85 ou mot clé mal lu → `--seed 11 --only i` (puis 19, 23). Si le chargement du modèle échoue (429) : attendre 2 min et réessayer 3 fois. **Jamais une autre voix** : sans voix, pas de vidéo ce jour-là (note dans le HUB).
+- Écriture : phrases courtes avec « ! » pour l'énergie ; nombres en lettres ; « Until Dawn » → « Euntil Down » ; « plus que » → « Plu que » ; noms anglais écrits comme ils se prononcent si la vérification échoue.
+- Spec : `"vdir": "voix", "veq": "trame", "vspeed": 1.07, "vpitch": 1.03, "vgain": 1.0, "bed": 0.20` (déjà dans les exemples).
+
+## 7. Montage
+- `pip install --break-system-packages -q faster-whisper playwright scipy opencv-python-headless pillow` puis `python3 -m playwright install chromium` si chromium manque.
+- Dossier de travail : `sources/` (trailers), `voix/`, images du blister (`python3 tools/v7/dots.py "UNTIL DAWN 2" b1.png 8` ; `"A CONSOMMER" b2.png 6 14` ; `"A PARTIR DU" b3.png 6 14` ; `"28.01.27" b4.png 13` ; `"LOT J-32  PS5" b5.png 5 12`), `spec.json` copié d'un exemple. Les chemins `ASSETS/...` sont remplacés automatiquement.
+- Choix des plans : planche d'images du trailer (`ffmpeg -i src.mp4 -vf "fps=1/3,scale=256:-1,tile=10x6" planche.png`), regarde-la. Chaque plan : `[source, début_s, x_recadrage(0-1312)]` (608 px de large dans 1920). Évite cartes de titre, logos, textes anglais incrustés, plans noirs. Écran de fin : `[source, t, x, y]` (bande 1080×660).
+- Rendu : `python3 tools/v7/eng.py spec.json`. CONTRÔLE avant publication : ffprobe (durées du §2), 6 images (texte lisible, rien sur un visage, pas de carte de titre), écran de fin propre. Vidéo hors règle = pas publiée.
+- Pousse la vidéo dans `clips/AAAA-MM-JJ/pf_NNN.mp4` (git pull --rebase ; push), attends 200 sur son URL raw GitHub.
+
+## 8. Publication TikTok (Zernio, compte 6afc525031be0a779a30b36e UNIQUEMENT)
+- Cadence : **2 courts par jour** (12:00 et 18:30, Paris) + **1 long le lundi et le jeudi à 20:30**. Priorité des courts : nouveau trailer ≤ 72 h > nouveau trailer ≤ 7 j > compte à rebours (jeu le plus attendu, jours ronds de préférence : J-30, J-14, J-7, J-1). Jamais 2 vidéos sur le même jeu le même jour, jamais le même sujet deux fois (published.json).
+- Liste d'abord les posts Zernio du compte (pas de doublon). `call_tool posts_create_post`, `scheduled_for` + `timezone Europe/Paris`, vidéo = URL raw. `tiktok_settings {"draft": false, "privacyLevel": "PUBLIC_TO_EVERYONE", "allowComment": true, "allowDuet": true, "allowStitch": true, "contentPreviewConfirmed": true, "expressConsentGiven": true, "videoMadeWithAi": true}` (voix synthétique). Vérifie « scheduled » et draft false ; refus → réessaie une fois puis alerte.
+- Légende (3 lignes, différente à chaque vidéo, sans lien ni URL ni mention d'une autre plateforme, sans appel à s'abonner) : (1) accroche pince-sans-rire avec le nom du jeu ; (2) question d'engagement variée ; (3) « 🎥 Trailer officiel <Éditeur> » ; puis 5 hashtags : `#jeuxvideo #actugaming` + `#<NomDuJeuSansEspace>` + 2 parmi `#ps5 #xboxseriesx #nintendoswitch2 #pcgaming #trailer #gaming` selon les plateformes. Jamais #fyp #pourtoi #viral #shorts.
+
+## 9. Suivi
+- `published.json` : ajoute {date, heure, format, jeu, source (id officiel), file, legende, hashtags, zernio_id, "serie": "pixel_frais"}.
+- HUB `hub/piv.json` : relis-le, ne remplace que headline, summary, today, upcoming, notes (état des sources, vidéos du jour), alerts (racine, préfixe « PIXEL FRAIS : », UNIQUEMENT gros blocages). Jamais de chiffre inventé.
+- Commit + push. Réponse finale : UNE ligne « PIXEL FRAIS : OK » ; seulement en cas de gros blocage : 2-3 phrases (quoi, et ce que Mathieu doit faire, ex. lancer le script Mac).
