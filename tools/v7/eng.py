@@ -5,8 +5,12 @@ from scipy.signal import resample_poly, butter, sosfilt
 from playwright.sync_api import sync_playwright
 S = json.load(open(sys.argv[1])); W_ = os.path.dirname(os.path.abspath(sys.argv[1])); os.chdir(W_)
 SR = 48000; FPS = 30; L = S['lines']; n = len(L)
+VI = {}
+for i in range(n):
+    if not L[i].get('silent'): VI[i] = len(VI)
 def _ld(i):
-    p = f"{S['vdir']}/{i}.wav"
+    if L[i].get('silent'): return np.zeros(int(L[i]['silent'] * SR))
+    p = f"{S['vdir']}/{VI[i]}.wav"
     if S.get('vspeed', 1) != 1:
         subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-af',f"atempo={S['vspeed']},highshelf=f=3500:g=2.5",'-ar',str(SR),'-ac','1','vtmp.wav'],check=True); p='vtmp.wav'
     x, sr = sf.read(p); return resample_poly(x, SR, sr) if sr != SR else x
@@ -55,7 +59,7 @@ for i, l in enumerate(L):
 sfx = [(slap, 0, .5)] + [(hit, g, .6) for g in G.values()] + [(paper, cut[S['label_until']] - .18, .5)]
 for fn, t0, g in sfx: x = fn(); add(fx, x / abs(x).max(), max(0, t0), g)
 env = np.convolve(np.abs(voice), np.ones(9600) / 9600, 'same'); duck = 1 - .78 * np.clip(env / .05, 0, 1)
-bed = bed / (np.percentile(np.abs(bed), 99.5) + 1e-9) * .30 * duck
+bed = bed / (np.percentile(np.abs(bed), 99.5) + 1e-9) * .30 * duck * (1 + .6 * (env < .004))
 out = np.tanh((voice + fx + bed) * 1.05); out[-4800:] *= np.linspace(1, 0, 4800); sf.write('a.wav', np.stack([out] * 2, 1), SR)
 # ---------- habillage
 sh = 'text-shadow:0 2px 18px #0009'; X = lambda p='../paper.png': f'<div class=tx style="background-image:url({p})"></div>'
