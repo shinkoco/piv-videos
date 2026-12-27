@@ -29,14 +29,18 @@ segs = []
 for i in range(n):
     if i > el: continue
     d = (cut[n] if i == el else cut[i + 1]) - cut[i]
-    src, st, x = L[i]['shot'][:3]; a += ['-ss', str(st), '-t', f'{d + .3:.3f}', '-i', f'{srcd}/{src}.mp4']
-    k = len(segs); fr = round(d * FPS)
+    src, st, x = L[i]['shot'][:3]; XF = S.get('xfade', .3); dd = d + (XF if i < el else 0); a += ['-ss', str(st), '-t', f'{dd + .3:.3f}', '-i', f'{srcd}/{src}.mp4']
+    k = len(segs); fr = round(dd * FPS)
     if i == el:
         f += f'[{k}:v]fps={FPS},crop=1080:660:{x}:{L[i]["shot"][3] if len(L[i]["shot"])>3 else 210},eq=saturation=1.1:contrast=1.05,pad=1080:1920:0:0:0x101018,setsar=1,trim=end_frame={fr},setpts=PTS-STARTPTS[c{k}];'
     else:
         f += f'[{k}:v]fps={FPS},crop=608:1080:{x}:0,scale=1080:1920:flags=lanczos,unsharp=5:5:0.5,eq=saturation=1.1:contrast=1.05,setsar=1,trim=end_frame={fr},setpts=PTS-STARTPTS[c{k}];'
     segs.append((src, st, d))
-f += ''.join(f'[c{k}]' for k in range(len(segs))) + f'concat=n={len(segs)}[v]'
+XF = S.get('xfade', .3); prev = 'c0'; off = 0
+for k in range(1, len(segs)):
+    off += segs[k - 1][2]; o = 'v' if k == len(segs) - 1 else f'x{k}'
+    f += f'[{prev}][c{k}]xfade=transition=fade:duration={XF}:offset={off:.3f}[{o}];'; prev = o
+f = f.rstrip(';')
 subprocess.run(a + ['-filter_complex', f, '-map', '[v]', '-c:v', 'libx264', '-crf', '15', '-preset', 'veryfast', 'bg.mp4'], check=True)
 # ---------- son : voix + son du trailer (bas, remonte dans les respirations) + bruitages
 N = int(END * SR) + 1; voice = np.zeros(N); fx = np.zeros(N); bed = np.zeros(N)
