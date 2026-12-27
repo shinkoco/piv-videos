@@ -9,6 +9,12 @@ from qwen_tts import Qwen3TTSModel
 ap = argparse.ArgumentParser(); ap.add_argument('lignes'); ap.add_argument('out'); ap.add_argument('--seed', type=int, default=7); ap.add_argument('--only', type=int, nargs='*')
 a = ap.parse_args()
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'brand', 'voix')
+# La référence vit dans le dépôt TRAME (shinkoco/trame-videos, assets/ref/ref10.*) : copiée ici au premier appel.
+os.makedirs(R, exist_ok=True)
+for f in ('ref10.wav', 'ref10.txt'):
+    if not os.path.exists(os.path.join(R, f)):
+        import subprocess
+        subprocess.run(['curl', '-sfL', '-o', os.path.join(R, f), 'https://raw.githubusercontent.com/shinkoco/trame-videos/main/assets/ref/' + f], check=True)
 ref = os.path.join(R, 'ref10.wav'); rt = open(os.path.join(R, 'ref10.txt'), encoding='utf-8').read().strip()
 L = json.load(open(a.lignes)); os.makedirs(a.out, exist_ok=True)
 snap = glob.glob(os.path.expanduser('~/.cache/huggingface/hub/models--Qwen--Qwen3-TTS-12Hz-0.6B-Base/snapshots/*/'))
