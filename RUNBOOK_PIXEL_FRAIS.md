@@ -4,7 +4,7 @@ Ce fichier remplace RUNBOOK.md et RESUME.md (format GTA 6, abandonné). En cas d
 
 ## 1. La chaîne
 - **PIXEL FRAIS** — « Le gaming vient de sortir. » Actu gaming EXPRESS, tous jeux : trailers officiels et jeux attendus. Univers : la supérette du jeu vidéo (emballages imprimés). Ton : précis, rapide, pince-sans-rire. Les faits sont exacts, l'humour est dans la façon de les dire. Pas de jeu de mots alimentaire dans chaque phrase.
-- **PLATEFORME : TIKTOK UNIQUEMENT pour le moment** (décision de Mathieu du 27/12). Compte Zernio TikTok `6afc525031be0a779a30b36e`. **Rien sur YouTube** (ni Buffer, ni Zernio) tant que Mathieu ne l'a pas demandé.
+- **PLATEFORMES** (décision de Mathieu du 27/12, 22:24) : TikTok via Zernio (compte `6afc525031be0a779a30b36e`) + YouTube via **BUFFER uniquement** (chaîne `6afa0f34ece6dfde5fd78fb8`, organisation `6afa0ec6b734c24f5af94d04`). Jamais Zernio pour YouTube.
 - Tout en automatique : posts PROGRAMMÉS, jamais de brouillon. Jamais d'Instagram. Ne touche à aucune autre chaîne, aucun autre compte Zernio/Buffer, aucun autre dépôt.
 
 ## 2. Les formats (pas de fun facts)
@@ -53,7 +53,18 @@ Exemples VALIDÉS par Mathieu (à copier) : `tools/v7/exemples/court_nouveau_tra
 - Liste d'abord les posts Zernio du compte (pas de doublon). `call_tool posts_create_post`, `scheduled_for` + `timezone Europe/Paris`, vidéo = URL raw. `tiktok_settings {"draft": false, "privacyLevel": "PUBLIC_TO_EVERYONE", "allowComment": true, "allowDuet": true, "allowStitch": true, "contentPreviewConfirmed": true, "expressConsentGiven": true, "videoMadeWithAi": true}` (voix synthétique). Vérifie « scheduled » et draft false ; refus → réessaie une fois puis alerte.
 - Légende (3 lignes, différente à chaque vidéo, sans lien ni URL ni mention d'une autre plateforme, sans appel à s'abonner) : (1) accroche pince-sans-rire avec le nom du jeu ; (2) question d'engagement variée ; (3) « 🎥 Trailer officiel <Éditeur> » ; puis 5 hashtags : `#jeuxvideo #actugaming` + `#<NomDuJeuSansEspace>` + 2 parmi `#ps5 #xboxseriesx #nintendoswitch2 #pcgaming #trailer #gaming` selon les plateformes. Jamais #fyp #pourtoi #viral #shorts.
 
+## 8 bis. Publication YouTube (BUFFER, chaîne 6afa0f34ece6dfde5fd78fb8 UNIQUEMENT)
+- **2 vidéos maximum par jour calendaire ET par 24 h glissantes** (limite Buffer/YouTube) : les 2 courts du jour, sauf lundi et jeudi : le long + 1 court. Envoi **le soir** : 19:30 et 21:15 (Paris) — l'après-midi provoque l'erreur « daily posting limit ». Chaque `dueAt` ≥ envoi de l'avant-dernière vidéo YouTube + 24 h 20 ; sinon reporte au lendemain soir. Buffer gratuit : 10 posts en attente max.
+- Chaque matin : `list_posts` (status error) sur cette chaîne → replanifie selon ces règles.
+- `create_post` : `schedulingType: automatic`, `mode: customScheduled`, `dueAt` (heure de Paris avec décalage), vidéo = URL raw GitHub, métadonnées YouTube : titre, catégorie Jeux vidéo (20), public, pas pour enfants.
+- **Titre** (≤ 70 car.) : nom du jeu en tête, direct et informatif. Modèles : « <JEU> : le nouveau trailer dévoile <info> », « <JEU> sortira le <date> : voici ce qu'on sait », « Plus que <N> jours avant <JEU> ! », « 3 jeux à ne pas manquer cette semaine ». Jamais « Incroyable », « Vous n'êtes pas prêts », « leak ».
+- **Description** (modèles de Mathieu, adaptée à chaque vidéo, jamais copiée) :
+  - Nouveau trailer : « Un nouveau trailer vient de tomber ! / Voici ce qu'il faut retenir de <JEU> : <info>. / 📅 Sortie : <date> / 🎮 Plateformes : <plateformes> / 🎥 Trailer officiel <Éditeur> / PIXEL FRAIS — Le gaming vient de sortir. / #Trailer #ActuGaming #JeuxVideo »
+  - Compte à rebours : « Plus que <N> jours avant <JEU> ! / <1 phrase> / 📅 Sortie prévue : <date> / 🎮 Disponible sur : <plateformes> / … / #SortieJeu #Gaming #JeuxVideo »
+  - Prochaines sorties : « Au programme : / 🎮 <JEU 1> — <date> / 🎮 <JEU 2> — <date> / 🎮 <JEU 3> — <date> / Lequel mérite une place dans ton calendrier ? / … / #SortiesGaming #Gaming #JeuxVideo »
+- **3 hashtags maximum**, jamais #Shorts #FYP. Aucune URL, aucun lien, aucun appel à s'abonner.
+
 ## 9. Suivi
-- `published.json` : ajoute {date, heure, format, jeu, source (id officiel), file, legende, hashtags, zernio_id, "serie": "pixel_frais"}.
+- `published.json` : ajoute {date, heure, format, jeu, source (id officiel), file, legende, hashtags, zernio_id, buffer_youtube_id, youtube_titre, "serie": "pixel_frais"}.
 - HUB `hub/piv.json` : relis-le, ne remplace que headline, summary, today, upcoming, notes (état des sources, vidéos du jour), alerts (racine, préfixe « PIXEL FRAIS : », UNIQUEMENT gros blocages). Jamais de chiffre inventé.
 - Commit + push. Réponse finale : UNE ligne « PIXEL FRAIS : OK » ; seulement en cas de gros blocage : 2-3 phrases (quoi, et ce que Mathieu doit faire, ex. lancer le script Mac).
