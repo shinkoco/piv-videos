@@ -5,7 +5,12 @@ from scipy.signal import resample_poly, butter, sosfilt
 from playwright.sync_api import sync_playwright
 S = json.load(open(sys.argv[1])); W_ = os.path.dirname(os.path.abspath(sys.argv[1])); os.chdir(W_)
 SR = 48000; FPS = 30; L = S['lines']; n = len(L)
-wav = [resample_poly(sf.read(f"{S['vdir']}/{i}.wav")[0], SR, sf.read(f"{S['vdir']}/{i}.wav")[1]) for i in range(n)]
+def _ld(i):
+    p = f"{S['vdir']}/{i}.wav"
+    if S.get('vspeed', 1) != 1:
+        subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-af',f"atempo={S['vspeed']},highshelf=f=3500:g=2.5",'-ar',str(SR),'-ac','1','vtmp.wav'],check=True); p='vtmp.wav'
+    x, sr = sf.read(p); return resample_poly(x, SR, sr) if sr != SR else x
+wav = [_ld(i) for i in range(n)]
 t = .15; T = []
 for i, w in enumerate(wav):
     T.append((t, t + len(w) / SR)); t += len(w) / SR + L[i].get('gap', .45)
