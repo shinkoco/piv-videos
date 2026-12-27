@@ -84,12 +84,12 @@ for j in range(len(S['minis'])):
         if not on and cur is not None: iv.append((cur, cut[i])); cur = None
     if cur is not None: iv.append((cur, cut[el] + .1))
     mint.append(iv)
-D = dict(T=T, cut=cut, n=n, el=el, lu=S['label_until'], ov=[(l.get('ov') or {}).get('type') for l in L], g={str(k): v for k, v in G.items()},
+D = dict(T=T, cut=cut, n=n, el=el, lu=S['label_until'],lf=S.get('label_fixed',0), ov=[(l.get('ov') or {}).get('type') for l in L], g={str(k): v for k, v in G.items()},
          bt=[at((i, (L[i].get('ov') or {}).get('bf', .45))) for i in range(n)], mint=mint, q=at(E['q']), rows=[at(rw[2]) for rw in E['rows']])
 js = '''const D=%s,$=i=>document.getElementById(i),c=D.cut,cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),4);
 const show=(e,v)=>e.style.visibility=v?'visible':'hidden';
 function pop(e,t,t0,big){const p=cl((t-t0)/.13);show(e,t>=t0-.001);e.style.transform=`scale(${(1+big*Math.pow(1-p,3)).toFixed(3)})`}
-window.R=t=>{const L=$('lab'),lu=c[D.lu],out=lu-.2,p=eo(t/.16);show(L,t<lu);const q=Math.pow(cl((t-out)/.2),2.2);L.style.transform=`translate(${-760*q}px,${-60*q}px) rotate(${(-2.5-3*(1-p)-9*q).toFixed(2)}deg) scale(${(1+.10*(1-p)).toFixed(3)})`;L.style.transformOrigin='300px 400px';
+window.R=t=>{const L=$('lab'),lu=c[D.lu],out=lu-.2,p=eo(t/.16);show(L,t<lu);const q=Math.pow(cl((t-out)/.2),2.2);L.style.transform=`translate(${-760*q}px,${-60*q}px) rotate(${(-2.5-3*(1-p)-9*q).toFixed(2)}deg) scale(${(1+.10*(1-p)).toFixed(3)})`;L.style.transformOrigin='300px 400px';if(D.lf){L.style.transform='none';L.style.opacity=(1-q).toFixed(3)}
 D.mint.forEach((iv,j)=>{const m=$('m'+j);let v=0,tx=0;iv.forEach(([a,b])=>{if(t>=a&&t<b){v=1;tx=-560*(1-eo((t-a)/.28))}});show(m,v);m.style.transform=`translateX(${tx.toFixed(1)}px)`});
 for(let i=0;i<D.n;i++){const e=$('o'+i);if(!e)continue;const a=D.T[i][0],z=c[i+1];const on=t>=a-.03&&t<z&&i<D.el;show(e,on);
  if(D.ov[i]=='big'){const w=e.querySelectorAll('.w');w.forEach((x,k)=>{if(on)pop(x,t,D.g[i]+.2*k,.16);else show(x,0)})}

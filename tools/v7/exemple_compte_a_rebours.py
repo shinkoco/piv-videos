@@ -2,11 +2,8 @@ import json
 U=lambda t,x=656:["untildawn2",t,x]
 dm="font:700 {s}px/1.12 'Liberation Mono';letter-spacing:{l}px;color:#f2f2f2;-webkit-mask:radial-gradient(circle,#000 52%,#0000 58%) 0 0/5px 5px;mask:radial-gradient(circle,#000 52%,#0000 58%) 0 0/5px 5px"
 D=lambda s,l=0:dm.format(s=s,l=l)
-lab=f"""<div style="position:absolute;left:60px;top:150px;width:740px;padding:34px 36px 30px;border-radius:22px;background:linear-gradient(125deg,#ffffff40,#ffffff12 38%,#ffffff08 60%,#ffffff35);border:2px solid #ffffff70;box-shadow:inset 0 0 40px #ffffff30,0 20px 40px #0008;transform:rotate(-2deg)">
-<div style="position:absolute;inset:0;border-radius:22px;background:linear-gradient(100deg,#0000 30%,#ffffff55 36%,#0000 44%)"></div>
-<div style="{D(30,1)}">À CONSOMMER À PARTIR DU</div><div style="{D(104,-4)};padding:6px 0 10px">28.01.27</div>
-<div style="{D(30,1)}">LOT : UNTIL DAWN 2</div><div style="{D(30,1)}">PS5 UNIQUEMENT</div><div style="{D(30,1)};padding-top:14px">À CONSERVER DANS LE NOIR.</div></div>"""
-S={"out":"PIV_compte_a_rebours.mp4","vdir":"../qvd","srcdir":"/home/claude/src7","label_until":1,"tail":1.8,"label":lab,
+lab="""<div style="position:absolute;inset:0;background:linear-gradient(#200a2a88,#200a2a55 32%,#0000 48%)"></div><img src=film.png style="position:absolute;inset:0;width:1080px;height:1920px"><div style="position:absolute;inset:0;transform:rotate(-2deg);transform-origin:0 0;filter:drop-shadow(0 3px 3px #0008)"><img src=b1.png style="position:absolute;left:70px;top:170px"><img src=b2.png style="position:absolute;left:72px;top:330px"><img src=b3.png style="position:absolute;left:72px;top:410px"><img src=b4.png style="position:absolute;left:70px;top:490px"><img src=b5.png style="position:absolute;left:72px;top:650px"></div>"""
+S={"out":"PIV_compte_a_rebours.mp4","vdir":"../qvd","srcdir":"/home/claude/src7","label_until":1,"label_fixed":1,"tail":1.8,"label":lab,
 "minis":[{"t":"UNTIL DAWN 2","a":"28 janv. 2027","b":"PS5"}],
 "lines":[
  {"shot":U(30.0),"ov":{"type":"big","small":"Plus que","words":["32 jours"],"g":.3},"gap":.5},
