@@ -11,7 +11,9 @@ for i in range(n):
 def _ld(i):
     if L[i].get('silent'): return np.zeros(int(L[i]['silent'] * SR))
     p = f"{S['vdir']}/{VI[i]}.wav"
-    if S.get('vspeed', 1) != 1:
+    if S.get('veq') == 'trame':   # réglage voix de TRAME (build_video.py)
+        subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-af',f"atempo={S.get('vspeed',1)},highpass=f=90,equalizer=f=220:t=q:w=1.2:g=-4,equalizer=f=3500:t=q:w=1.0:g=4,equalizer=f=7500:t=q:w=1.0:g=2.5",'-ar',str(SR),'-ac','1','vtmp.wav'],check=True); p='vtmp.wav'
+    elif S.get('vspeed', 1) != 1:
         subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-af',f"atempo={S['vspeed']},highshelf=f=3500:g=2.5",'-ar',str(SR),'-ac','1','vtmp.wav'],check=True); p='vtmp.wav'
     x, sr = sf.read(p); return resample_poly(x, SR, sr) if sr != SR else x
 wav = [_ld(i) for i in range(n)]
