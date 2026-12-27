@@ -113,7 +113,7 @@ for(let i=0;i<D.n;i++){const e=$('o'+i);if(!e)continue;const a=D.T[i][0],z=c[i+1
  if(D.ov[i]=='big'){const w=e.querySelectorAll('.w');w.forEach((x,k)=>{if(on)pop(x,t,D.g[i]+.2*k,.16);else show(x,0)})}
  else{const b=e.querySelector('b');show(b,on&&t>=D.bt[i]-.02)}}
 const E=$('end'),s=c[D.el],en=eo((t-s)/.24);show(E,t>=s);E.style.transform=`translateY(${(1300*(1-en)).toFixed(1)}px)`;
-show($('ep'),t>=s&&t<D.q);show($('eq'),t>=D.q);D.rows.forEach((a,k)=>show($('r'+k),t>=a));show($('g'),1);
+show($('ep'),t>=s&&t<D.q);show($('eq'),t>=D.q);D.rows.forEach((a,k)=>show($('r'+k),t>=a));show($('g'),1);show($('lg'),t>=c[D.lu]-.05&&t<s);
 return Math.round(t*1000)%%1+[...document.querySelectorAll('[style]')].map(e=>e.style.transform+e.style.visibility).join('|')}''' % json.dumps(D)
 open('ov.html', 'w').write(css.replace('BRANDDIR', REPO + '/brand') + body + f'<script>{js}</script>')
 NF = round(END * FPS); shutil.rmtree('f', ignore_errors=True); os.mkdir('f'); last = None; k = 0
