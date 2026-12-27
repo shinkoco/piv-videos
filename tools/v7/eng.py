@@ -12,7 +12,8 @@ def _ld(i):
     if L[i].get('silent'): return np.zeros(int(L[i]['silent'] * SR))
     p = f"{S['vdir']}/{VI[i]}.wav"
     if S.get('veq') == 'trame':   # réglage voix de TRAME (build_video.py)
-        subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-af',f"atempo={S.get('vspeed',1)},highpass=f=90,equalizer=f=220:t=q:w=1.2:g=-4,equalizer=f=3500:t=q:w=1.0:g=4,equalizer=f=7500:t=q:w=1.0:g=2.5",'-ar',str(SR),'-ac','1','vtmp.wav'],check=True); p='vtmp.wav'
+        vsr = sf.info(p).samplerate; pu = S.get('vpitch', 1.0)
+        subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-af',f"asetrate={int(vsr*pu)},aresample={vsr},atempo={S.get('vspeed',1)/pu:.4f},acompressor=threshold=-22dB:ratio=4:attack=4:release=80:makeup=5,highpass=f=90,equalizer=f=220:t=q:w=1.2:g=-4,equalizer=f=3500:t=q:w=1.0:g=4,equalizer=f=7500:t=q:w=1.0:g=2.5",'-ar',str(SR),'-ac','1','vtmp.wav'],check=True); p='vtmp.wav'
     elif S.get('vspeed', 1) != 1:
         subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-af',f"atempo={S['vspeed']},highshelf=f=3500:g=2.5",'-ar',str(SR),'-ac','1','vtmp.wav'],check=True); p='vtmp.wav'
     x, sr = sf.read(p); return resample_poly(x, SR, sr) if sr != SR else x
@@ -48,7 +49,7 @@ subprocess.run(a + ['-filter_complex', f, '-map', '[v]', '-c:v', 'libx264', '-cr
 N = int(END * SR) + 1; voice = np.zeros(N); fx = np.zeros(N); bed = np.zeros(N)
 def add(b, x, t0, g):
     i = int(t0 * SR); x = x[:max(0, len(b) - i)]; b[i:i + len(x)] += x * g
-for w, (t0, t1) in zip(wav, T): add(voice, w, t0, .95)
+for w, (t0, t1) in zip(wav, T): add(voice, w / (np.abs(w).max() + 1e-9), t0, S.get('vgain', .95))
 pos = 0
 for k, (src, st, d) in enumerate(segs):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(st), '-t', f'{d:.3f}', '-i', f'{srcd}/{src}.mp4', '-vn', '-ac', '1', '-ar', str(SR), 'seg.wav'], check=True)
@@ -65,7 +66,7 @@ for i, l in enumerate(L):
 sfx = [(slap, 0, .5)] + [(hit, g, .6) for g in G.values()] + [(paper, cut[S['label_until']] - .18, .5)]
 for fn, t0, g in sfx: x = fn(); add(fx, x / abs(x).max(), max(0, t0), g)
 env = np.convolve(np.abs(voice), np.ones(9600) / 9600, 'same'); duck = 1 - .78 * np.clip(env / .05, 0, 1)
-bed = bed / (np.percentile(np.abs(bed), 99.5) + 1e-9) * .30 * duck * (1 + .6 * (env < .004))
+bed = bed / (np.percentile(np.abs(bed), 99.5) + 1e-9) * S.get('bed', .30) * duck * (1 + .6 * (env < .004))
 out = np.tanh((voice + fx + bed) * 1.05); out[-4800:] *= np.linspace(1, 0, 4800); sf.write('a.wav', np.stack([out] * 2, 1), SR)
 # ---------- habillage
 sh = 'text-shadow:0 2px 18px #0009'; X = lambda p='../paper.png': f'<div class=tx style="background-image:url({p})"></div>'
