@@ -1,0 +1,412 @@
+{
+ "out": "PIV_long_sorties.mp4",
+ "vdir": "voix",
+ "srcdir": "sources",
+ "label_until": 3,
+ "tail": 2.6,
+ "label": "<div class=k style='transform:rotate(1.6deg)'><h2>Ça sort bientôt</h2><u></u><div class=l><span>UNTIL DAWN 2</span><span>28.01</span></div><div class=l><span>METRO 2039</span><span>04.02</span></div><div class=l><span>TOMB RAIDER</span><span>12.02</span></div><u></u><div class=l><span><b>3 JEUX</b></span><span><b>15 J</b></span></div><div class=l><span>SOMMEIL</span><span>−90 h</span></div><u></u><div class=bar></div><em>Ni repris, ni échangé.</em><div class=tx style='background-image:url(ASSETS/crumple.png)'></div></div>",
+ "minis": [
+  {
+   "t": "UNTIL DAWN 2",
+   "a": "28 janv. 2027",
+   "b": "PS5"
+  },
+  {
+   "t": "METRO 2039",
+   "a": "4 févr. 2027",
+   "b": "PS5, Xbox, PC"
+  },
+  {
+   "t": "TOMB RAIDER",
+   "a": "12 févr. 2027",
+   "b": "PS5, Xbox, Switch 2, PC"
+  }
+ ],
+ "lines": [
+  {
+   "shot": [
+    "untildawn2",
+    72.5,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "En 2 semaines",
+    "words": [
+     "3 gros",
+     "jeux"
+    ],
+    "g": 0.55
+   }
+  },
+  {
+   "shot": [
+    "metro2039",
+    92.5,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Ton sommeil",
+    "b": "est prévenu.",
+    "bf": 0.4
+   }
+  },
+  {
+   "shot": [
+    "tombraider",
+    25.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "",
+    "b": "Voici le programme.",
+    "bf": 0
+   },
+   "gap": 0.9
+  },
+  {
+   "shot": [
+    "untildawn2",
+    30.0,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "1. Le 28 janvier",
+    "words": [
+     "Until",
+     "Dawn 2"
+    ],
+    "g": 0.15
+   },
+   "gap": 0.5
+  },
+  {
+   "shot": [
+    "untildawn2",
+    44.5,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Des chasseurs de fantômes",
+    "b": "sur une île abandonnée.",
+    "bf": 0.5
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "untildawn2",
+    60.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Akishima, abandonnée",
+    "b": "depuis des décennies.",
+    "bf": 0.35
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "untildawn2",
+    106.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Personne n’y va.",
+    "b": "Sauf eux, évidemment.",
+    "bf": 0.5
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "untildawn2",
+    85.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Chaque choix décide",
+    "b": "qui survit.",
+    "bf": 0.6
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "untildawn2",
+    127.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Spoiler :",
+    "b": "pas tout le monde.",
+    "bf": 0.4
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "untildawn2",
+    117.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Exclusivité",
+    "b": "PS5.",
+    "bf": 0.6
+   },
+   "mini": 0,
+   "gap": 1.6
+  },
+  {
+   "shot": [
+    "metro2039",
+    12.0,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "2. Le 4 février",
+    "words": [
+     "Metro",
+     "2039"
+    ],
+    "g": 0.15
+   },
+   "gap": 0.5
+  },
+  {
+   "shot": [
+    "metro2039",
+    163.5,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Le métro de Moscou,",
+    "b": "après l’apocalypse nucléaire.",
+    "bf": 0.5
+   },
+   "mini": 1
+  },
+  {
+   "shot": [
+    "metro2039",
+    29.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Les derniers survivants",
+    "b": "vivent dans les tunnels.",
+    "bf": 0.5
+   },
+   "mini": 1
+  },
+  {
+   "shot": [
+    "metro2039",
+    128.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Bonne nouvelle :",
+    "b": "le loyer est raisonnable.",
+    "bf": 0.4
+   },
+   "mini": 1
+  },
+  {
+   "shot": [
+    "metro2039",
+    211.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Prévoir un",
+    "b": "masque à gaz.",
+    "bf": 0.5
+   },
+   "mini": 1
+  },
+  {
+   "shot": [
+    "metro2039",
+    226.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Sur",
+    "b": "PS5, Xbox et PC.",
+    "bf": 0.1
+   },
+   "mini": 1,
+   "gap": 1.6
+  },
+  {
+   "shot": [
+    "tombraider",
+    34.7,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "3. Le 12 février",
+    "words": [
+     "Tomb",
+     "Raider"
+    ],
+    "g": 0.15
+   },
+   "gap": 0.5
+  },
+  {
+   "shot": [
+    "tombraider",
+    46.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Le tout premier, celui de 1996,",
+    "b": "refait à neuf.",
+    "bf": 0.75
+   },
+   "mini": 2
+  },
+  {
+   "shot": [
+    "tombraider",
+    20.3,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Lara reçoit",
+    "b": "une mystérieuse boîte.",
+    "bf": 0.4
+   },
+   "mini": 2
+  },
+  {
+   "shot": [
+    "tombraider",
+    7.6,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Elle aurait dû",
+    "b": "refuser le colis.",
+    "bf": 0.45
+   },
+   "mini": 2,
+   "gap": 0.7
+  },
+  {
+   "shot": [
+    "tombraider",
+    29.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Au menu : pièges, énigmes",
+    "b": "et bêtes pas commodes.",
+    "bf": 0.55
+   },
+   "mini": 2
+  },
+  {
+   "shot": [
+    "tombraider",
+    51.5,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Sur",
+    "b": "PS5, Xbox, Switch 2 et PC.",
+    "bf": 0.1
+   },
+   "mini": 2,
+   "gap": 0.9
+  },
+  {
+   "shot": [
+    "metro2039",
+    226.5,
+    420,
+    120
+   ],
+   "ov": {}
+  },
+  {
+   "shot": [
+    "metro2039",
+    226.5,
+    656
+   ],
+   "ov": {}
+  }
+ ],
+ "end": {
+  "line": 22,
+  "pre": [
+   "Récap"
+  ],
+  "qwords": [
+   "Tu prends",
+   "lequel ?"
+  ],
+  "q": [
+   23,
+   0.1
+  ],
+  "rowsize": 40,
+  "rows": [
+   [
+    "28.01 · Until Dawn 2",
+    "PS5",
+    [
+     22,
+     0.2
+    ]
+   ],
+   [
+    "04.02 · Metro 2039",
+    "PS5, Xbox, PC",
+    [
+     22,
+     0.55
+    ]
+   ],
+   [
+    "12.02 · Tomb Raider",
+    "PS5, Xbox, Switch 2, PC",
+    [
+     22,
+     0.8
+    ]
+   ]
+  ]
+ },
+ "veq": "trame",
+ "vspeed": 1.07,
+ "vpitch": 1.03,
+ "vgain": 1.0,
+ "bed": 0.2
+}

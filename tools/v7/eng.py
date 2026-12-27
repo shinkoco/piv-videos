@@ -3,7 +3,8 @@
 import json, os, sys, shutil, subprocess, numpy as np, soundfile as sf
 from scipy.signal import resample_poly, butter, sosfilt
 from playwright.sync_api import sync_playwright
-S = json.load(open(sys.argv[1])); W_ = os.path.dirname(os.path.abspath(sys.argv[1])); os.chdir(W_)
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); AS = REPO + '/tools/v7/assets/'; BR = REPO + '/brand/'
+S = json.loads(open(sys.argv[1]).read().replace('ASSETS/', AS)); W_ = os.path.dirname(os.path.abspath(sys.argv[1])); os.chdir(W_)
 SR = 48000; FPS = 30; L = S['lines']; n = len(L)
 VI = {}
 for i in range(n):
@@ -69,14 +70,14 @@ env = np.convolve(np.abs(voice), np.ones(9600) / 9600, 'same'); duck = 1 - .78 *
 bed = bed / (np.percentile(np.abs(bed), 99.5) + 1e-9) * S.get('bed', .30) * duck * (1 + .6 * (env < .004))
 out = np.tanh((voice + fx + bed) * 1.05); out[-4800:] *= np.linspace(1, 0, 4800); sf.write('a.wav', np.stack([out] * 2, 1), SR)
 # ---------- habillage
-sh = 'text-shadow:0 2px 18px #0009'; X = lambda p='../paper.png': f'<div class=tx style="background-image:url({p})"></div>'
-css = """<meta charset=utf8><style>@font-face{font-family:Arch;src:url(/home/claude/fonts/fontsource-variable-archivo-6.0.1/files/archivo-latin-wdth-normal.woff2);font-weight:100 900;font-stretch:62% 125%}*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#0000;font-family:Arch}.t{position:absolute;white-space:nowrap}.tx{position:absolute;inset:0;background-size:100% 100%;mix-blend-mode:multiply;pointer-events:none}
+sh = 'text-shadow:0 2px 18px #0009'; X = lambda p=AS+'paper.png': f'<div class=tx style="background-image:url({p})"></div>'
+css = """<meta charset=utf8><style>@font-face{font-family:Arch;src:url(BRANDDIR/fonts/archivo-latin-wdth-normal.woff2);font-weight:100 900;font-stretch:62% 125%}*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#0000;font-family:Arch}.t{position:absolute;white-space:nowrap}.tx{position:absolute;inset:0;background-size:100% 100%;mix-blend-mode:multiply;pointer-events:none}
 .n{position:absolute;left:60px;top:150px;width:560px;background:#fff;padding:26px 30px 24px;box-shadow:0 3px 4px #0007,0 26px 46px -6px #000b}.n h1{font-weight:900;line-height:.95;font-stretch:118%}.n p{font-size:28px;font-weight:600;padding:8px 0 12px}.n i{display:block;height:8px;background:#000}.n i.big{height:20px}.r{display:flex;justify-content:space-between;font-size:33px;font-weight:500;padding:9px 0;border-bottom:2px solid #000}.r b{font-weight:900}.n small{display:block;font-size:25px;font-weight:600;padding-top:12px}
 .k{position:absolute;left:62px;top:120px;width:560px;background:#fbfaf6;padding:40px 34px 44px;font:700 32px 'Liberation Mono';color:#1b1b22;box-shadow:0 3px 3px #0008,0 24px 26px #000a;clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),95% 100%,90% calc(100% - 16px),85% 100%,80% calc(100% - 16px),75% 100%,70% calc(100% - 16px),65% 100%,60% calc(100% - 16px),55% 100%,50% calc(100% - 16px),45% 100%,40% calc(100% - 16px),35% 100%,30% calc(100% - 16px),25% 100%,20% calc(100% - 16px),15% 100%,10% calc(100% - 16px),5% 100%,0 calc(100% - 16px))}.k h2{font:900 50px/1 Arch;font-stretch:115%;letter-spacing:-1.5px}.k u{display:block;border-top:4px dashed #1b1b22;margin:20px 0 14px}.k .l{display:flex;justify-content:space-between;line-height:1.5;letter-spacing:-1.5px}.k .l b{font-size:44px}.bar{height:70px;background:repeating-linear-gradient(90deg,#1b1b22 0 4px,#0000 4px 9px,#1b1b22 9px 18px,#0000 18px 22px,#1b1b22 22px 25px,#0000 25px 34px,#1b1b22 34px 46px,#0000 46px 50px)}.k em{display:block;font-style:normal;font-size:26px;padding-top:14px}
 </style>"""
 def fit(words, size): return min(size, int(950 / (0.80 * max(len(w) for w in words))))
 body = '<div id=g style="position:absolute;inset:0;background:linear-gradient(#0000 50%,#0006 72%,#0007)"></div>'
-body += f'<img id=lg src=/home/claude/v7r/brand/pf_blanc.png style="position:absolute;right:56px;top:150px;width:230px">'
+body += f'<img id=lg src={BR}pf_blanc.png style="position:absolute;right:56px;top:150px;width:230px">'
 body += f'<div id=lab style="position:absolute;inset:0">{S["label"]}</div>'
 for j, m in enumerate(S['minis']):
     body += f'<div id=m{j} style="position:absolute;left:60px;top:146px;background:#fff;color:#000;padding:16px 22px 18px;display:flex;align-items:center;gap:22px;box-shadow:0 14px 26px -6px #000a"><b style="font:900 44px/1 Arch;font-stretch:115%;letter-spacing:-1px">{m["t"]}</b><span style="font:500 23px/1.2 Arch;border-left:4px solid #000;padding-left:20px">{m["a"]}<br>{m["b"]}</span>{X()}</div>'
@@ -90,7 +91,7 @@ for i, l in enumerate(L):
 fs = E.get('rowsize', 46)
 rows = ''.join(f'<div id=r{k} style="display:flex;justify-content:space-between;font:500 {fs}px/1 Arch;padding:22px 0;border-bottom:3px solid #000;letter-spacing:-.5px"><span>{a_}</span><b style="font-weight:900">{b_}</b></div>' for k, (a_, b_, _) in enumerate(E['rows']))
 gz = lambda ls, idn: f'<div id={idn} style="position:absolute;left:54px;top:54px;font:900 {min(200, int(960 / (0.64 * max(len(x) for x in ls))))}px/.95 Arch;font-stretch:125%;letter-spacing:-3px">' + ''.join(f'<div>{x}</div>' for x in ls) + '</div>'
-body += f'<div id=end style="position:absolute;left:0;right:0;top:640px;height:1330px;background:#fff;color:#000;padding:54px 60px;box-shadow:0 -20px 50px #000a">{gz(E["pre"], "ep")}{gz(E["qwords"], "eq")}<div style="position:absolute;left:60px;top:500px;width:900px"><div style="height:22px;background:#000;margin-bottom:4px"></div>{rows}</div><img src=/home/claude/v7r/brand/pixelfrais_logo_slogan_noir.png style="position:absolute;left:56px;bottom:180px;width:470px">{X()}</div>'
+body += f'<div id=end style="position:absolute;left:0;right:0;top:640px;height:1330px;background:#fff;color:#000;padding:54px 60px;box-shadow:0 -20px 50px #000a">{gz(E["pre"], "ep")}{gz(E["qwords"], "eq")}<div style="position:absolute;left:60px;top:500px;width:900px"><div style="height:22px;background:#000;margin-bottom:4px"></div>{rows}</div><img src={BR}pixelfrais_logo_slogan_noir.png style="position:absolute;left:56px;bottom:180px;width:470px">{X()}</div>'
 # intervalles des minis
 mint = []
 for j in range(len(S['minis'])):
@@ -114,7 +115,7 @@ for(let i=0;i<D.n;i++){const e=$('o'+i);if(!e)continue;const a=D.T[i][0],z=c[i+1
 const E=$('end'),s=c[D.el],en=eo((t-s)/.24);show(E,t>=s);E.style.transform=`translateY(${(1300*(1-en)).toFixed(1)}px)`;
 show($('ep'),t>=s&&t<D.q);show($('eq'),t>=D.q);D.rows.forEach((a,k)=>show($('r'+k),t>=a));show($('g'),1);
 return Math.round(t*1000)%%1+[...document.querySelectorAll('[style]')].map(e=>e.style.transform+e.style.visibility).join('|')}''' % json.dumps(D)
-open('ov.html', 'w').write(css + body + f'<script>{js}</script>')
+open('ov.html', 'w').write(css.replace('BRANDDIR', REPO + '/brand') + body + f'<script>{js}</script>')
 NF = round(END * FPS); shutil.rmtree('f', ignore_errors=True); os.mkdir('f'); last = None; k = 0
 with sync_playwright() as p:
     b = p.chromium.launch(); g = b.new_page(viewport=dict(width=1080, height=1920)); g.goto('file://' + os.path.abspath('ov.html')); g.wait_for_timeout(600)
