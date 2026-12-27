@@ -1,6 +1,6 @@
 import json
 S={"out":"PIV_court_witcher4.mp4","vdir":"../qvc","srcdir":"/home/claude/src7","label_until":1,"tail":1.6,
-"label":"<div class=n style='transform:rotate(-2.5deg)'><h1 style='font-size:92px;letter-spacing:-4.5px'>THE WITCHER 4</h1><p>Valeurs pour 1 trailer (3 min 46)</p><i class=big></i><div class=r><span>Sortie prévue</span><b>2028</b></div><div class=r><span>Se joue sur</span><b>PS5, Xbox, PC</b></div><i></i><div class=r><span>Neige</span><b>38 %</b></div><div class=r><span>Monstres</span><b>41 %</b></div><div class=r><span>Lady Gaga</span><b>100 %</b></div><i></i><small>Peut contenir des traces de gouverneure.</small><div class=tx style='background-image:url(../paper.png)'></div></div>",
+"label":"<div class=n style='transform:rotate(-2.5deg)'><h1 style='font-size:70px;letter-spacing:-2px'>THE WITCHER 4</h1><p>Valeurs pour 1 trailer (3 min 46)</p><i class=big></i><div class=r><span>Sortie prévue</span><b>2028</b></div><div class=r><span>Se joue sur</span><b>PS5, Xbox, PC</b></div><i></i><div class=r><span>Neige</span><b>38 %</b></div><div class=r><span>Monstres</span><b>41 %</b></div><div class=r><span>Lady Gaga</span><b>100 %</b></div><i></i><small>Peut contenir des traces de gouverneure.</small><div class=tx style='background-image:url(../paper.png)'></div></div>",
 "minis":[{"t":"WITCHER 4","a":"Sortie prévue 2028","b":"PS5, Xbox, PC"}],
 "lines":[
  {"shot":["witcher4",205.3,400],"ov":{"type":"big","small":"Dans The Witcher 4, il y a","words":["Lady","Gaga"],"g":.62},"gap":.5},
