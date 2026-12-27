@@ -47,7 +47,7 @@ G = {}
 for i, l in enumerate(L):
     o = l.get('ov') or {}
     if o.get('type') == 'big': G[i] = at((i, o.get('g', .4)))
-sfx = [(slap, 0, .5)] + [(hit, g, .6) for g in G.values()] + [(paper, cut[S['label_until']] - .18, .5), (paper, cut[el] - .05, .7), (slap, at(E['q']) - .02, .5)]
+sfx = [(slap, 0, .5)] + [(hit, g, .6) for g in G.values()] + [(paper, cut[S['label_until']] - .18, .5)]
 for fn, t0, g in sfx: x = fn(); add(fx, x / abs(x).max(), max(0, t0), g)
 env = np.convolve(np.abs(voice), np.ones(9600) / 9600, 'same'); duck = 1 - .78 * np.clip(env / .05, 0, 1)
 bed = bed / (np.percentile(np.abs(bed), 99.5) + 1e-9) * .30 * duck
