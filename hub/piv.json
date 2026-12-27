@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:20:00+01:00",
+ "updated": "2026-12-27T06:05",
  "date_label": "25/12/2026",
  "alerts": [],
  "channel": {
@@ -2528,9 +2528,10 @@
    ]
   },
   "notes": [
-   "26/12 : aucune vidéo (direction v5) : meilleur clip Twitch des dernières 24 h à 25 vues (IShowSpeed, Nikos, Hctuan), rien de chaud, rien publié.",
-   "Sources YouTube : 8 en release (datées du 07-10/12), toutes non chaudes, non utilisées ; aucune ajoutée à todo.txt (déjà 11 en attente).",
-   "Posts TikTok en erreur : 3 anciens du 19-20/12 (Anyme, « Spam_risk_too_many_pending_share »), non rejoués (moments périmés).",
+   "27/12 : aucune vidéo (direction v5) : meilleur clip Twitch des dernières 24 h à 13 vues (IShowSpeed), rien de chaud, rien publié, rien programmé.",
+   "Sources YouTube : 8 en release (07-10/12), contrôle des vues : Guavamations 522 k vues mais 37 jours (non chaude) ; les autres non chaudes ; todo.txt déjà à 11 en attente, aucune ajoutée.",
+   "Posts TikTok en erreur : 3 anciens du 19-20/12 (Anyme, Spam_risk_too_many_pending_share), non rejoués (moments périmés). Aucun échec depuis.",
+   "Bilan du 26/12 (ANALYSES/2026-12-26-nouvel-axe.md) : recommandation d'arrêter PIV ; décision de Mathieu attendue (test v5 jusqu'au 04/01).",
    "À corriger : transcription faster-whisper à retester avant le prochain clip nécessitant une citation."
   ],
   "analyses": [
