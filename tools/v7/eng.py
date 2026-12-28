@@ -116,8 +116,12 @@ const E=$('end'),s=c[D.el],en=eo((t-s)/.24);show(E,t>=s);E.style.transform=`tran
 show($('ep'),t>=s&&t<D.q);show($('eq'),t>=D.q);D.rows.forEach((a,k)=>show($('r'+k),t>=a));show($('g'),1);show($('lg'),t>=c[D.lu]-.05&&t<s);
 return Math.round(t*1000)%%1+[...document.querySelectorAll('[style]')].map(e=>e.style.transform+e.style.visibility).join('|')}''' % json.dumps(D)
 # Garde-fou : tout texte qui dépasse la marge droite (1080-60 px) est réduit, mesuré dans le navigateur.
+# Zone sûre TikTok : l'habillage (textes, logos, étiquettes) est réduit depuis le centre de l'image ;
+# les fonds pleine page (film plastique, panneau de fin) restent bord à bord. Réglable par "safe" dans la spec.
+SAFE = float(S.get('safe', 0.88))
+SAFEJS = "document.fonts.ready.then(function(){const S=%s;function ab(e){let x=0,y=0,n=e;while(n&&n!==document.body){x+=n.offsetLeft;y+=n.offsetTop;n=n.offsetParent}return[x,y]}function walk(p){for(const c of p.children){if(c.tagName=='SCRIPT'||c.tagName=='STYLE')continue;if(c.offsetWidth>=1070){walk(c);continue}const[x,y]=ab(c),o=getComputedStyle(c).transformOrigin.split(' ').map(parseFloat);const ox=x+o[0],oy=y+o[1];c.style.scale=S;c.style.translate=((1-S)*(540-ox)).toFixed(1)+'px '+((1-S)*(960-oy)).toFixed(1)+'px'}}walk(document.body)});" % SAFE
 FITJS = "document.fonts.ready.then(function(){const M=1020;document.querySelectorAll('.t,#ep,#eq').forEach(e=>{const st=e.style.display;e.style.display='block';let f=parseFloat(getComputedStyle(e).fontSize),n=0;const kids=[e,...e.querySelectorAll('*')];const wid=()=>Math.max(...kids.map(k=>k.getBoundingClientRect().right));while(wid()>M&&n<80){f*=.97;e.style.fontSize=f+'px';e.querySelectorAll('div,b').forEach(k=>{if(k.style.fontSize)k.style.fontSize=f+'px'});n++}e.style.display=st})});"
-open('ov.html', 'w').write(css.replace('BRANDDIR', REPO + '/brand') + body + f'<script>{FITJS}{js}</script>')
+open('ov.html', 'w').write(css.replace('BRANDDIR', REPO + '/brand') + body + f'<script>{FITJS}{SAFEJS}{js}</script>')
 NF = round(END * FPS); shutil.rmtree('f', ignore_errors=True); os.mkdir('f'); last = None; k = 0
 with sync_playwright() as p:
     b = p.chromium.launch(); g = b.new_page(viewport=dict(width=1080, height=1920)); g.goto('file://' + os.path.abspath('ov.html')); g.wait_for_timeout(600)
