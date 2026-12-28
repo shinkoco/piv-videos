@@ -2459,10 +2459,11 @@
   "file": "clips/2026-12-28/pf_001.mp4",
   "legende": "Metroid Ravenous : Samus se fait jeter sous terre, et ça commence le 28 janvier.",
   "hashtags_tiktok": "#jeuxvideo #actugaming #MetroidRavenous #nintendoswitch2 #trailer",
-  "zernio_id": "6b31fb796c9015b908e9293b",
+  "zernio_id": "6b323cc40dff31014040dc73",
   "buffer_youtube_id": null,
   "youtube_titre": null,
-  "note_youtube": "non publié sur YouTube : limite Buffer 1 post/jour atteinte ; report au 29/12 écarté (titre J-31 périmé)"
+  "note_youtube": "non publié sur YouTube : limite Buffer 1 post/jour atteinte ; report au 29/12 écarté (titre J-31 périmé)",
+  "question_fin": "Tu le prends ou pas ?"
  },
  {
   "date": "2026-12-28",
@@ -2472,13 +2473,15 @@
   "format": "compte_a_rebours",
   "jeu": "Until Dawn 2",
   "source": "-wjhso38sAY (PlayStation)",
-  "file": "clips/2026-12-28/pf_002.mp4",
+  "file": "clips/2026-12-28/pf_002_v2.mp4",
   "legende": "Until Dawn 2 : plus que 31 jours pour apprendre à dormir la lumière allumée.",
   "hashtags_tiktok": "#jeuxvideo #actugaming #UntilDawn2 #ps5 #trailer",
-  "zernio_id": "6b31fb7c6c9015b908e9294e",
+  "zernio_id": null,
   "buffer_youtube_id": null,
   "youtube_titre": null,
-  "note_youtube": "non publié sur YouTube (limite Buffer 1/jour)"
+  "note_youtube": "non publié sur YouTube (limite Buffer 1/jour)",
+  "note": "v1 retirée (prononciation), v2 en attente de validation",
+  "question_fin": "Dans ton panier ?"
  },
  {
   "date": "2026-12-28",
@@ -2495,6 +2498,7 @@
   "buffer_youtube_id": "6b323c7c5e47106afe628474",
   "youtube_titre": "3 jeux à ne pas manquer en février : Metro 2039, Tomb Raider, Fable",
   "youtube_heure": "2026-12-28 19:30",
-  "note": "v1 retirée (prononciation, marges), v2 validée par Mathieu"
+  "note": "v1 retirée (prononciation, marges), v2 validée par Mathieu",
+  "question_fin": "Tu prends lequel ?"
  }
 ]

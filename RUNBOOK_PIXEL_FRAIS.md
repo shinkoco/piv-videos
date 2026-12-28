@@ -68,3 +68,17 @@ Exemples VALIDÉS par Mathieu (à copier) : `tools/v7/exemples/court_nouveau_tra
 - `published.json` : ajoute {date, heure, format, jeu, source (id officiel), file, legende, hashtags, zernio_id, buffer_youtube_id, youtube_titre, "serie": "pixel_frais"}.
 - HUB `hub/piv.json` : relis-le, ne remplace que headline, summary, today, upcoming, notes (état des sources, vidéos du jour), alerts (racine, préfixe « PIXEL FRAIS : », UNIQUEMENT gros blocages). Jamais de chiffre inventé.
 - Commit + push. Réponse finale : UNE ligne « PIXEL FRAIS : OK » ; seulement en cas de gros blocage : 2-3 phrases (quoi, et ce que Mathieu doit faire, ex. lancer le script Mac).
+
+## §11 Question de fin : ROTATION obligatoire (vocabulaire supermarché)
+Ne jamais réutiliser la même question deux vidéos de suite. Piocher dans cette liste, en tournant (regarder la dernière utilisée dans published.json, champ "question_fin") :
+- Tu le mets dans ton panier ?
+- Tu l'achètes ou tu le reposes ?
+- Rayon coup de cœur ou rayon soldes ?
+- Tu passes en caisse ?
+- Tu le prends ou pas ?
+- Tu fais le plein ou tu passes ton tour ?
+- Ticket de caisse ou retour en rayon ?
+- Tu le gardes ou tu le rends ?
+- Tu attends la promo ?
+- Il finit dans ton caddie ?
+Pour une vidéo à plusieurs jeux : « Tu prends lequel ? », « Lequel finit dans ton panier ? », « Tu remplis ton caddie avec lequel ? », « Un seul en caisse : lequel ? ».
