@@ -1,0 +1,183 @@
+{
+ "out": "court_annonce_floue_scotch.mp4",
+ "vdir": "voix",
+ "vspeed": 1.07,
+ "srcdir": "sources",
+ "label_until": 1,
+ "tail": 1.8,
+ "label": "<style>.tp{position:absolute;left:-120px;width:1400px;height:132px;background:#ff3a1bf0;overflow:hidden;box-shadow:0 2px 3px #0006,0 14px 22px -4px #0009}.tp.a{transform:rotate(-4deg);color:#fff}.tp.b{transform:rotate(5deg);background:#fffffff2;color:#ff3a1b}.tp div{display:flex;align-items:center;gap:30px;height:100%;padding-left:182px;white-space:nowrap}.tp b{font-weight:900;font-size:98px;font-stretch:125%;letter-spacing:-4px}.tp span{font-weight:700;font-size:33px;margin-right:16px}.tp s{position:absolute;inset:0;background:linear-gradient(180deg,#fff7 0,#fff0 14%,#fff0 60%,#0002 92%,#0004),repeating-linear-gradient(91deg,#fff0 0 90px,#fff3 96px,#0002 104px,#fff0 120px 260px)}</style><div class=\"tp a nosafe\" style=\"top:190px\"><div><b>FRAGILE</b><span>date à confirmer</span><b>FRAGILE</b><span>date à confirmer</span><b>FRAGILE</b><span>date à confirmer</span><b>FRAGILE</b><span>date à confirmer</span></div><s></s></div><div class=\"tp b nosafe\" style=\"top:384px\"><div><b>FRAGILE</b><span>date à confirmer</span><b>FRAGILE</b><span>date à confirmer</span><b>FRAGILE</b><span>date à confirmer</span><b>FRAGILE</b><span>date à confirmer</span></div><s></s></div>",
+ "minis": [
+  {
+   "t": "UNTIL DAWN 2",
+   "a": "28 janv. 2027",
+   "b": "PS5"
+  }
+ ],
+ "lines": [
+  {
+   "shot": [
+    "untildawn2",
+    30.0,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "Plus que",
+    "words": [
+     "31 jours"
+    ],
+    "g": 0.3
+   },
+   "gap": 0.3
+  },
+  {
+   "shot": [
+    "untildawn2",
+    62.0,
+    656
+   ],
+   "silent": 1.8,
+   "ov": {},
+   "gap": 0
+  },
+  {
+   "shot": [
+    "untildawn2",
+    44.5,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Des chasseurs de fantômes,",
+    "b": "sur une île abandonnée.",
+    "bf": 0.45
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "untildawn2",
+    52.0,
+    656
+   ],
+   "silent": 1.6,
+   "ov": {},
+   "gap": 0,
+   "mini": 0
+  },
+  {
+   "shot": [
+    "untildawn2",
+    85.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Chaque choix peut",
+    "b": "coûter une vie.",
+    "bf": 0.45
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "untildawn2",
+    117.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Exclusivité",
+    "b": "PS5.",
+    "bf": 0.6
+   },
+   "mini": 0,
+   "gap": 0.6
+  },
+  {
+   "shot": [
+    "untildawn2",
+    97.0,
+    656
+   ],
+   "silent": 1.8,
+   "ov": {},
+   "gap": 0,
+   "mini": 0
+  },
+  {
+   "shot": [
+    "untildawn2",
+    127.0,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "Conseil : commence à",
+    "words": [
+     "dormir",
+     "dès maintenant."
+    ],
+    "g": 0.5
+   },
+   "mini": 0,
+   "gap": 0.3
+  },
+  {
+   "shot": [
+    "untildawn2",
+    135.0,
+    656
+   ],
+   "silent": 1.6,
+   "ov": {},
+   "gap": 0,
+   "mini": 0
+  },
+  {
+   "shot": [
+    "untildawn2",
+    105.0,
+    420,
+    150
+   ],
+   "ov": {}
+  }
+ ],
+ "end": {
+  "line": 9,
+  "pre": [
+   "J-31"
+  ],
+  "qwords": [
+   "Dans ton",
+   "panier ?"
+  ],
+  "q": [
+   9,
+   0.05
+  ],
+  "rows": [
+   [
+    "Sortie",
+    "28 janvier 2027",
+    [
+     9,
+     0.02
+    ]
+   ],
+   [
+    "Se joue sur",
+    "PS5",
+    [
+     9,
+     0.3
+    ]
+   ]
+  ]
+ },
+ "veq": "trame",
+ "vpitch": 1.03,
+ "vgain": 1.0,
+ "bed": 0.2
+}

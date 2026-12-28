@@ -89,3 +89,41 @@ Pour une vidéo à plusieurs jeux : « Tu prends lequel ? », « Lequel finit da
 - Instagram PIXEL FRAIS -> BUFFER, chaîne 6b329fbfff36e1dda215ed41 (business). PAS ENCORE utilisé par la tâche : attendre le feu vert de Mathieu (carrousels style A 4:5 + Reels).
 - Anciens ID HORS SERVICE : Zernio TikTok 6afc525031be0a779a30b36e et Buffer YouTube 6afa0f34ece6dfde5fd78fb8. Ne plus jamais les utiliser.
 - Ne jamais publier sur les autres comptes (TELLR TikTok Buffer 6b32a021ff36e1dda215f23a, Zernio TELLR/EN BOUCLE).
+
+## §13 EMBALLAGES (validés par Mathieu, 28/12/2026) — 5 styles, jamais l'étiquette de vêtement
+| Emballage | Vidéo (spec exemple tools/v7/exemples/) | Carrousel (kind de couverture) |
+|---|---|---|
+| 1 Papier (valeurs nutritionnelles) | V1 Nouveau trailer : court_nouveau_trailer.json | C1 Fiche produit : couv_papier |
+| 2 Autocollant de fruit | V4 Tout frais (jeu ANNONCÉ dans les 48 h) : court_tout_frais_autocollant.json, label = etiquettes.py autocollant TITRE "PRODUIT DE <ÉDITEUR>" "<mention>" | C6 Tout frais : couv_autocollant |
+| 3 Film plastique + points | V2 Compte à rebours : court_compte_a_rebours.json + dots.py | C2 Arrivages : couv_film |
+| 4 Ticket de caisse | V3 Prochaines sorties : long_prochaines_sorties.json | C3 Ticket de la semaine : couv_ticket + ticket ; C5 Rayon du mois : couv_rayon + calendrier |
+| 5 Scotch FRAGILE | V5 Annonce floue : court_annonce_floue_scotch.json, label = etiquettes.py scotch "date à confirmer" (ou "reporté") | C4 Annonce floue / report : couv_scotch |
+RÈGLE SCOTCH (Mathieu) : uniquement les ANNONCES OFFICIELLES FLOUES (jeu annoncé sans date, « prévu en 2028 », fenêtre vague) et les REPORTS officiels. JAMAIS une rumeur, jamais une fuite (« leak »), jamais une info dont on n'est pas sûr. Mentions : « date à confirmer », « reporté », « sans date ».
+Les exemples V4/V5 reprennent la structure d'Until Dawn 2 : n'en copie que la construction et le label, jamais le texte.
+
+## §14 CARROUSELS (format UNIQUE 4:5, 1080x1350, TikTok mode photo + Instagram)
+- Générateur : python3 tools/carrousel/carrousel.py spec.json dossier/ (doc en tête du fichier). Exemples : tools/carrousel/exemples/*.json (remplace IMG/ par tes images).
+- Images = captures de trailers officiels (ffmpeg -ss T -i trailer.mp4 -frames:v 1), choisies sur planche, nettes, sans texte incrusté.
+- 4 à 7 images : couverture (emballage) → 1 à 5 images intérieures « photo » / « ticket » / « calendrier » → « fin » (question en rotation §11).
+- ZONE SÛRE déjà dans le générateur (droite 170 px, bas 260 px) : ne pas la modifier. Regarde CHAQUE image avant envoi (texte coupé, chevauchement = refaire).
+- Faits vérifiés comme pour les vidéos (§5). Rien d'inventé ; les % pince-sans-rire de l'étiquette papier sont de l'humour évident (comme dans les vidéos).
+- Publication : BUFFER, mêmes images aux deux endroits.
+  · TikTok 6b329fe6ff36e1dda215ef35 : upload_asset de chaque PNG (URL raw au commit) puis create_post avec assets [{image:{id}}...] (max 35), metadata.tiktok.isAiGenerated true.
+  · Instagram 6b329fbfff36e1dda215ed41 : même assets (max 10 images), metadata.instagram {type:"post", shouldShareToFeed:true}, schedulingType automatic.
+  · Légende : 3 lignes + 5 hashtags (TikTok) / mêmes lignes + 5 hashtags (Instagram), sans lien.
+
+## §15 CALENDRIER ÉDITORIAL (validé 28/12/2026) — chaque contenu fait une fois, publié partout
+Vidéos (9:16) : TikTok (Buffer) + Instagram Reels (Buffer 6b329fbfff36e1dda215ed41, metadata.instagram {type:"reel", shouldShareToFeed:true}) + YouTube (Zernio).
+Carrousels (4:5) : TikTok + Instagram (Buffer). Jamais sur YouTube.
+| Jour | 12:00 vidéo | 18:30 vidéo | 17:00 carrousel | Soir |
+|---|---|---|---|---|
+| Lundi | V1/V2/V4 | V1/V2/V4 | C2 Arrivages de la semaine | 20:30 V3 Catalogue |
+| Mardi | V1/V2/V4 | V1/V2/V4 | C1 Fiche produit | – |
+| Mercredi | V1/V2/V4 | V5 Annonce floue (scotch) si une annonce floue/report réel, sinon V1/V2 | C4 Annonce floue / report (si matière, sinon C1) | – |
+| Jeudi | V1/V2/V4 | V1/V2/V4 | C1 Fiche produit | 20:30 V3 Catalogue |
+| Vendredi | V1/V2/V4 | V1/V2/V4 | C1 Fiche produit (jeu qui sort ce jour ou le week-end) | – |
+| Samedi | V1/V2/V4 | – | – | – |
+| Dimanche | – | – | C3 Ticket de la semaine | – |
+Dernier jour du mois : C5 Rayon du mois remplace le carrousel du jour. Jeu annoncé dans les 48 h : V4 Tout frais (autocollant) prioritaire, et C6 Tout frais peut remplacer un C1.
+Priorités vidéo : V4 (annonce fraîche) > V1 (nouveau trailer) > V2 (compte à rebours, J-30, J-7, J-1 en priorité). Jamais le même jeu deux fois le même jour, tous formats confondus.
+Créneaux YouTube (Zernio) : vidéos de 12:00 → 19:30, de 18:30 → 21:15, V3 → 20:15. Instagram Reels : mêmes heures que TikTok.
