@@ -127,3 +127,9 @@ Carrousels (4:5) : TikTok + Instagram (Buffer). Jamais sur YouTube.
 Dernier jour du mois : C5 Rayon du mois remplace le carrousel du jour. Jeu annoncé dans les 48 h : V4 Tout frais (autocollant) prioritaire, et C6 Tout frais peut remplacer un C1.
 Priorités vidéo : V4 (annonce fraîche) > V1 (nouveau trailer) > V2 (compte à rebours, J-30, J-7, J-1 en priorité). Jamais le même jeu deux fois le même jour, tous formats confondus.
 Créneaux YouTube (Zernio) : vidéos de 12:00 → 19:30, de 18:30 → 21:15, V3 → 20:15. Instagram Reels : mêmes heures que TikTok.
+
+## §16 PREMIER COMMENTAIRE (Mathieu, 28/12/2026)
+- YouTube (Zernio) : TOUJOURS platformSpecificData.firstComment = une vraie question liée au jeu (sans lien, sans « abonne-toi »), ex. « Tu l'attends depuis combien de temps ? ». Zernio le publie depuis la chaîne juste après la vidéo.
+- Instagram (Buffer) : metadata.instagram.firstComment avec la même question. Si Buffer refuse (option payante), publie sans et note-le dans published.json.
+- TikTok : pas de premier commentaire possible par l'API → rien.
+- Épingler : l'API YouTube ne permet pas d'épingler ; le commentaire reste le premier de la chaîne. (Mathieu peut l'épingler à la main s'il veut.)
