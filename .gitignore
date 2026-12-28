@@ -1,3 +1,7 @@
 __pycache__/
 *.wav
 _build/
+
+# trailers sources téléchargés depuis la Release "sources" (ne pas versionner)
+sources/*.mp4
+sources/*.info.json
