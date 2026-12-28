@@ -1,0 +1,383 @@
+{
+ "out": "pf_003_v2.mp4",
+ "vdir": "voix",
+ "srcdir": "/home/claude/src7",
+ "label_until": 3,
+ "tail": 2.6,
+ "label": "<div class=k style='transform:rotate(1.6deg)'><h2>Ça sort bientôt</h2><u></u><div class=l><span>METRO 2039</span><span>04.02</span></div><div class=l><span>TOMB RAIDER</span><span>12.02</span></div><div class=l><span>FABLE</span><span>23.02</span></div><u></u><div class=l><span><b>3 JEUX</b></span><span><b>20 J</b></span></div><div class=l><span>SOMMEIL</span><span>−90 h</span></div><u></u><div class=bar></div><em>Ni repris, ni échangé.</em><div class=tx style='background-image:url(ASSETS/crumple.png)'></div></div>",
+ "minis": [
+  {
+   "t": "METRO 2039",
+   "a": "4 févr. 2027",
+   "b": "PS5, Xbox, PC"
+  },
+  {
+   "t": "TOMB RAIDER",
+   "a": "12 févr. 2027",
+   "b": "PS5, Xbox, Switch 2, PC"
+  },
+  {
+   "t": "FABLE",
+   "a": "23 févr. 2027",
+   "b": "Xbox, PS5, PC"
+  }
+ ],
+ "lines": [
+  {
+   "shot": [
+    "metro2039",
+    92.5,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "Rien qu’en février",
+    "words": [
+     "3 gros",
+     "jeux"
+    ],
+    "g": 0.55
+   }
+  },
+  {
+   "shot": [
+    "tombraider",
+    25.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Ton calendrier",
+    "b": "est prévenu.",
+    "bf": 0.4
+   }
+  },
+  {
+   "shot": [
+    "fable",
+    160,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "",
+    "b": "Voici le programme.",
+    "bf": 0
+   },
+   "gap": 0.9
+  },
+  {
+   "shot": [
+    "metro2039",
+    12.0,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "1. Le 4 février",
+    "words": [
+     "Metro",
+     "2039"
+    ],
+    "g": 0.15
+   },
+   "gap": 0.5
+  },
+  {
+   "shot": [
+    "metro2039",
+    163.5,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Le métro de Moscou,",
+    "b": "après l’apocalypse nucléaire.",
+    "bf": 0.5
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "metro2039",
+    29.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Les derniers survivants",
+    "b": "vivent dans les tunnels.",
+    "bf": 0.5
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "metro2039",
+    128.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Bonne nouvelle :",
+    "b": "le loyer est raisonnable.",
+    "bf": 0.4
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "metro2039",
+    211.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Prévoir un",
+    "b": "masque à gaz.",
+    "bf": 0.5
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "metro2039",
+    226.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Sur",
+    "b": "PS5, Xbox et PC.",
+    "bf": 0.1
+   },
+   "mini": 0,
+   "gap": 1.4
+  },
+  {
+   "shot": [
+    "tombraider",
+    34.7,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "2. Le 12 février",
+    "words": [
+     "Tomb",
+     "Raider"
+    ],
+    "g": 0.15
+   },
+   "gap": 0.5
+  },
+  {
+   "shot": [
+    "tombraider",
+    46.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Le tout premier, celui de 1996,",
+    "b": "refait à neuf.",
+    "bf": 0.75
+   },
+   "mini": 1
+  },
+  {
+   "shot": [
+    "tombraider",
+    20.3,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Lara reçoit",
+    "b": "une mystérieuse boîte.",
+    "bf": 0.4
+   },
+   "mini": 1
+  },
+  {
+   "shot": [
+    "tombraider",
+    7.6,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Elle aurait dû",
+    "b": "refuser le colis.",
+    "bf": 0.45
+   },
+   "mini": 1,
+   "gap": 0.7
+  },
+  {
+   "shot": [
+    "tombraider",
+    29.0,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Au menu : pièges, énigmes",
+    "b": "et bêtes pas commodes.",
+    "bf": 0.55
+   },
+   "mini": 1
+  },
+  {
+   "shot": [
+    "tombraider",
+    51.5,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Sur",
+    "b": "PS5, Xbox, Switch 2 et PC.",
+    "bf": 0.1
+   },
+   "mini": 1,
+   "gap": 1.4
+  },
+  {
+   "shot": [
+    "fable",
+    60,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "3. Le 23 février",
+    "words": [
+     "Fable"
+    ],
+    "g": 0.15
+   },
+   "gap": 0.5
+  },
+  {
+   "shot": [
+    "fable",
+    140,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Des monstres, des épées,",
+    "b": "de la magie.",
+    "bf": 0.6
+   },
+   "mini": 2
+  },
+  {
+   "shot": [
+    "fable",
+    100,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Et toujours cet humour",
+    "b": "très british.",
+    "bf": 0.55
+   },
+   "mini": 2
+  },
+  {
+   "shot": [
+    "fable",
+    20,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Une grande aventure",
+    "b": "en monde ouvert.",
+    "bf": 0.5
+   },
+   "mini": 2
+  },
+  {
+   "shot": [
+    "fable",
+    80,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Sur",
+    "b": "Xbox, PS5 et PC.",
+    "bf": 0.1
+   },
+   "mini": 2,
+   "gap": 0.9
+  },
+  {
+   "shot": [
+    "fable",
+    150,
+    420,
+    120
+   ],
+   "ov": {}
+  },
+  {
+   "shot": [
+    "fable",
+    150,
+    656
+   ],
+   "ov": {}
+  }
+ ],
+ "end": {
+  "line": 20,
+  "pre": [
+   "Récap"
+  ],
+  "qwords": [
+   "Tu prends",
+   "lequel ?"
+  ],
+  "q": [
+   21,
+   0.1
+  ],
+  "rowsize": 40,
+  "rows": [
+   [
+    "04.02 · Metro 2039",
+    "PS5, Xbox, PC",
+    [
+     20,
+     0.2
+    ]
+   ],
+   [
+    "12.02 · Tomb Raider",
+    "PS5, Xbox, Switch 2, PC",
+    [
+     20,
+     0.55
+    ]
+   ],
+   [
+    "23.02 · Fable",
+    "Xbox, PS5, PC",
+    [
+     20,
+     0.8
+    ]
+   ]
+  ]
+ },
+ "veq": "trame",
+ "vspeed": 1.07,
+ "vpitch": 1.03,
+ "vgain": 1.0,
+ "bed": 0.2
+}
