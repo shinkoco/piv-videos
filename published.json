@@ -2447,5 +2447,53 @@
    "tiktok": "6b2ca93e25264c98f12e2d72",
    "youtube": "6b2ca96219ced2050a93088d"
   }
+ },
+ {
+  "date": "2026-12-28",
+  "serie": "pixel_frais",
+  "hashtags": {},
+  "heure": "12:00",
+  "format": "compte_a_rebours",
+  "jeu": "Metroid Ravenous",
+  "source": "q56cEFowUgQ (Nintendo, via The Game Awards)",
+  "file": "clips/2026-12-28/pf_001.mp4",
+  "legende": "Metroid Ravenous : Samus se fait jeter sous terre, et ça commence le 28 janvier.",
+  "hashtags_tiktok": "#jeuxvideo #actugaming #MetroidRavenous #nintendoswitch2 #trailer",
+  "zernio_id": "6b31fb796c9015b908e9293b",
+  "buffer_youtube_id": null,
+  "youtube_titre": null,
+  "note_youtube": "non publié sur YouTube : limite Buffer 1 post/jour atteinte ; report au 29/12 écarté (titre J-31 périmé)"
+ },
+ {
+  "date": "2026-12-28",
+  "serie": "pixel_frais",
+  "hashtags": {},
+  "heure": "18:30",
+  "format": "compte_a_rebours",
+  "jeu": "Until Dawn 2",
+  "source": "-wjhso38sAY (PlayStation)",
+  "file": "clips/2026-12-28/pf_002.mp4",
+  "legende": "Until Dawn 2 : plus que 31 jours pour apprendre à dormir la lumière allumée.",
+  "hashtags_tiktok": "#jeuxvideo #actugaming #UntilDawn2 #ps5 #trailer",
+  "zernio_id": "6b31fb7c6c9015b908e9294e",
+  "buffer_youtube_id": null,
+  "youtube_titre": null,
+  "note_youtube": "non publié sur YouTube (limite Buffer 1/jour)"
+ },
+ {
+  "date": "2026-12-28",
+  "serie": "pixel_frais",
+  "hashtags": {},
+  "heure": "20:30",
+  "format": "prochaines_sorties",
+  "jeu": "Metro 2039 / Tomb Raider Legacy of Atlantis / Fable",
+  "source": "MSdghdelbAw (metrovideogame), HTFkfCmkmlI (Nintendo of America), 3iW1i78zFvk (XBOX)",
+  "file": "clips/2026-12-28/pf_003.mp4",
+  "legende": "Metro 2039, Tomb Raider, Fable : février est chargé, ton calendrier aussi.",
+  "hashtags_tiktok": "#jeuxvideo #actugaming #sortiesgaming #ps5 #xboxseriesx",
+  "zernio_id": "6b31fb7ef3862af5c96e43c8",
+  "buffer_youtube_id": "6b31fb9dd04507edc8cb7940",
+  "youtube_titre": "3 jeux à ne pas manquer en février : Metro 2039, Tomb Raider, Fable",
+  "youtube_heure": "2026-12-28 19:30"
  }
 ]

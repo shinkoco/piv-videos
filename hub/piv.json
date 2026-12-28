@@ -1,28 +1,38 @@
 {
- "updated": "2026-12-27T06:05",
- "date_label": "25/12/2026",
+ "updated": "2026-12-28T07:10",
+ "date_label": "28/12/2026",
  "alerts": [],
  "channel": {
-  "name": "Partners in Vice",
+  "name": "PIXEL FRAIS",
   "headline": [
-   "Lundi 21/12 : 3 TikTok programmés (Antoine Daniel, Michou, classement 3 créateurs)",
-   "2 Shorts YouTube placés les 22 et 23/12"
+   "Lundi 28/12 : 3 TikTok programmés (Metroid Ravenous J-31, Until Dawn 2 J-31, prochaines sorties)",
+   "1 Short YouTube programmé (prochaines sorties, 19:30)"
   ],
-  "summary": "Court de midi : Antoine Daniel transfère 400 000 $ sur son compte épargne. Court de 18 h : Michou et le bruit qui finit par une coupure. Long de 21 h : classement « Quand ça part en vrille » (n°3 Antoine Daniel, n°2 Berlu, n°1 Hctuan, 69 s).",
+  "summary": "Court de 12:00 : Metroid Ravenous (28/01/2027, Switch 2). Court de 18:30 : Until Dawn 2 (28/01/2027, PS5). Long de 20:30 : Metro 2039 (04/02), Tomb Raider Legacy of Atlantis (12/02), Fable (23/02). Voix clonée, trailers officiels.",
   "followers": 64,
-  "today": [],
-  "upcoming": [
+  "today": [
    {
-    "date": "2026-12-24 20:05",
-    "platform": "YouTube",
-    "title": "Short Wankil / L'Extra"
+    "time": "12:00",
+    "platform": "TikTok",
+    "title": "Metroid Ravenous J-31"
    },
    {
-    "date": "2026-12-25 21:10",
+    "time": "18:30",
+    "platform": "TikTok",
+    "title": "Until Dawn 2 J-31"
+   },
+   {
+    "time": "19:30",
     "platform": "YouTube",
-    "title": "Short Michou (platine)"
+    "title": "3 jeux à ne pas manquer en février"
+   },
+   {
+    "time": "20:30",
+    "platform": "TikTok",
+    "title": "Prochaines sorties (long)"
    }
   ],
+  "upcoming": [],
   "trend": {
    "labels": [
     "14/12",
@@ -2528,11 +2538,11 @@
    ]
   },
   "notes": [
-   "27/12 : aucune vidéo (direction v5) : meilleur clip Twitch des dernières 24 h à 13 vues (IShowSpeed), rien de chaud, rien publié, rien programmé.",
-   "Sources YouTube : 8 en release (07-10/12), contrôle des vues : Guavamations 522 k vues mais 37 jours (non chaude) ; les autres non chaudes ; todo.txt déjà à 11 en attente, aucune ajoutée.",
-   "Posts TikTok en erreur : 3 anciens du 19-20/12 (Anyme, Spam_risk_too_many_pending_share), non rejoués (moments périmés). Aucun échec depuis.",
-   "Bilan du 26/12 (ANALYSES/2026-12-26-nouvel-axe.md) : recommandation d'arrêter PIV ; décision de Mathieu attendue (test v5 jusqu'au 04/01).",
-   "À corriger : transcription faster-whisper à retester avant le prochain clip nécessitant une citation."
+   "28/12 : première journée PIXEL FRAIS. 3 vidéos montées (20,6 s, 20,5 s, 66,4 s), voix clonée vérifiée, écrans de fin contrôlés.",
+   "YouTube (Buffer) : limite « 1 post par jour » atteinte (2e post refusé), les 2 courts n'ont pas pu être programmés le soir ; Metroid reporté au 29/12 puis supprimé (le titre « 31 jours » aurait été périmé). Until Dawn 2 TikTok seulement.",
+   "Sources en Release : witcher4, gowlaufey, kh4, fable, untildawn2, metroid, metro2039, tombraider (trailers officiels vérifiés par oembed). Utilisés aujourd'hui : metroid, untildawn2, metro2039, tombraider, fable. Aucune nouvelle ligne ajoutée à todo.txt (pas d'identifiant de trailer vérifié).",
+   "À vérifier : date de God of War Laufey (16/02/2027 selon Game Informer, mais 20/05/2027 sur la fiche) : non utilisé.",
+   "Buffer : aucun post YouTube en erreur ce matin."
   ],
   "analyses": [
    {
