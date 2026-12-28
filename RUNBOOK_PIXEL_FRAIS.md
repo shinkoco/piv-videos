@@ -82,3 +82,10 @@ Ne jamais réutiliser la même question deux vidéos de suite. Piocher dans cett
 - Tu attends la promo ?
 - Il finit dans ton caddie ?
 Pour une vidéo à plusieurs jeux : « Tu prends lequel ? », « Lequel finit dans ton panier ? », « Tu remplis ton caddie avec lequel ? », « Un seul en caisse : lequel ? ».
+
+## §12 NOUVELLE RÉPARTITION DES OUTILS (28/12/2026, FAIT FOI, remplace les ID des §8 et §8 bis)
+- TikTok PIXEL FRAIS -> BUFFER, chaîne 6b329fe6ff36e1dda215ef35 (organisation 6afa0ec6b734c24f5af94d04). create_post schedulingType automatic, mode customScheduled, metadata.tiktok.isAiGenerated = true. Vidéo : upload_asset avec l'URL raw (de préférence l'URL au commit). Limites Buffer gratuit : 10 posts en attente par chaîne.
+- YouTube PIXEL FRAIS -> ZERNIO, compte 6b32a06794d42f4c03f34b7a. call_tool posts_create_post : scheduledFor + timezone Europe/Paris, platforms [{platform youtube, accountId, platformSpecificData {title, visibility public, madeForKids false, containsSyntheticMedia true, categoryId "20"}}], mediaItems [{type video, url raw}]. Plus de limite Buffer de 2 vidéos/jour.
+- Instagram PIXEL FRAIS -> BUFFER, chaîne 6b329fbfff36e1dda215ed41 (business). PAS ENCORE utilisé par la tâche : attendre le feu vert de Mathieu (carrousels style A 4:5 + Reels).
+- Anciens ID HORS SERVICE : Zernio TikTok 6afc525031be0a779a30b36e et Buffer YouTube 6afa0f34ece6dfde5fd78fb8. Ne plus jamais les utiliser.
+- Ne jamais publier sur les autres comptes (TELLR TikTok Buffer 6b32a021ff36e1dda215f23a, Zernio TELLR/EN BOUCLE).
