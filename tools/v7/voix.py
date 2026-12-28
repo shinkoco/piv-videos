@@ -20,8 +20,14 @@ L = json.load(open(a.lignes)); os.makedirs(a.out, exist_ok=True)
 snap = glob.glob(os.path.expanduser('~/.cache/huggingface/hub/models--Qwen--Qwen3-TTS-12Hz-0.6B-Base/snapshots/*/'))
 mid = snap[0] if snap else "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
 m = Qwen3TTSModel.from_pretrained(mid, device_map="cpu", dtype=torch.bfloat16)
+import re
+# Dictionnaire de prononciation, appliqué AUTOMATIQUEMENT à chaque phrase (ajouter ici chaque nouveau titre).
+PRON = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'prononciation.json'), encoding='utf-8'))
+def pron(t):
+    for k in sorted(PRON, key=len, reverse=True): t = re.sub(r'(?i)\b' + re.escape(k) + r'\b', PRON[k], t)
+    return t
 for i, t in enumerate(L):
-    t = t[0] if isinstance(t, list) else t
+    t = pron(t[0] if isinstance(t, list) else t)
     if a.only and i not in a.only: continue
     torch.manual_seed(a.seed)
     w, sr = m.generate_voice_clone(text=t, language="French", ref_audio=ref, ref_text=rt)
