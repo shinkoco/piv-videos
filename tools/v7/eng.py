@@ -67,7 +67,7 @@ for i, l in enumerate(L):
 sfx = [(slap, 0, .5)] + [(hit, g, .6) for g in G.values()] + [(paper, cut[S['label_until']] - .18, .5)]
 for fn, t0, g in sfx: x = fn(); add(fx, x / abs(x).max(), max(0, t0), g)
 env = np.convolve(np.abs(voice), np.ones(9600) / 9600, 'same'); duck = 1 - .78 * np.clip(env / .05, 0, 1)
-bed = bed / (np.percentile(np.abs(bed), 99.5) + 1e-9) * S.get('bed', .30) * duck * (1 + .6 * (env < .004))
+bed = bed / (np.percentile(np.abs(bed), 99.5) + 1e-9) * S.get('bed', .30) * duck * (1 + S.get('ouvert', .6) * (env < .004))
 out = np.tanh((voice + fx + bed) * 1.05); out[-4800:] *= np.linspace(1, 0, 4800); sf.write('a.wav', np.stack([out] * 2, 1), SR)
 # ---------- habillage
 sh = 'text-shadow:0 2px 18px #0009'; X = lambda p=AS+'paper.png': f'<div class=tx style="background-image:url({p})"></div>'

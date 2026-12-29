@@ -148,7 +148,7 @@ But : donner envie de jouer. La bande-annonce TOURNE, avec son propre son ; la v
 - Durée 70 à 150 s (jamais moins de 61 s : seuil des programmes de rémunération TikTok/YouTube).
 - Construction (spec copiée de court_nouveau_trailer.json, emballage papier, ou autocollant si annonce < 48 h) :
   1. Accroche voix (1-2 phrases) + étiquette, 6-8 s.
-  2. LE TRAILER : longues lignes "silent" (respirations) de 5 à 10 s chacune, plans dans l'ordre du trailer, "bed" monté à 0.9-1.0 pendant ces lignes pour entendre musique et dialogues du trailer ; au maximum 3 courtes phrases de voix glissées entre les moments forts (ce qu'on vient de voir, ce qu'on apprend), jamais par-dessus un dialogue du trailer.
+  2. LE TRAILER : longues lignes "silent" (respirations) de 5 à 10 s chacune, plans dans l'ordre du trailer, son du trailer bien ouvert hors voix : mettre "ouvert": 3.5 dans la spec (bed 0.20 × 4.5 ≈ 0.9 quand la voix se tait ; défaut 0.6) pour entendre musique et dialogues du trailer ; au maximum 3 courtes phrases de voix glissées entre les moments forts (ce qu'on vient de voir, ce qu'on apprend), jamais par-dessus un dialogue du trailer.
   3. Fiche finale (date, plateformes, question en rotation), 6-8 s.
 - Gros titres et sous-titres rares pendant le trailer (laisser respirer l'image) ; plans choisis sur planche : les plus beaux, variés (paysages, combat, personnages, gameplay), jamais un logo ou un écran de texte du trailer en plein cadre.
 - CALENDRIER : 1 V6 par jour, en alternance avec les courts (créneau 18:30 un jour, 12:00 le lendemain), compte comme la « vraie bande-annonce » du jour (§17.3). Lundi et jeudi, le V3 Catalogue reste aussi (>60 s, 3 jeux).
