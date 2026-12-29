@@ -27,6 +27,11 @@ def html(s, S):
     if t == 'trailer':
         sub = s.get('sub'); st = f"<div style='position:absolute;left:110px;bottom:100px;font:500 54px/1.2 Arch;text-shadow:0 3px 14px #000,0 0 4px #000'>{sub[0]}<br><b style='font-weight:900'>{sub[1]}</b></div>" if sub else ''
         return B + LG + band(J[s['jeu']]) + st
+    if t == 'fiche':
+        rows = ''.join(f"<div style='display:flex;justify-content:space-between;gap:30px;font:500 36px Arch;padding:16px 0;border-bottom:3px solid #000'><span>{a}</span><b style='text-align:right'>{b}</b></div>" for a, b in s['rows'])
+        return B + f"<div style='position:absolute;inset:0;background:#000a'></div>{LG}<div style='position:absolute;left:110px;top:150px;width:900px;background:#fff;color:#000;padding:44px 50px 40px;box-shadow:0 26px 46px -6px #000b'><div style='font:800 30px Arch;letter-spacing:4px'>{s.get('kicker','CE QU’ON SAIT')}</div><div style='font:900 84px/.95 Arch;font-stretch:125%;letter-spacing:-3px;margin:14px 0 22px'>{J[s['jeu']]['t']}</div><div style='height:10px;background:#000'></div>{rows}</div>"
+    if t == 'verdict':
+        return B + f"<div style='position:absolute;inset:0;background:#0009'></div>{LG}" + band(J[s['jeu']]) + f"<div style='position:absolute;left:110px;top:330px;transform:rotate(-5deg);border:12px solid #fff;padding:26px 44px;font:900 140px/1 Arch;font-stretch:125%;letter-spacing:2px'>{s['tampon']}</div><div style='position:absolute;left:120px;top:600px;font:800 34px Arch;letter-spacing:4px'>VERDICT PANIER</div><div style='position:absolute;left:120px;top:660px;font:500 52px/1.2 Arch;max-width:1300px'>{s.get('texte','')}</div>"
     if t == 'fin':
         rows = ''.join(f"<div style='display:flex;justify-content:space-between;font:500 32px Arch;padding:12px 0;border-bottom:3px solid #000'><span>{a}</span><b>{b}</b></div>" for a, b in S['fin_rows'])
         return B + f"<div style='position:absolute;left:0;top:0;bottom:0;width:1060px;background:#fff;color:#000;padding:90px 110px'><div style='font:900 96px/.92 Arch;font-stretch:125%;letter-spacing:-4px'>{S['question']}</div><div style='height:12px;background:#000;margin:36px 0 6px'></div>{rows}<img src={R}/brand/pixelfrais_logo_noir.png style='position:absolute;left:110px;bottom:60px;width:260px'></div>"
@@ -43,8 +48,9 @@ def main(spec, out):
         v = f"{S['vdir']}/{s['v']}.wav" if 'v' in s else None
         d = s.get('d') or (dur(v) + 1.4 if v else 4)
         if s['t'] == 'fin': d = max(d, (dur(v) if v else 0) + 4)
-        src = f"{S['srcdir']}/{s['src']}.mp4"; dark = s['t'] in ('intro', 'chapitre', 'fin')
-        vf = f"[0:v]scale=1920:1080,setsar=1,fps=30{',eq=brightness=-0.08' if dark else ''}[b];[1:v]format=rgba,fade=t=in:st=0:d=0.35:alpha=1[o];[b][o]overlay=0:0,format=yuv420p[v]"
+        if s['t'] == 'trailer' and v and 'd' not in s: d = max(d, S.get('dmin_trailer', 0))  # la bande-annonce continue après la phrase
+        src = f"{S['srcdir']}/{s['src']}.mp4"; dark = s['t'] in ('intro', 'chapitre', 'fin', 'fiche', 'verdict')
+        vf = f"[0:v]scale=1920:1080,setsar=1,fps=30{',eq=brightness=-0.08' + (',gblur=sigma=14' if s['t'] in ('fiche','verdict') else '') if dark else ''}[b];[1:v]format=rgba,fade=t=in:st=0:d=0.35:alpha=1[o];[b][o]overlay=0:0,format=yuv420p[v]"
         vol = 0.25 if (v or dark) else 0.95
         if v: af = f"[0:a]volume={vol},aresample=48000[t];[2:a]aresample=48000,adelay=500|500,volume=1.6[vo];[t][vo]amix=inputs=2:duration=first:normalize=0[a]"
         else: af = f"[0:a]volume={vol},aresample=48000[a]"

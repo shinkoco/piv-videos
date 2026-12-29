@@ -1,33 +1,592 @@
-{"srcdir":"sources","vdir":"voix","kicker":"LE RÉCAP PIXEL FRAIS","gros":"5 JEUX<br>EN RAYON","ticket":"5 JEUX · HIVER 2027",
-"sommaire":[["METROID RAVENOUS","28.01"],["UNTIL DAWN 2","28.01"],["METRO 2039","04.02"],["TOMB RAIDER","12.02"],["FABLE","23.02"]],
-"jeux":[
- {"t":"METROID RAVENOUS","date":"28 janv. 2027","plat":"Switch 2","rows":[["Sortie","28.01.27"],["Sur","Switch 2"]]},
- {"t":"UNTIL DAWN 2","date":"28 janv. 2027","plat":"PS5","rows":[["Sortie","28.01.27"],["Sur","PS5"]]},
- {"t":"METRO 2039","date":"4 févr. 2027","plat":"PS5 · Xbox · PC","rows":[["Sortie","04.02.27"],["Sur","PS5, Xbox, PC"]]},
- {"t":"TOMB RAIDER","date":"12 févr. 2027","plat":"PS5 · Xbox · Switch 2 · PC","rows":[["Sortie","12.02.27"],["Sur","PS5, Xbox, Switch 2, PC"]]},
- {"t":"FABLE","date":"23 févr. 2027","plat":"Xbox · PS5 · PC","rows":[["Sortie","23.02.27"],["Sur","Xbox, PS5, PC"]]}],
-"question":"LEQUEL FINIT<br>DANS TON<br>PANIER ?",
-"fin_rows":[["28.01 · Metroid Ravenous","Switch 2"],["28.01 · Until Dawn 2","PS5"],["04.02 · Metro 2039","PS5, Xbox, PC"],["12.02 · Tomb Raider","PS5, Xbox, Switch 2, PC"],["23.02 · Fable","Xbox, PS5, PC"]],
-"segments":[
- {"t":"intro","src":"metro2039","a":160,"v":0},
- {"t":"chapitre","src":"metroid","a":24,"v":1,"jeu":0,"n":1,"titre":"METROID<br>RAVENOUS","mention":"Peut contenir des traces de Samus."},
- {"t":"trailer","src":"metroid","a":28,"d":16,"v":2,"jeu":0,"sub":["Samus revient en 2D,","jetée sous terre dès le début."]},
- {"t":"trailer","src":"metroid","a":44,"d":30,"jeu":0},
- {"t":"trailer","src":"metroid","a":74,"d":26,"v":3,"jeu":0,"sub":["Le 28 janvier,","sur Switch 2."]},
- {"t":"chapitre","src":"untildawn2","a":30,"v":4,"jeu":1,"n":2,"titre":"UNTIL<br>DAWN 2","mention":"Ne pas consommer seul la nuit."},
- {"t":"trailer","src":"untildawn2","a":34,"d":24,"v":5,"jeu":1,"sub":["Des chasseurs de fantômes,","sur l'île d'Akishima."]},
- {"t":"trailer","src":"untildawn2","a":58,"d":32,"jeu":1},
- {"t":"trailer","src":"untildawn2","a":100,"d":30,"v":6,"jeu":1,"sub":["Chaque choix peut coûter une vie.","Exclusivité PS5, le 28 janvier."]},
- {"t":"chapitre","src":"metro2039","a":28,"v":7,"jeu":2,"n":3,"titre":"METRO<br>2039","mention":"Peut contenir des traces de radiations."},
- {"t":"trailer","src":"metro2039","a":30,"d":30,"v":8,"jeu":2,"sub":["Retour dans le métro de Moscou,","après l'apocalypse nucléaire."]},
- {"t":"trailer","src":"metro2039","a":60,"d":40,"jeu":2},
- {"t":"trailer","src":"metro2039","a":124,"d":36,"v":9,"jeu":2,"sub":["Le 4 février,","sur PS5, Xbox et PC."]},
- {"t":"chapitre","src":"tombraider","a":29,"v":10,"jeu":3,"n":4,"titre":"LEGACY OF<br>ATLANTIS","mention":"Traces d'Atlantide possibles."},
- {"t":"trailer","src":"tombraider","a":1,"d":14,"v":11,"jeu":3,"sub":["L'aventure de 1996,","refaite à neuf."]},
- {"t":"trailer","src":"tombraider","a":19,"d":35,"v":12,"jeu":3,"sub":["Le 12 février,","sur PS5, Xbox, Switch 2 et PC."]},
- {"t":"chapitre","src":"fable","a":5,"v":13,"jeu":4,"n":5,"titre":"FABLE","mention":"Peut contenir de l'humour britannique."},
- {"t":"trailer","src":"fable","a":60,"d":35,"v":14,"jeu":4,"sub":["Des monstres, de la magie,","et cet humour très british."]},
- {"t":"trailer","src":"fable","a":95,"d":35,"jeu":4},
- {"t":"trailer","src":"fable","a":130,"d":22,"v":15,"jeu":4,"sub":["Le 23 février,","sur Xbox, PS5 et PC."]},
- {"t":"fin","src":"fable","a":122,"v":16}
-]}
+{
+ "srcdir": "sources",
+ "vdir": "voix",
+ "kicker": "LE RÉCAP PIXEL FRAIS",
+ "gros": "5 JEUX<br>EN RAYON",
+ "ticket": "5 JEUX · HIVER 2027",
+ "sommaire": [
+  [
+   "METROID RAVENOUS",
+   "28.01"
+  ],
+  [
+   "UNTIL DAWN 2",
+   "28.01"
+  ],
+  [
+   "METRO 2039",
+   "04.02"
+  ],
+  [
+   "TOMB RAIDER",
+   "12.02"
+  ],
+  [
+   "FABLE",
+   "23.02"
+  ]
+ ],
+ "jeux": [
+  {
+   "t": "METROID RAVENOUS",
+   "date": "28 janv. 2027",
+   "plat": "Switch 2",
+   "rows": [
+    [
+     "Sortie",
+     "28.01.27"
+    ],
+    [
+     "Sur",
+     "Switch 2"
+    ]
+   ]
+  },
+  {
+   "t": "UNTIL DAWN 2",
+   "date": "28 janv. 2027",
+   "plat": "PS5",
+   "rows": [
+    [
+     "Sortie",
+     "28.01.27"
+    ],
+    [
+     "Sur",
+     "PS5"
+    ]
+   ]
+  },
+  {
+   "t": "METRO 2039",
+   "date": "4 févr. 2027",
+   "plat": "PS5 · Xbox · PC",
+   "rows": [
+    [
+     "Sortie",
+     "04.02.27"
+    ],
+    [
+     "Sur",
+     "PS5, Xbox, PC"
+    ]
+   ]
+  },
+  {
+   "t": "TOMB RAIDER",
+   "date": "12 févr. 2027",
+   "plat": "PS5 · Xbox · Switch 2 · PC",
+   "rows": [
+    [
+     "Sortie",
+     "12.02.27"
+    ],
+    [
+     "Sur",
+     "PS5, Xbox, Switch 2, PC"
+    ]
+   ]
+  },
+  {
+   "t": "FABLE",
+   "date": "23 févr. 2027",
+   "plat": "Xbox · PS5 · PC",
+   "rows": [
+    [
+     "Sortie",
+     "23.02.27"
+    ],
+    [
+     "Sur",
+     "Xbox, PS5, PC"
+    ]
+   ]
+  }
+ ],
+ "question": "LEQUEL FINIT<br>DANS TON<br>PANIER ?",
+ "fin_rows": [
+  [
+   "28.01 · Metroid Ravenous",
+   "Switch 2"
+  ],
+  [
+   "28.01 · Until Dawn 2",
+   "PS5"
+  ],
+  [
+   "04.02 · Metro 2039",
+   "PS5, Xbox, PC"
+  ],
+  [
+   "12.02 · Tomb Raider",
+   "PS5, Xbox, Switch 2, PC"
+  ],
+  [
+   "23.02 · Fable",
+   "Xbox, PS5, PC"
+  ]
+ ],
+ "segments": [
+  {
+   "t": "intro",
+   "src": "metro2039",
+   "a": 160,
+   "v": 0
+  },
+  {
+   "t": "chapitre",
+   "src": "metroid",
+   "a": 24,
+   "v": 1,
+   "jeu": 0,
+   "n": 1,
+   "titre": "METROID<br>RAVENOUS",
+   "mention": "Peut contenir des traces de Samus."
+  },
+  {
+   "t": "trailer",
+   "src": "metroid",
+   "a": 28,
+   "v": 2,
+   "jeu": 0,
+   "sub": [
+    "Le studio de Metroid Dread",
+    "est aux commandes."
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "metroid",
+   "a": 44,
+   "d": 10,
+   "jeu": 0
+  },
+  {
+   "t": "trailer",
+   "src": "metroid",
+   "a": 52,
+   "v": 3,
+   "jeu": 0,
+   "sub": [
+    "Manger,",
+    "ou être mangé."
+   ]
+  },
+  {
+   "t": "fiche",
+   "src": "metroid",
+   "a": 60,
+   "v": 4,
+   "jeu": 0,
+   "rows": [
+    [
+     "Studio",
+     "MercurySteam (Metroid Dread)"
+    ],
+    [
+     "Genre",
+     "Action-aventure en 2D"
+    ],
+    [
+     "Nouveauté",
+     "Absorber ses ennemis"
+    ],
+    [
+     "Sortie",
+     "28.01.27 · Switch 2"
+    ]
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "metroid",
+   "a": 75,
+   "d": 10,
+   "jeu": 0
+  },
+  {
+   "t": "trailer",
+   "src": "metroid",
+   "a": 83,
+   "v": 5,
+   "jeu": 0,
+   "sub": [
+    "Exclusivité Switch 2,",
+    "le 28 janvier."
+   ]
+  },
+  {
+   "t": "verdict",
+   "src": "metroid",
+   "a": 95,
+   "v": 6,
+   "jeu": 0,
+   "tampon": "PANIER",
+   "texte": "Dread avait placé la barre très haut."
+  },
+  {
+   "t": "chapitre",
+   "src": "untildawn2",
+   "a": 30,
+   "v": 7,
+   "jeu": 1,
+   "n": 2,
+   "titre": "UNTIL<br>DAWN 2",
+   "mention": "Ne pas consommer seul la nuit."
+  },
+  {
+   "t": "trailer",
+   "src": "untildawn2",
+   "a": 34,
+   "v": 8,
+   "jeu": 1,
+   "sub": [
+    "Nouveau studio :",
+    "Firesprite, à Liverpool."
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "untildawn2",
+   "a": 58,
+   "d": 10,
+   "jeu": 1
+  },
+  {
+   "t": "trailer",
+   "src": "untildawn2",
+   "a": 66,
+   "v": 9,
+   "jeu": 1,
+   "sub": [
+    "Dead True, faux chasseurs de fantômes,",
+    "enquête au sanatorium de Blackwood."
+   ]
+  },
+  {
+   "t": "fiche",
+   "src": "untildawn2",
+   "a": 90,
+   "v": 10,
+   "jeu": 1,
+   "rows": [
+    [
+     "Studio",
+     "Firesprite (Liverpool)"
+    ],
+    [
+     "Avant",
+     "Supermassive, en 2015"
+    ],
+    [
+     "Lieu",
+     "Île d’Akishima"
+    ],
+    [
+     "Sortie",
+     "28.01.27 · PS5"
+    ]
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "untildawn2",
+   "a": 100,
+   "v": 11,
+   "jeu": 1,
+   "sub": [
+    "Peter Stormare revient",
+    "dans le rôle du docteur Hill."
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "untildawn2",
+   "a": 108,
+   "d": 10,
+   "jeu": 1
+  },
+  {
+   "t": "verdict",
+   "src": "untildawn2",
+   "a": 118,
+   "v": 12,
+   "jeu": 1,
+   "tampon": "À PLUSIEURS",
+   "texte": "Lumière allumée recommandée."
+  },
+  {
+   "t": "chapitre",
+   "src": "metro2039",
+   "a": 28,
+   "v": 13,
+   "jeu": 2,
+   "n": 3,
+   "titre": "METRO<br>2039",
+   "mention": "Peut contenir des traces de radiations."
+  },
+  {
+   "t": "trailer",
+   "src": "metro2039",
+   "a": 30,
+   "v": 14,
+   "jeu": 2,
+   "sub": [
+    "Après Metro Exodus,",
+    "retour sous terre, à Moscou."
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "metro2039",
+   "a": 49,
+   "d": 10,
+   "jeu": 2
+  },
+  {
+   "t": "fiche",
+   "src": "metro2039",
+   "a": 57,
+   "v": 15,
+   "jeu": 2,
+   "rows": [
+    [
+     "Studio",
+     "4A Games (Ukraine, Malte)"
+    ],
+    [
+     "Décor",
+     "Le métro de Moscou"
+    ],
+    [
+     "Prix",
+     "Meilleurs visuels, Gamescom 2026"
+    ],
+    [
+     "Sortie",
+     "04.02.27 · PS5, Xbox, PC"
+    ]
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "metro2039",
+   "a": 63,
+   "v": 16,
+   "jeu": 2,
+   "sub": [
+    "Prix des meilleurs visuels",
+    "à la Gamescom 2026."
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "metro2039",
+   "a": 124,
+   "d": 10,
+   "jeu": 2
+  },
+  {
+   "t": "trailer",
+   "src": "metro2039",
+   "a": 132,
+   "v": 17,
+   "jeu": 2,
+   "sub": [
+    "4K, 60 images par seconde",
+    "et ray tracing sur consoles."
+   ]
+  },
+  {
+   "t": "verdict",
+   "src": "metro2039",
+   "a": 160,
+   "v": 18,
+   "jeu": 2,
+   "tampon": "MASQUE REQUIS",
+   "texte": "Et un bon casque."
+  },
+  {
+   "t": "chapitre",
+   "src": "tombraider",
+   "a": 29,
+   "v": 19,
+   "jeu": 3,
+   "n": 4,
+   "titre": "LEGACY OF<br>ATLANTIS",
+   "mention": "Traces d’Atlantide possibles."
+  },
+  {
+   "t": "trailer",
+   "src": "tombraider",
+   "a": 1,
+   "v": 20,
+   "jeu": 3,
+   "sub": [
+    "Le Tomb Raider de 1996,",
+    "refait de zéro sous Unreal Engine 5."
+   ]
+  },
+  {
+   "t": "fiche",
+   "src": "tombraider",
+   "a": 20,
+   "v": 21,
+   "jeu": 3,
+   "rows": [
+    [
+     "Studios",
+     "Crystal Dynamics + Flying Wild Hog"
+    ],
+    [
+     "Moteur",
+     "Unreal Engine 5"
+    ],
+    [
+     "Lieux",
+     "Pérou, Grèce, Égypte, Atlantide"
+    ],
+    [
+     "Sortie",
+     "12.02.27 · PS5, Xbox, Switch 2, PC"
+    ]
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "tombraider",
+   "a": 19,
+   "v": 22,
+   "jeu": 3,
+   "sub": [
+    "Pérou, Grèce, Égypte,",
+    "et l’Atlantide."
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "tombraider",
+   "a": 30,
+   "d": 10,
+   "jeu": 3
+  },
+  {
+   "t": "trailer",
+   "src": "tombraider",
+   "a": 38,
+   "v": 23,
+   "jeu": 3,
+   "sub": [
+    "Deuxième remake de ce jeu,",
+    "après Anniversary en 2007."
+   ]
+  },
+  {
+   "t": "verdict",
+   "src": "tombraider",
+   "a": 50,
+   "v": 24,
+   "jeu": 3,
+   "tampon": "PANIER",
+   "texte": "Par nostalgie, pour les 30 ans de Lara."
+  },
+  {
+   "t": "chapitre",
+   "src": "fable",
+   "a": 5,
+   "v": 25,
+   "jeu": 4,
+   "n": 5,
+   "titre": "FABLE",
+   "mention": "Peut contenir de l’humour britannique."
+  },
+  {
+   "t": "trailer",
+   "src": "fable",
+   "a": 60,
+   "v": 26,
+   "jeu": 4,
+   "sub": [
+    "Confié à Playground Games,",
+    "le studio de Forza Horizon."
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "fable",
+   "a": 80,
+   "d": 10,
+   "jeu": 4
+  },
+  {
+   "t": "fiche",
+   "src": "fable",
+   "a": 88,
+   "v": 27,
+   "jeu": 4,
+   "rows": [
+    [
+     "Studio",
+     "Playground Games (Forza Horizon)"
+    ],
+    [
+     "Type",
+     "Reboot, monde ouvert"
+    ],
+    [
+     "Monde",
+     "Albion, plus de 1 000 PNJ doublés"
+    ],
+    [
+     "Sortie",
+     "23.02.27 · Xbox, PS5, PC"
+    ]
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "fable",
+   "a": 95,
+   "v": 28,
+   "jeu": 4,
+   "sub": [
+    "Plus de mille personnages doublés,",
+    "des choix qui marquent les villages."
+   ]
+  },
+  {
+   "t": "trailer",
+   "src": "fable",
+   "a": 115,
+   "d": 10,
+   "jeu": 4
+  },
+  {
+   "t": "trailer",
+   "src": "fable",
+   "a": 138,
+   "v": 29,
+   "jeu": 4,
+   "sub": [
+    "On découvre Isabel,",
+    "l’héroïne de Wraithmarsh."
+   ]
+  },
+  {
+   "t": "verdict",
+   "src": "fable",
+   "a": 125,
+   "v": 30,
+   "jeu": 4,
+   "tampon": "PANIER",
+   "texte": "Mais attention, février est chargé."
+  },
+  {
+   "t": "fin",
+   "src": "fable",
+   "a": 122,
+   "v": 31
+  }
+ ],
+ "dmin_trailer": 14
+}
