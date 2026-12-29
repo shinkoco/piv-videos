@@ -1,35 +1,40 @@
 {
- "updated": "2026-12-28T07:10",
- "date_label": "28/12/2026",
+ "updated": "2026-12-29T07:00",
+ "date_label": "29/12/2026",
  "alerts": [],
  "channel": {
   "name": "PIXEL FRAIS",
   "headline": [
-   "Lundi 28/12 : 3 TikTok programmés (Metroid Ravenous J-31, Until Dawn 2 J-31, prochaines sorties)",
-   "1 Short YouTube programmé (prochaines sorties, 19:30)"
+   "Mardi 29/12 : 2 vidéos + 1 carrousel programmés (TikTok, Instagram), 2 vidéos YouTube",
+   "Fable J-56, Metro 2039 J-37, carrousel Tomb Raider Legacy of Atlantis"
   ],
-  "summary": "Court de 12:00 : Metroid Ravenous (28/01/2027, Switch 2). Court de 18:30 : Until Dawn 2 (28/01/2027, PS5). Long de 20:30 : Metro 2039 (04/02), Tomb Raider Legacy of Atlantis (12/02), Fable (23/02). Voix clonée, trailers officiels.",
+  "summary": "Court de 12:00 : Fable (23/02/2027). Court de 18:30 : Metro 2039 (04/02/2027). Carrousel de 17:00 : Tomb Raider Legacy of Atlantis (12/02/2027). YouTube à 19:30 et 21:15. Voix clonée, trailers officiels. Instagram sans premier commentaire (offre Buffer payante). Pas de nouvelles sources ajoutées aujourd'hui.",
   "followers": 64,
   "today": [
    {
     "time": "12:00",
-    "platform": "TikTok",
-    "title": "Metroid Ravenous J-31"
+    "platform": "TikTok + Instagram",
+    "title": "Fable J-56"
+   },
+   {
+    "time": "17:00",
+    "platform": "TikTok + Instagram",
+    "title": "Carrousel Tomb Raider Legacy of Atlantis"
    },
    {
     "time": "18:30",
-    "platform": "TikTok",
-    "title": "Until Dawn 2 J-31"
+    "platform": "TikTok + Instagram",
+    "title": "Metro 2039 J-37"
    },
    {
     "time": "19:30",
     "platform": "YouTube",
-    "title": "3 jeux à ne pas manquer en février"
+    "title": "Plus que 56 jours avant Fable !"
    },
    {
-    "time": "20:30",
-    "platform": "TikTok",
-    "title": "Prochaines sorties (long)"
+    "time": "21:15",
+    "platform": "YouTube",
+    "title": "Plus que 37 jours avant Metro 2039 !"
    }
   ],
   "upcoming": [],
