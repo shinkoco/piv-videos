@@ -142,3 +142,15 @@ Constat : la grille TikTok ne montrait que des comptes à rebours (film « À CO
 4. DIVERSITÉ DES JEUX : un même jeu au maximum 2 fois sur les 7 derniers jours (tous formats). Varie les éditeurs et les consoles (Nintendo, PlayStation, Xbox, PC, indés).
 5. RÉSERVE DE TRAILERS : ajoute CHAQUE JOUR jusqu'à 8 lignes à sources/todo.txt (trailers officiels de moins de 30 jours, chaînes vérifiées par oembed : éditeurs, PlayStation, Xbox, Nintendo, IGN/GameSpot officiels de l'éditeur), en priorité des jeux PAS encore dans la Release. Moins de 3 trailers non utilisés dans la Release → réponse finale : demander à Mathieu de lancer le script Mac.
 6. Ordre type d'une semaine sur la grille (à adapter selon l'actu) : V1 → C1 → V4/V5 → C2 → V1 → V3 → C3… jamais deux films ou deux papiers côte à côte.
+
+## §18 FORMAT LONG « BANDE-ANNONCE » V6 (Mathieu, 29/12/2026) — plus de 60 s, pour la monétisation
+But : donner envie de jouer. La bande-annonce TOURNE, avec son propre son ; la voix ne fait que l'encadrer.
+- Durée 70 à 150 s (jamais moins de 61 s : seuil des programmes de rémunération TikTok/YouTube).
+- Construction (spec copiée de court_nouveau_trailer.json, emballage papier, ou autocollant si annonce < 48 h) :
+  1. Accroche voix (1-2 phrases) + étiquette, 6-8 s.
+  2. LE TRAILER : longues lignes "silent" (respirations) de 5 à 10 s chacune, plans dans l'ordre du trailer, "bed" monté à 0.9-1.0 pendant ces lignes pour entendre musique et dialogues du trailer ; au maximum 3 courtes phrases de voix glissées entre les moments forts (ce qu'on vient de voir, ce qu'on apprend), jamais par-dessus un dialogue du trailer.
+  3. Fiche finale (date, plateformes, question en rotation), 6-8 s.
+- Gros titres et sous-titres rares pendant le trailer (laisser respirer l'image) ; plans choisis sur planche : les plus beaux, variés (paysages, combat, personnages, gameplay), jamais un logo ou un écran de texte du trailer en plein cadre.
+- CALENDRIER : 1 V6 par jour, en alternance avec les courts (créneau 18:30 un jour, 12:00 le lendemain), compte comme la « vraie bande-annonce » du jour (§17.3). Lundi et jeudi, le V3 Catalogue reste aussi (>60 s, 3 jeux).
+- YouTube : format long vertical = Short si ≤ 3 min (OK) ; titre « <Jeu> : la bande-annonce en français (date, plateformes) » + description §8 bis.
+- CONTRÔLE §10 inchangé + ffprobe ≥ 61 s.
