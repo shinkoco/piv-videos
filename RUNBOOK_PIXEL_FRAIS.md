@@ -165,3 +165,12 @@ TikTok et Instagram : garder les heures du §15 jusqu'au relevé de leurs statis
 
 
 ## RÉCAP FORMAT (29/12/2026) : TOUT est VERTICAL 9:16 (vidéos) ou 4:5 (carrousels). « Court » < 60 s, « long » 61-150 s. Aucune vidéo horizontale.
+
+## §20 VIDÉO HORIZONTALE HEBDOMADAIRE « LE RÉCAP PIXEL FRAIS » (validée 29/12/2026) — YouTube uniquement, dimanche 19:00
+- Outil : python3 tools/h16/recap.py spec.json sortie.mp4 (16:9, 1920x1080). Modèle VALIDÉ : tools/h16/exemples/recap_semaine.json (v3 du 29/12).
+- Contenu : 5 jeux de l'actu (sorties à venir, trailers des 30 derniers jours), ~6-10 min. Par jeu : chapitre (étiquette papier) → 5-6 phrases de voix (studio, épisode précédent, ce que montre la bande-annonce, nouveauté, date/plateformes) → fiche « Ce qu'on sait » (4 lignes) → verdict panier (tampon). Voix ≈ 60 % du temps (anti « contenu réutilisé ») ; bande-annonce seule ≤ 10 s ("d": 10) ; "dmin_trailer": 14.
+- Fondus enchaînés et volume homogène : intégrés au moteur, ne pas désactiver.
+- Faits vérifiés en sources (WebSearch), prononciation (dictionnaire + transcription, phrases refaites si déformées), contrôle des images (fiche, verdict, fin).
+- Fichier publié < 95 Mo (GitHub) : ffmpeg -c:v libx264 -preset medium -crf 25 -maxrate 1800k -bufsize 3600k -c:a copy, + miniature JPG (image à 4 s), dans clips/recap/AAAA-MM-JJ_recap.mp4.
+- Publication : ZERNIO YouTube 6b32a06794d42f4c03f34b7a, vidéo classique (pas Short), public, categoryId 20, containsSyntheticMedia true, firstComment (question), description avec chapitres, 3 hashtags, aucune URL. Dimanche 19:00 Paris.
+- Premier récap programmé : dimanche 03/01/2027 19:00 (post Zernio 6b343dcb158721c616435b5b).
