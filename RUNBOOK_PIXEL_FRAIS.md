@@ -133,3 +133,12 @@ Créneaux YouTube (Zernio) : vidéos de 12:00 → 19:30, de 18:30 → 21:15, V3 
 - Instagram (Buffer) : metadata.instagram.firstComment avec la même question. Si Buffer refuse (option payante), publie sans et note-le dans published.json.
 - TikTok : pas de premier commentaire possible par l'API → rien.
 - Épingler : l'API YouTube ne permet pas d'épingler ; le commentaire reste le premier de la chaîne. (Mathieu peut l'épingler à la main s'il veut.)
+
+## §17 ROTATION DE LA GRILLE (Mathieu, 29/12/2026, FAIT FOI, prime sur §8 et §15 en cas de conflit)
+Constat : la grille TikTok ne montrait que des comptes à rebours (film « À CONSOMMER À PARTIR DU »). Interdit désormais.
+1. JAMAIS le même emballage deux fois de suite sur la grille TikTok (vidéos ET carrousels, dans l'ordre de publication). Avant de choisir, liste les 6 derniers posts TikTok (Buffer + published.json) et leur emballage.
+2. COMPTE À REBOURS (V2, film plastique) : 1 MAXIMUM par jour, et jamais deux jours de suite au même créneau. Seulement aux paliers J-30, J-14, J-7, J-3, J-1 (sinon pas de V2).
+3. VRAIES BANDES-ANNONCES EN PRIORITÉ : au moins 1 vidéo par jour est un V1 « Nouveau trailer » (papier) qui montre la bande-annonce elle-même (plans du trailer, ce qu'on y voit, ce qu'on apprend). Tout trailer officiel de moins de 30 jours compte comme « nouveau ». Sinon V4 (autocollant, annonce < 48 h) ou V5 (scotch, annonce floue / report).
+4. DIVERSITÉ DES JEUX : un même jeu au maximum 2 fois sur les 7 derniers jours (tous formats). Varie les éditeurs et les consoles (Nintendo, PlayStation, Xbox, PC, indés).
+5. RÉSERVE DE TRAILERS : ajoute CHAQUE JOUR jusqu'à 8 lignes à sources/todo.txt (trailers officiels de moins de 30 jours, chaînes vérifiées par oembed : éditeurs, PlayStation, Xbox, Nintendo, IGN/GameSpot officiels de l'éditeur), en priorité des jeux PAS encore dans la Release. Moins de 3 trailers non utilisés dans la Release → réponse finale : demander à Mathieu de lancer le script Mac.
+6. Ordre type d'une semaine sur la grille (à adapter selon l'actu) : V1 → C1 → V4/V5 → C2 → V1 → V3 → C3… jamais deux films ou deux papiers côte à côte.
