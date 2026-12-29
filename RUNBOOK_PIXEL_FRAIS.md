@@ -174,3 +174,13 @@ TikTok et Instagram : garder les heures du §15 jusqu'au relevé de leurs statis
 - Fichier publié < 95 Mo (GitHub) : ffmpeg -c:v libx264 -preset medium -crf 25 -maxrate 1800k -bufsize 3600k -c:a copy, + miniature JPG (image à 4 s), dans clips/recap/AAAA-MM-JJ_recap.mp4.
 - Publication : ZERNIO YouTube 6b32a06794d42f4c03f34b7a, vidéo classique (pas Short), public, categoryId 20, containsSyntheticMedia true, firstComment (question), description avec chapitres, 3 hashtags, aucune URL. Dimanche 19:00 Paris.
 - Premier récap programmé : dimanche 03/01/2027 19:00 (post Zernio 6b343dcb158721c616435b5b).
+
+## §19 bis HORAIRES TIKTOK + INSTAGRAM D'APRÈS LES DONNÉES (statistiques TikTok du 23 au 29/12/2026, relevé du 30/12) — remplace les heures TikTok/Instagram du §15
+Constat : public actif de 12:00 à 23:00 avec un plateau, pics 13:00 (vendredi, samedi), 18:00-21:00 (lundi 19:00 = 1,2 k, jeudi 18:00, mercredi 20:00, dimanche 21:00). Quasi vide de 2:00 à 8:00. ATTENTION : période de vacances scolaires (midi gonflé) → À REVÉRIFIER mi-janvier avec Mathieu.
+Créneaux (publier un peu avant le pic) :
+- Court n°1 : 12:30 tous les jours.
+- Carrousel : 17:00.
+- Vidéo longue V6 / court n°2 : 18:30 (lundi : 18:15, pic de 19:00).
+- V3 catalogue (lundi, jeudi) : 20:30.
+- Samedi : court 12:30 seulement (+ carrousel éventuel 17:00). Dimanche : carrousel C3 à 20:00 (pic de 21:00).
+Instagram Reels et carrousels : mêmes heures que TikTok.
