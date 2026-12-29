@@ -52,11 +52,27 @@ def main(spec, out):
         src = f"{S['srcdir']}/{s['src']}.mp4"; dark = s['t'] in ('intro', 'chapitre', 'fin', 'fiche', 'verdict')
         vf = f"[0:v]scale=1920:1080,setsar=1,fps=30{',eq=brightness=-0.08' + (',gblur=sigma=14' if s['t'] in ('fiche','verdict') else '') if dark else ''}[b];[1:v]format=rgba,fade=t=in:st=0:d=0.35:alpha=1[o];[b][o]overlay=0:0,format=yuv420p[v]"
         vol = 0.25 if (v or dark) else 0.95
-        if v: af = f"[0:a]volume={vol},aresample=48000[t];[2:a]aresample=48000,adelay=500|500,volume=1.6[vo];[t][vo]amix=inputs=2:duration=first:normalize=0[a]"
-        else: af = f"[0:a]volume={vol},aresample=48000[a]"
+        if v: af = f"[0:a]aresample=48000,loudnorm=I=-20:TP=-2:LRA=11,volume={vol}[t];[2:a]aresample=48000,adelay=500|500,volume=1.6[vo];[t][vo]amix=inputs=2:duration=first:normalize=0[a]"
+        else: af = f"[0:a]aresample=48000,loudnorm=I=-20:TP=-2:LRA=11,volume={vol}[a]"
         cmd = ['ffmpeg', '-loglevel', 'error', '-y', '-ss', str(s.get('a', 0)), '-t', str(d), '-i', src, '-loop', '1', '-t', str(d), '-i', f"{T}/o{i}.png"] + (['-i', v] if v else []) + ['-filter_complex', vf + ';' + af, '-map', '[v]', '-map', '[a]', '-t', str(d), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'aac', '-b:a', '192k', '-ac', '2', f"{T}/s{i}.mp4"]
         subprocess.run(cmd, check=True); segs.append(f"{T}/s{i}.mp4"); print('segment', i, round(d, 1), flush=True)
-    open(f"{T}/l.txt", 'w').write(''.join(f"file '{x}'\n" for x in segs))
-    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f"{T}/l.txt", '-c', 'copy', '-movflags', '+faststart', out], check=True)
+    X = S.get('fondu', 0.5)
+    def xf(files, dst):  # fondus enchaînés image + son (0,5 s) entre des fichiers
+        ins, fc, t = [], [], 0.0
+        for f in files: ins += ['-i', f]
+        lv, la = '[0:v]', '[0:a]'
+        for k in range(1, len(files)):
+            t += dur(files[k - 1]) - X
+            fc.append(f"{lv}[{k}:v]xfade=transition=fade:duration={X}:offset={t:.3f}[v{k}]")
+            fc.append(f"{la}[{k}:a]acrossfade=d={X}:c1=tri:c2=tri[a{k}]"); lv, la = f'[v{k}]', f'[a{k}]'
+        sc = dst + '.fc'; open(sc, 'w').write(';'.join(fc) or 'null')
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-threads', '2'] + ins + ['-filter_complex_script', sc, '-map', lv, '-map', la, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', dst], check=True)
+    # par paquets de 6 pour tenir en mémoire, puis fondus entre paquets
+    chunks = []
+    for c in range(0, len(segs), 6):
+        part = segs[c:c + 6]
+        if len(part) == 1: chunks.append(part[0]); continue
+        dst = f"{T}/c{c}.mp4"; xf(part, dst); chunks.append(dst)
+    xf(chunks, out) if len(chunks) > 1 else subprocess.run(['cp', chunks[0], out])
     print('OK', out, round(dur(out), 1), 's')
 if __name__ == '__main__': main(sys.argv[1], sys.argv[2])
