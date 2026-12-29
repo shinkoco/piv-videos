@@ -126,7 +126,7 @@ Carrousels (4:5) : TikTok + Instagram (Buffer). Jamais sur YouTube.
 | Dimanche | – | – | C3 Ticket de la semaine | – |
 Dernier jour du mois : C5 Rayon du mois remplace le carrousel du jour. Jeu annoncé dans les 48 h : V4 Tout frais (autocollant) prioritaire, et C6 Tout frais peut remplacer un C1.
 Priorités vidéo : V4 (annonce fraîche) > V1 (nouveau trailer) > V2 (compte à rebours, J-30, J-7, J-1 en priorité). Jamais le même jeu deux fois le même jour, tous formats confondus.
-Créneaux YouTube (Zernio) : vidéos de 12:00 → 19:30, de 18:30 → 21:15, V3 → 20:15. Instagram Reels : mêmes heures que TikTok.
+Créneaux YouTube (Zernio) : VOIR §19 (horaires d'après les statistiques, remplacent les anciens 19:30 / 21:15 / 20:15). Instagram Reels : mêmes heures que TikTok.
 
 ## §16 PREMIER COMMENTAIRE (Mathieu, 28/12/2026)
 - YouTube (Zernio) : TOUJOURS platformSpecificData.firstComment = une vraie question liée au jeu (sans lien, sans « abonne-toi »), ex. « Tu l'attends depuis combien de temps ? ». Zernio le publie depuis la chaîne juste après la vidéo.
@@ -152,7 +152,7 @@ But : donner envie de jouer. La bande-annonce TOURNE, avec son propre son ; la v
   3. Fiche finale (date, plateformes, question en rotation), 6-8 s.
 - Gros titres et sous-titres rares pendant le trailer (laisser respirer l'image) ; plans choisis sur planche : les plus beaux, variés (paysages, combat, personnages, gameplay), jamais un logo ou un écran de texte du trailer en plein cadre.
 - CALENDRIER : 1 V6 par jour, en alternance avec les courts (créneau 18:30 un jour, 12:00 le lendemain), compte comme la « vraie bande-annonce » du jour (§17.3). Lundi et jeudi, le V3 Catalogue reste aussi (>60 s, 3 jeux).
-- YouTube : format long vertical = Short si ≤ 3 min (OK) ; titre « <Jeu> : la bande-annonce en français (date, plateformes) » + description §8 bis.
+- FORMAT : VERTICAL 9:16 comme tout le reste (jamais d'horizontal), le même fichier sur TikTok, Instagram et YouTube. « Long » = plus de 60 s, pas horizontal. YouTube le classe en Short tant qu'il fait ≤ 3 min (donc V6 ≤ 150 s) ; heures YouTube : §19 ; titre « <Jeu> : la bande-annonce en français (date, plateformes) » + description §8 bis.
 - CONTRÔLE §10 inchangé + ffprobe ≥ 61 s.
 
 ## §19 HORAIRES YOUTUBE D'APRÈS LES DONNÉES (statistiques YouTube, 28 derniers jours, relevé du 29/12/2026) — remplace les heures YouTube du §15 et du §18
@@ -162,3 +162,6 @@ Règle : publier ~1 h avant le pic pour que YouTube teste la vidéo quand le pub
 - Samedi et dimanche : courts à 11:30 et 17:45 ; V6 / V3 à 19:00 (week-end = moment TV).
 - Jamais entre 00:00 et 10:00.
 TikTok et Instagram : garder les heures du §15 jusqu'au relevé de leurs statistiques par Mathieu.
+
+
+## RÉCAP FORMAT (29/12/2026) : TOUT est VERTICAL 9:16 (vidéos) ou 4:5 (carrousels). « Court » < 60 s, « long » 61-150 s. Aucune vidéo horizontale.
