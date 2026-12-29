@@ -154,3 +154,11 @@ But : donner envie de jouer. La bande-annonce TOURNE, avec son propre son ; la v
 - CALENDRIER : 1 V6 par jour, en alternance avec les courts (créneau 18:30 un jour, 12:00 le lendemain), compte comme la « vraie bande-annonce » du jour (§17.3). Lundi et jeudi, le V3 Catalogue reste aussi (>60 s, 3 jeux).
 - YouTube : format long vertical = Short si ≤ 3 min (OK) ; titre « <Jeu> : la bande-annonce en français (date, plateformes) » + description §8 bis.
 - CONTRÔLE §10 inchangé + ffprobe ≥ 61 s.
+
+## §19 HORAIRES YOUTUBE D'APRÈS LES DONNÉES (statistiques YouTube, 28 derniers jours, relevé du 29/12/2026) — remplace les heures YouTube du §15 et du §18
+Constat : public très actif de 18:00 à 23:00 tous les jours (pic 19:00-22:00, surtout jeudi, vendredi, dimanche) ; le week-end, activité forte dès 11:00-12:00 ; mercredi petit pic vers 13:00 ; matin et nuit quasi vides. 15 % des vues sur TV (formats longs regardés en salon).
+Règle : publier ~1 h avant le pic pour que YouTube teste la vidéo quand le public arrive.
+- Lundi à vendredi : courts à 17:45 et 19:15 ; V6 / V3 (longs) à 18:30. Mercredi : un court peut passer à 12:15.
+- Samedi et dimanche : courts à 11:30 et 17:45 ; V6 / V3 à 19:00 (week-end = moment TV).
+- Jamais entre 00:00 et 10:00.
+TikTok et Instagram : garder les heures du §15 jusqu'au relevé de leurs statistiques par Mathieu.
