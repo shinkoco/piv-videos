@@ -1,0 +1,183 @@
+{
+ "out": "pf_005.mp4",
+ "vdir": "voix",
+ "vspeed": 1.07,
+ "srcdir": "/home/claude/piv-videos/sources",
+ "label_until": 1,
+ "label_fixed": 1,
+ "tail": 1.8,
+ "label": "<div style=\"position:absolute;inset:0;background:linear-gradient(#200a2a88,#200a2a55 32%,#0000 48%)\"></div><img src=/home/claude/piv-videos/tools/v7/assets/film.png style=\"position:absolute;inset:0;width:1080px;height:1920px\"><div style=\"position:absolute;inset:0;transform:rotate(-2deg);transform-origin:0 0;filter:drop-shadow(0 3px 3px #0008)\"><img src=b1.png style=\"position:absolute;left:70px;top:170px\"><img src=b2.png style=\"position:absolute;left:72px;top:330px\"><img src=b3.png style=\"position:absolute;left:72px;top:410px\"><img src=b4.png style=\"position:absolute;left:70px;top:490px\"><img src=b5.png style=\"position:absolute;left:72px;top:650px\"></div>",
+ "minis": [
+  {
+   "t": "METRO 2039",
+   "a": "4 févr. 2027",
+   "b": "PS5 Xbox PC"
+  }
+ ],
+ "lines": [
+  {
+   "shot": [
+    "metro2039",
+    39,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "Plus que",
+    "words": [
+     "37 jours"
+    ],
+    "g": 0.3
+   },
+   "gap": 0.3
+  },
+  {
+   "shot": [
+    "metro2039",
+    87,
+    656
+   ],
+   "silent": 2.05,
+   "ov": {},
+   "gap": 0
+  },
+  {
+   "shot": [
+    "metro2039",
+    54,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "D'après les romans",
+    "b": "de Glukhovsky.",
+    "bf": 0.45
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "metro2039",
+    90,
+    656
+   ],
+   "silent": 1.85,
+   "ov": {},
+   "gap": 0,
+   "mini": 0
+  },
+  {
+   "shot": [
+    "metro2039",
+    126,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Développé par",
+    "b": "4A Games.",
+    "bf": 0.45
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "metro2039",
+    33,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Sur PS5,",
+    "b": "Xbox et PC.",
+    "bf": 0.6
+   },
+   "mini": 0,
+   "gap": 0.6
+  },
+  {
+   "shot": [
+    "metro2039",
+    24,
+    656
+   ],
+   "silent": 2.0,
+   "ov": {},
+   "gap": 0,
+   "mini": 0
+  },
+  {
+   "shot": [
+    "metro2039",
+    99,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "Conseil : emporte",
+    "words": [
+     "une lampe."
+    ],
+    "g": 0.5
+   },
+   "mini": 0,
+   "gap": 0.3
+  },
+  {
+   "shot": [
+    "metro2039",
+    129,
+    656
+   ],
+   "silent": 1.85,
+   "ov": {},
+   "gap": 0,
+   "mini": 0
+  },
+  {
+   "shot": [
+    "metro2039",
+    126,
+    420,
+    150
+   ],
+   "ov": {}
+  }
+ ],
+ "end": {
+  "line": 9,
+  "pre": [
+   "J-37"
+  ],
+  "qwords": [
+   "Rayon coup de cœur",
+   "ou rayon soldes ?"
+  ],
+  "q": [
+   9,
+   0.05
+  ],
+  "rows": [
+   [
+    "Sortie",
+    "4 février 2027",
+    [
+     9,
+     0.02
+    ]
+   ],
+   [
+    "Se joue sur",
+    "PS5, Xbox, PC",
+    [
+     9,
+     0.3
+    ]
+   ]
+  ]
+ },
+ "veq": "trame",
+ "vpitch": 1.03,
+ "vgain": 1.0,
+ "bed": 0.2
+}

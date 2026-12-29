@@ -1,0 +1,183 @@
+{
+ "out": "pf_004.mp4",
+ "vdir": "voix",
+ "vspeed": 1.07,
+ "srcdir": "/home/claude/piv-videos/sources",
+ "label_until": 1,
+ "label_fixed": 1,
+ "tail": 1.8,
+ "label": "<div style=\"position:absolute;inset:0;background:linear-gradient(#200a2a88,#200a2a55 32%,#0000 48%)\"></div><img src=/home/claude/piv-videos/tools/v7/assets/film.png style=\"position:absolute;inset:0;width:1080px;height:1920px\"><div style=\"position:absolute;inset:0;transform:rotate(-2deg);transform-origin:0 0;filter:drop-shadow(0 3px 3px #0008)\"><img src=b1.png style=\"position:absolute;left:70px;top:170px\"><img src=b2.png style=\"position:absolute;left:72px;top:330px\"><img src=b3.png style=\"position:absolute;left:72px;top:410px\"><img src=b4.png style=\"position:absolute;left:70px;top:490px\"><img src=b5.png style=\"position:absolute;left:72px;top:650px\"></div>",
+ "minis": [
+  {
+   "t": "FABLE",
+   "a": "23 févr. 2027",
+   "b": "Xbox PS5 PC"
+  }
+ ],
+ "lines": [
+  {
+   "shot": [
+    "fable",
+    78,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "Plus que",
+    "words": [
+     "56 jours"
+    ],
+    "g": 0.3
+   },
+   "gap": 0.3
+  },
+  {
+   "shot": [
+    "fable",
+    102,
+    656
+   ],
+   "silent": 1.8,
+   "ov": {},
+   "gap": 0
+  },
+  {
+   "shot": [
+    "fable",
+    54,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Le trailer présente",
+    "b": "Isabel.",
+    "bf": 0.45
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "fable",
+    81,
+    656
+   ],
+   "silent": 1.6,
+   "ov": {},
+   "gap": 0,
+   "mini": 0
+  },
+  {
+   "shot": [
+    "fable",
+    96,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Déjà repoussé",
+    "b": "jusqu'en 2027.",
+    "bf": 0.45
+   },
+   "mini": 0
+  },
+  {
+   "shot": [
+    "fable",
+    123,
+    656
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Sur Xbox,",
+    "b": "PS5 et PC.",
+    "bf": 0.6
+   },
+   "mini": 0,
+   "gap": 0.6
+  },
+  {
+   "shot": [
+    "fable",
+    129,
+    656
+   ],
+   "silent": 1.8,
+   "ov": {},
+   "gap": 0,
+   "mini": 0
+  },
+  {
+   "shot": [
+    "fable",
+    141,
+    656
+   ],
+   "ov": {
+    "type": "big",
+    "small": "Conseil : bloque",
+    "words": [
+     "ton février."
+    ],
+    "g": 0.5
+   },
+   "mini": 0,
+   "gap": 0.3
+  },
+  {
+   "shot": [
+    "fable",
+    126,
+    656
+   ],
+   "silent": 1.6,
+   "ov": {},
+   "gap": 0,
+   "mini": 0
+  },
+  {
+   "shot": [
+    "fable",
+    105,
+    420,
+    150
+   ],
+   "ov": {}
+  }
+ ],
+ "end": {
+  "line": 9,
+  "pre": [
+   "J-56"
+  ],
+  "qwords": [
+   "Tu l'achètes",
+   "ou tu le reposes ?"
+  ],
+  "q": [
+   9,
+   0.05
+  ],
+  "rows": [
+   [
+    "Sortie",
+    "23 février 2027",
+    [
+     9,
+     0.02
+    ]
+   ],
+   [
+    "Se joue sur",
+    "Xbox, PS5, PC",
+    [
+     9,
+     0.3
+    ]
+   ]
+  ]
+ },
+ "veq": "trame",
+ "vpitch": 1.03,
+ "vgain": 1.0,
+ "bed": 0.2
+}
