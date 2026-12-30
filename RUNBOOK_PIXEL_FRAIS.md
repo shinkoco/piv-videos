@@ -184,3 +184,8 @@ Créneaux (publier un peu avant le pic) :
 - V3 catalogue (lundi, jeudi) : 20:30.
 - Samedi : court 12:30 seulement (+ carrousel éventuel 17:00). Dimanche : carrousel C3 à 20:00 (pic de 21:00).
 Instagram Reels et carrousels : mêmes heures que TikTok.
+
+## §21 MINIATURE YOUTUBE OBLIGATOIRE (Mathieu, 30/12/2026) — YouTube choisit toujours mal l'image
+- Chaque vidéo envoyée sur YouTube (verticale ET récap horizontal) part avec une miniature choisie : une capture JPG prise AU MOMENT OÙ LE TITRE EST LISIBLE (gros titre du jeu, étiquette papier / autocollant / film avec le nom, ou écran d'intro du récap), image nette, sans fondu, sans sous-titre coupé.
+- Méthode : repérer l'instant du titre (planche d'images des 3 premières secondes ou du chapitre), puis ffmpeg -ss T -i video.mp4 -frames:v 1 -q:v 2 clips/AAAA-MM-JJ/<nom>.jpg ; regarder l'image avant envoi.
+- Envoi : Zernio mediaItems [{type video, url <mp4 raw>, thumbnail <jpg raw>}] (URL raw au hash du commit, 200 vérifié). Si YouTube refuse la miniature (Shorts), publier quand même et le noter dans published.json.
