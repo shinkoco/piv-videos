@@ -1,40 +1,35 @@
 {
- "updated": "2026-12-29T07:00",
- "date_label": "29/12/2026",
+ "updated": "2026-12-30T07:00",
+ "date_label": "30/12/2026",
  "alerts": [],
  "channel": {
   "name": "PIXEL FRAIS",
   "headline": [
-   "Mardi 29/12 : 2 vidéos + 1 carrousel programmés (TikTok, Instagram), 2 vidéos YouTube",
-   "Fable J-56, Metro 2039 J-37, carrousel Tomb Raider Legacy of Atlantis"
+   "Mercredi 30/12 : 1 court + 1 carrousel + 1 bande-annonce de 70 s programmés (TikTok, Instagram), 2 vidéos YouTube",
+   "God of War Laufey (V6), Witchfire, carrousel KOTOR Remake"
   ],
-  "summary": "Court de 12:00 : Fable (23/02/2027). Court de 18:30 : Metro 2039 (04/02/2027). Carrousel de 17:00 : Tomb Raider Legacy of Atlantis (12/02/2027). YouTube à 19:30 et 21:15. Voix clonée, trailers officiels. Instagram sans premier commentaire (offre Buffer payante). Pas de nouvelles sources ajoutées aujourd'hui.",
+  "summary": "Court 12:30 : Witchfire (version finale le 16/02/2027). Carrousel 17:00 : Star Wars KOTOR Remake, annonce sans date. Bande-annonce V6 18:30 : God of War Laufey (16/02/2027, PS5), 70 s. YouTube 17:45 et 18:30. Instagram sans premier commentaire (offre Buffer payante). Pas de nouvelle source ajoutée aujourd'hui (la Release garde plus de 3 trailers inutilisés).",
   "followers": 64,
   "today": [
    {
-    "time": "12:00",
+    "time": "12:30",
     "platform": "TikTok + Instagram",
-    "title": "Fable J-56"
+    "title": "Witchfire, version finale le 16 février"
    },
    {
     "time": "17:00",
     "platform": "TikTok + Instagram",
-    "title": "Carrousel Tomb Raider Legacy of Atlantis"
+    "title": "Carrousel Star Wars KOTOR Remake (scotch, date à confirmer)"
+   },
+   {
+    "time": "17:45",
+    "platform": "YouTube",
+    "title": "Witchfire : la version finale arrive le 16 février"
    },
    {
     "time": "18:30",
-    "platform": "TikTok + Instagram",
-    "title": "Metro 2039 J-37"
-   },
-   {
-    "time": "19:30",
-    "platform": "YouTube",
-    "title": "Plus que 56 jours avant Fable !"
-   },
-   {
-    "time": "21:15",
-    "platform": "YouTube",
-    "title": "Plus que 37 jours avant Metro 2039 !"
+    "platform": "TikTok + Instagram + YouTube",
+    "title": "God of War Laufey : la bande-annonce en français (70 s)"
    }
   ],
   "upcoming": [],
@@ -2542,13 +2537,7 @@
     ]
    ]
   },
-  "notes": [
-   "28/12 : première journée PIXEL FRAIS. 3 vidéos montées (20,6 s, 20,5 s, 66,4 s), voix clonée vérifiée, écrans de fin contrôlés.",
-   "YouTube (Buffer) : limite « 1 post par jour » atteinte (2e post refusé), les 2 courts n'ont pas pu être programmés le soir ; Metroid reporté au 29/12 puis supprimé (le titre « 31 jours » aurait été périmé). Until Dawn 2 TikTok seulement.",
-   "Sources en Release : witcher4, gowlaufey, kh4, fable, untildawn2, metroid, metro2039, tombraider (trailers officiels vérifiés par oembed). Utilisés aujourd'hui : metroid, untildawn2, metro2039, tombraider, fable. Aucune nouvelle ligne ajoutée à todo.txt (pas d'identifiant de trailer vérifié).",
-   "À vérifier : date de God of War Laufey (16/02/2027 selon Game Informer, mais 20/05/2027 sur la fiche) : non utilisé.",
-   "Buffer : aucun post YouTube en erreur ce matin."
-  ],
+  "notes": "Voix clonée OK (modèle téléchargé après 429 HF, Python 3.12 requis). Source God of War Laufey : son du trailer coupé après 91 s, plans limités avant. Source Duskbloods en 360p écartée.",
   "analyses": [
    {
     "date": "2026-12-21",
