@@ -1,35 +1,30 @@
 {
- "updated": "2026-12-30T07:00",
- "date_label": "30/12/2026",
+ "updated": "2026-12-31T07:10",
+ "date_label": "31/12/2026",
  "alerts": [],
  "channel": {
   "name": "PIXEL FRAIS",
   "headline": [
-   "Mercredi 30/12 : 1 court + 1 carrousel + 1 bande-annonce de 70 s programmés (TikTok, Instagram), 2 vidéos YouTube",
-   "God of War Laufey (V6), Witchfire, carrousel KOTOR Remake"
+   "Jeudi 31/12 : 1 carrousel + 1 bande-annonce de 74 s + 1 catalogue de 65 s programmés (TikTok, Instagram), 2 vidéos YouTube",
+   "Kingdom Hearts IV (V6), carrousel Judas / Legolas / Witcher 4, catalogue Exodus / Injustice 3 / Back 4 Blood 2"
   ],
-  "summary": "Court 12:30 : Witchfire (version finale le 16/02/2027). Carrousel 17:00 : Star Wars KOTOR Remake, annonce sans date. Bande-annonce V6 18:30 : God of War Laufey (16/02/2027, PS5), 70 s. YouTube 17:45 et 18:30. Instagram sans premier commentaire (offre Buffer payante). Pas de nouvelle source ajoutée aujourd'hui (la Release garde plus de 3 trailers inutilisés).",
+  "summary": "Carrousel 17:00 : arrivages Judas, Legolas, The Witcher 4. Bande-annonce V6 18:30 : Kingdom Hearts IV (fin 2027), 74 s. Catalogue V3 20:30 : Exodus 07/04, Injustice 3 27/04, Back 4 Blood 2 27/05, 65 s. YouTube 18:30 et 20:30, miniatures posées. Instagram sans premier commentaire (offre Buffer payante). 8 lignes ajoutées à sources/todo.txt ; la Release garde plus de 3 trailers inutilisés.",
   "followers": 64,
   "today": [
    {
-    "time": "12:30",
-    "platform": "TikTok + Instagram",
-    "title": "Witchfire, version finale le 16 février"
-   },
-   {
     "time": "17:00",
     "platform": "TikTok + Instagram",
-    "title": "Carrousel Star Wars KOTOR Remake (scotch, date à confirmer)"
-   },
-   {
-    "time": "17:45",
-    "platform": "YouTube",
-    "title": "Witchfire : la version finale arrive le 16 février"
+    "title": "Carrousel arrivages : Judas, Legolas, The Witcher 4"
    },
    {
     "time": "18:30",
     "platform": "TikTok + Instagram + YouTube",
-    "title": "God of War Laufey : la bande-annonce en français (70 s)"
+    "title": "Kingdom Hearts 4 : la bande-annonce en français (74 s)"
+   },
+   {
+    "time": "20:30",
+    "platform": "TikTok + Instagram + YouTube",
+    "title": "Avril-mai : Exodus, Injustice 3 et Back 4 Blood 2 (65 s)"
    }
   ],
   "upcoming": [],
