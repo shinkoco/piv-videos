@@ -38,3 +38,12 @@ nocheck_atomicheart_cube | https://www.youtube.com/watch?v=JLQBjs8Oo5Q | 0 | 240
 nocheck_witchfire | https://www.youtube.com/watch?v=3LByF_-oOP4 | 0 | 240
 nocheck_witcher4_story | https://www.youtube.com/watch?v=-98iY1V__Dk | 0 | 240
 nocheck_kh4_mansion | https://www.youtube.com/watch?v=4_6pQY1diaw | 0 | 240
+# --- 31/12 : trailers officiels (Game Awards 2026), chaînes vérifiées oembed ---
+nocheck_spyro_realmbeyond | https://www.youtube.com/watch?v=idauzFPM0fo | 0 | 240
+nocheck_re_veronica | https://www.youtube.com/watch?v=cBx_yxznpY8 | 0 | 240
+nocheck_ff7_revelation | https://www.youtube.com/watch?v=OmXSPIYTqvE | 0 | 240
+nocheck_clutch | https://www.youtube.com/watch?v=fXD8nFU8IS0 | 0 | 240
+nocheck_forza_racersparadise | https://www.youtube.com/watch?v=1pM1-WsXtVs | 0 | 240
+nocheck_armoredcore_vigil | https://www.youtube.com/watch?v=F5d_0lerlL8 | 0 | 240
+nocheck_crossfire | https://www.youtube.com/watch?v=Btw8AXERRsA | 0 | 240
+nocheck_re_requiem_echoes | https://www.youtube.com/watch?v=E08lqYGCLrQ | 0 | 240
