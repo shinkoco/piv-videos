@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-31T07:10",
- "date_label": "31/12/2026",
+ "updated": "2027-01-01T07:30",
+ "date_label": "01/01/2027",
  "alerts": [],
  "channel": {
   "name": "PIXEL FRAIS",
   "headline": [
-   "Jeudi 31/12 : 1 carrousel + 1 bande-annonce de 74 s + 1 catalogue de 65 s programmés (TikTok, Instagram), 2 vidéos YouTube",
-   "Kingdom Hearts IV (V6), carrousel Judas / Legolas / Witcher 4, catalogue Exodus / Injustice 3 / Back 4 Blood 2"
+   "Vendredi 01/01 : 1 court + 1 carrousel + 1 bande-annonce de 90 s programmés (TikTok, Instagram), 2 vidéos YouTube",
+   "It Takes Another Two (scotch), carrousel arrivages BioShock / Simpsons / Metroid, Atomic Heart: The Cube (V6)"
   ],
-  "summary": "Carrousel 17:00 : arrivages Judas, Legolas, The Witcher 4. Bande-annonce V6 18:30 : Kingdom Hearts IV (fin 2027), 74 s. Catalogue V3 20:30 : Exodus 07/04, Injustice 3 27/04, Back 4 Blood 2 27/05, 65 s. YouTube 18:30 et 20:30, miniatures posées. Instagram sans premier commentaire (offre Buffer payante). 8 lignes ajoutées à sources/todo.txt ; la Release garde plus de 3 trailers inutilisés.",
+  "summary": "Court 12:30 : It Takes Another Two annoncé pour 2028 (scotch, 23 s). Carrousel 17:00 : BioShock Memento Mori, The Simpsons Hit & Run, Metroid Ravenous. Bande-annonce V6 18:30 : Atomic Heart: The Cube, 90 s. YouTube 17:45 et 18:30, miniatures posées. Instagram sans premier commentaire (offre Buffer payante). 2 lignes ajoutées à sources/todo.txt (SEGA) ; la Release garde plus de 3 trailers inutilisés. Note : voix installée sous Python 3.11 (3.13 échoue sur numba).",
   "followers": 64,
   "today": [
    {
+    "time": "12:30",
+    "platform": "TikTok + Instagram + YouTube (17:45)",
+    "title": "It Takes Another Two : annoncé pour 2028, sans date"
+   },
+   {
     "time": "17:00",
     "platform": "TikTok + Instagram",
-    "title": "Carrousel arrivages : Judas, Legolas, The Witcher 4"
+    "title": "Carrousel arrivages : BioShock, Simpsons Hit & Run, Metroid Ravenous"
    },
    {
     "time": "18:30",
     "platform": "TikTok + Instagram + YouTube",
-    "title": "Kingdom Hearts 4 : la bande-annonce en français (74 s)"
-   },
-   {
-    "time": "20:30",
-    "platform": "TikTok + Instagram + YouTube",
-    "title": "Avril-mai : Exodus, Injustice 3 et Back 4 Blood 2 (65 s)"
+    "title": "Atomic Heart: The Cube : la bande-annonce en français (90 s)"
    }
   ],
   "upcoming": [],
