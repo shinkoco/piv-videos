@@ -189,3 +189,10 @@ Instagram Reels et carrousels : mêmes heures que TikTok.
 - Chaque vidéo envoyée sur YouTube (verticale ET récap horizontal) part avec une miniature choisie : une capture JPG prise AU MOMENT OÙ LE TITRE EST LISIBLE (gros titre du jeu, étiquette papier / autocollant / film avec le nom, ou écran d'intro du récap), image nette, sans fondu, sans sous-titre coupé.
 - Méthode : repérer l'instant du titre (planche d'images des 3 premières secondes ou du chapitre), puis ffmpeg -ss T -i video.mp4 -frames:v 1 -q:v 2 clips/AAAA-MM-JJ/<nom>.jpg ; regarder l'image avant envoi.
 - Envoi : Zernio mediaItems [{type video, url <mp4 raw>, thumbnail <jpg raw>}] (URL raw au hash du commit, 200 vérifié). Si YouTube refuse la miniature (Shorts), publier quand même et le noter dans published.json.
+
+## §22 PRONONCIATION — RÈGLE RENFORCÉE (Mathieu, 01/01/2027 : « c'est une catastrophe »)
+Constat : l'outil de transcription (whisper) transcrit MAL les mots anglais, donc le contrôle §10 laissait passer des titres mal dits (« Another »).
+1. ZÉRO MOT ANGLAIS NON TRAITÉ : avant de générer la voix, liste TOUS les mots non français du script (titres, studios, personnages, termes). Chacun DOIT être dans tools/v7/prononciation.json ; sinon ajoute-le en phonétique française (ex. Another → Anozeur, Takes → Tèïkse, Witcher → Ouitcheur). Le script voix.py l'applique automatiquement.
+2. Préfère toujours le mot français : « bande-annonce » (jamais trailer), « nouveau départ » (jamais reboot), « monde ouvert », « accès anticipé ».
+3. CONTRÔLE : pour chaque phrase qui contient un nom anglais, compare la transcription avec la version PHONÉTIQUE attendue (pas l'orthographe anglaise). Au moindre doute (syllabe manquante, mot français substitué), refais la phrase avec une autre graine (--seed), jusqu'à 3 essais ; sinon reformule en évitant le mot (« le nouveau jeu de Hazelight »), sinon ne publie pas.
+4. Tiens une liste des titres du jour dans published.json (champ noms_prononces) pour que Mathieu puisse signaler un raté ; tout mot signalé est ajouté au dictionnaire le jour même.
