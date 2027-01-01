@@ -47,3 +47,6 @@ nocheck_forza_racersparadise | https://www.youtube.com/watch?v=1pM1-WsXtVs | 0 |
 nocheck_armoredcore_vigil | https://www.youtube.com/watch?v=F5d_0lerlL8 | 0 | 240
 nocheck_crossfire | https://www.youtube.com/watch?v=Btw8AXERRsA | 0 | 240
 nocheck_re_requiem_echoes | https://www.youtube.com/watch?v=E08lqYGCLrQ | 0 | 240
+# --- 01/01 : trailers officiels SEGA (Stranger Than Heaven, sortie 15 janvier 2027), chaîne vérifiée oembed ---
+nocheck_strangerthanheaven_launch | https://www.youtube.com/watch?v=0HHGc8h_ETc | 0 | 240
+nocheck_strangerthanheaven_ramen | https://www.youtube.com/watch?v=5-ZjRLrRgX4 | 0 | 240
