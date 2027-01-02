@@ -21,3 +21,8 @@ def scotch(mention="date à confirmer", mot="FRAGILE", top=190):
     return css+f'<div class="tp a nosafe" style="top:{top}px"><div>{tape}</div><s></s></div><div class="tp b nosafe" style="top:{top+194}px"><div>{tape}</div><s></s></div>'
 if __name__=='__main__':
     f={'autocollant':autocollant,'scotch':scotch}[sys.argv[1]]; print(f(*sys.argv[2:]))
+
+def codebarres(haut="SCANNÉ EN JEU", mot="GAMEPLAY", x=64, y=230):
+    """Habillage GAMEPLAY validé par Mathieu (02/01/2027, option B)."""
+    bars=''.join(f'<i style="display:block;width:{w}px;height:110px;background:#111"></i>' for w in [6,3,8,3,3,10,4,3,7,3,9,4,3,6])
+    return f'<div style="position:absolute;left:{x}px;top:{y}px;display:flex;align-items:stretch;box-shadow:0 12px 20px #0009"><div style="background:#fff;padding:14px 18px;display:flex;gap:4px;align-items:end">{bars}</div><div style="background:#ff3a1b;padding:16px 26px;color:#fff"><div style="font-size:26px;font-weight:700;letter-spacing:2px">{haut}</div><div style="font-weight:900;font-stretch:125%;letter-spacing:-3px;line-height:.92;font-size:70px">{mot}</div></div></div>'

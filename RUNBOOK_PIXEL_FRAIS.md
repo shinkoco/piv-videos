@@ -214,3 +214,11 @@ Formats de rotation :
 5. RAYON DU MOIS : top 3 des attendus du mois, format long 61-150 s.
 Réserve : garder en permanence 2-3 vidéos prêtes d'avance (clips/reserve/), tirées des sources déjà téléchargées ; les publier quand l'actu est vide, puis reconstituer la réserve.
 Si les sources manquent : ajouter les URLs officielles à sources/todo.txt (gameplay inclus) et demander à Mathieu de lancer le script Mac.
+
+### §23 bis HABILLAGES DES NOUVEAUX FORMATS (validés par Mathieu sur rendu, 02/01/2027) — modèles dans tools/v7/exemples/formats23/ (HTML + PNG)
+- GAMEPLAY = CODE-BARRES SCANNÉ : etiquettes.codebarres() en haut à gauche (« SCANNÉ EN JEU / GAMEPLAY »), nom du jeu en gros en bas, sous-titre « images officielles du studio ». Le gameplay tourne avec son propre son, voix courte. (Le papier kraft a été REFUSÉ.)
+- GRATUIT EN RAYON = autocollant promo rouge etiquettes.autocollant('0 €','GRATUIT EN RAYON','jusqu’au <jour de fin>').
+- ARRIVAGES DE LA SEMAINE = ticket de caisse blanc (une ligne par jeu + date, TOTAL).
+- DATE LIMITE = reflet film plastique + tampon rouge « À CONSOMMER AVANT / <date> ».
+- RAYON DU MOIS = étiquettes de rayon rouges numérotées 3, 2, 1.
+Tout aligné à gauche, police Archivo, zone sûre respectée.
