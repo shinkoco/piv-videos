@@ -50,3 +50,9 @@ nocheck_re_requiem_echoes | https://www.youtube.com/watch?v=E08lqYGCLrQ | 0 | 24
 # --- 01/01 : trailers officiels SEGA (Stranger Than Heaven, sortie 15 janvier 2027), chaîne vérifiée oembed ---
 nocheck_strangerthanheaven_launch | https://www.youtube.com/watch?v=0HHGc8h_ETc | 0 | 240
 nocheck_strangerthanheaven_ramen | https://www.youtube.com/watch?v=5-ZjRLrRgX4 | 0 | 240
+# --- 02/01 : GAMEPLAY OFFICIEL (§23), chaînes vérifiées oembed (éditeur/studio/constructeur)
+nocheck_metro2039_gameplay_renegade | https://www.youtube.com/watch?v=5ohnFnJwWjI | 0 | 240
+nocheck_metro2039_gameplay_hunter | https://www.youtube.com/watch?v=aJfthzGdN08 | 0 | 240
+nocheck_warlock_gameplay | https://www.youtube.com/watch?v=LmaaACfZ7MM | 0 | 240
+nocheck_mortalshell2_gameplay | https://www.youtube.com/watch?v=cPSE1yrooT4 | 0 | 240
+nocheck_mortalshell2_gameplay_ps | https://www.youtube.com/watch?v=yI9Zp5NWAbg | 0 | 240
