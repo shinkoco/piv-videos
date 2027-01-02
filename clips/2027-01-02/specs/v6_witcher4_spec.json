@@ -1,0 +1,222 @@
+{
+ "out": "PIV_v6_witcher4.mp4",
+ "vdir": "voix",
+ "srcdir": "sources",
+ "label_until": 1,
+ "tail": 1.8,
+ "label": "<div class=n style='transform:rotate(-2.5deg)'><h1 style='font-size:70px;letter-spacing:-2px'>THE WITCHER 4</h1><p>Valeurs pour 1 bande-annonce (3 min 44)</p><i class=big></i><div class=r><span>Sortie visée</span><b>2028</b></div><div class=r><span>Se joue sur</span><b>PS5, Xbox, PC</b></div><i></i><div class=r><span>Neige</span><b>30 %</b></div><div class=r><span>Sang</span><b>40 %</b></div><div class=r><span>Lady Gaga</span><b>30 %</b></div><i></i><small>Peut contenir des traces de couronne.</small><div class=tx style='background-image:url(ASSETS/paper.png)'></div></div>",
+ "minis": [
+  {
+   "t": "WITCHER 4",
+   "a": "Sortie visée 2028",
+   "b": "PS5, Xbox, PC"
+  }
+ ],
+ "lines": [
+  {
+   "shot": [
+    "witcher4_story",
+    96,
+    300
+   ],
+   "ov": {
+    "type": "big",
+    "small": "La bande-annonce de",
+    "words": [
+     "The Witcher 4"
+    ],
+    "g": 0.62
+   },
+   "gap": 0.5
+  },
+  {
+   "shot": [
+    "witcher4_story",
+    28,
+    500
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Sortie visée",
+    "b": "en 2028.",
+    "bf": 0.6
+   },
+   "mini": 0,
+   "gap": 0.5
+  },
+  {
+   "silent": 8,
+   "shot": [
+    "witcher4_story",
+    29,
+    560
+   ],
+   "ov": {}
+  },
+  {
+   "silent": 8,
+   "shot": [
+    "witcher4_story",
+    40,
+    560
+   ],
+   "ov": {}
+  },
+  {
+   "shot": [
+    "witcher4_story",
+    52,
+    420
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Des rois, des flammes,",
+    "b": "des monstres.",
+    "bf": 0.55
+   },
+   "mini": 0,
+   "gap": 0.5
+  },
+  {
+   "silent": 8,
+   "shot": [
+    "witcher4_story",
+    64,
+    500
+   ],
+   "ov": {}
+  },
+  {
+   "silent": 9,
+   "shot": [
+    "witcher4_story",
+    80,
+    500
+   ],
+   "ov": {}
+  },
+  {
+   "silent": 8,
+   "shot": [
+    "witcher4_story",
+    96,
+    300
+   ],
+   "ov": {}
+  },
+  {
+   "shot": [
+    "witcher4_story",
+    116,
+    560
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Geralt est",
+    "b": "dans le coin.",
+    "bf": 0.5
+   },
+   "mini": 0,
+   "gap": 0.5
+  },
+  {
+   "silent": 9,
+   "shot": [
+    "witcher4_story",
+    120,
+    560
+   ],
+   "ov": {}
+  },
+  {
+   "silent": 8,
+   "shot": [
+    "witcher4_story",
+    128,
+    500
+   ],
+   "ov": {}
+  },
+  {
+   "silent": 8,
+   "shot": [
+    "witcher4_story",
+    184,
+    560
+   ],
+   "ov": {}
+  },
+  {
+   "shot": [
+    "witcher4_story",
+    200,
+    420
+   ],
+   "ov": {
+    "type": "sub",
+    "a": "Lady Gaga joue la",
+    "b": "gouverneure de Cintra.",
+    "bf": 0.55
+   },
+   "mini": 0,
+   "gap": 0.5
+  },
+  {
+   "silent": 9,
+   "shot": [
+    "witcher4_story",
+    204,
+    420
+   ],
+   "ov": {}
+  },
+  {
+   "shot": [
+    "witcher4_story",
+    100,
+    420,
+    200
+   ],
+   "ov": {}
+  }
+ ],
+ "end": {
+  "line": 14,
+  "pre": [
+   "Tu as",
+   "le temps"
+  ],
+  "qwords": [
+   "Tu le gardes",
+   "ou tu le rends ?"
+  ],
+  "q": [
+   14,
+   0.58
+  ],
+  "rows": [
+   [
+    "Sortie visée",
+    "2028",
+    [
+     14,
+     0.02
+    ]
+   ],
+   [
+    "Se joue sur",
+    "PS5, Xbox, PC",
+    [
+     14,
+     0.3
+    ]
+   ]
+  ]
+ },
+ "veq": "trame",
+ "vspeed": 1.07,
+ "vpitch": 1.03,
+ "vgain": 1.0,
+ "bed": 0.2,
+ "ouvert": 3.5
+}

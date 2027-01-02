@@ -1,0 +1,74 @@
+{
+ "slides": [
+  {
+   "kind": "couv_ticket",
+   "img": "IMG/a.png",
+   "num": "053",
+   "rows": [
+    [
+     "Until Dawn 2",
+     "J-26"
+    ],
+    [
+     "Witchfire",
+     "16.02"
+    ],
+    [
+     "God of War Laufey",
+     "16.02"
+    ]
+   ],
+   "total": "3 INFOS",
+   "gros": "Le ticket du week-end"
+  },
+  {
+   "kind": "photo",
+   "img": "IMG/a.png",
+   "kicker": "28 JANVIER",
+   "titre": "Until Dawn 2",
+   "texte": "Plus que 26 jours avant le retour des nuits difficiles.",
+   "pied": "PS5"
+  },
+  {
+   "kind": "photo",
+   "img": "IMG/b.png",
+   "kicker": "16 FÉVRIER",
+   "titre": "Witchfire",
+   "texte": "La version finale sort de l'accès anticipé.",
+   "pied": "PC"
+  },
+  {
+   "kind": "photo",
+   "img": "IMG/c.png",
+   "kicker": "16 FÉVRIER",
+   "titre": "God of War Laufey",
+   "texte": "On y suit Faye, la femme de Kratos.",
+   "pied": "PS5"
+  },
+  {
+   "kind": "ticket",
+   "img": "IMG/c.png",
+   "num": "053",
+   "date": "02.01.2027",
+   "rows": [
+    [
+     "Until Dawn 2 : J-26",
+     "28.01"
+    ],
+    [
+     "Witchfire : version finale",
+     "16.02"
+    ],
+    [
+     "God of War Laufey",
+     "16.02"
+    ]
+   ],
+   "total": "3 INFOS"
+  },
+  {
+   "kind": "fin",
+   "question": "Lequel finit dans ton panier ?"
+  }
+ ]
+}
