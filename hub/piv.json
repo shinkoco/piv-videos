@@ -1,14 +1,11 @@
 {
- "updated": "2027-01-01T07:30",
+ "updated": "2027-01-02",
  "date_label": "01/01/2027",
  "alerts": [],
  "channel": {
   "name": "PIXEL FRAIS",
-  "headline": [
-   "Vendredi 01/01 : 1 court + 1 carrousel + 1 bande-annonce de 90 s programmés (TikTok, Instagram), 2 vidéos YouTube",
-   "It Takes Another Two (scotch), carrousel arrivages BioShock / Simpsons / Metroid, Atomic Heart: The Cube (V6)"
-  ],
-  "summary": "Court 12:30 : It Takes Another Two annoncé pour 2028 (scotch, 23 s). Carrousel 17:00 : BioShock Memento Mori, The Simpsons Hit & Run, Metroid Ravenous. Bande-annonce V6 18:30 : Atomic Heart: The Cube, 90 s. YouTube 17:45 et 18:30, miniatures posées. Instagram sans premier commentaire (offre Buffer payante). 2 lignes ajoutées à sources/todo.txt (SEGA) ; la Release garde plus de 3 trailers inutilisés. Note : voix installée sous Python 3.11 (3.13 échoue sur numba).",
+  "headline": "PIXEL FRAIS : V6 The Witcher 4 + ticket du week-end programmés (02/01)",
+  "summary": "Samedi 02/01 : carrousel ticket 17:00 (TikTok + Instagram), V6 The Witcher 4 96 s à 18:30 (TikTok, Instagram) et 19:00 (YouTube). Pas de court 12:30 : Release quasi vide.",
   "followers": 64,
   "today": [
    {
@@ -2532,7 +2529,7 @@
     ]
    ]
   },
-  "notes": "Voix clonée OK (modèle téléchargé après 429 HF, Python 3.12 requis). Source God of War Laufey : son du trailer coupé après 91 s, plans limités avant. Source Duskbloods en 360p écartée.",
+  "notes": "Release : plus aucun trailer 1080p inutilisé (Duskbloods en 640x360). Les trailers du 31/12 et du 01/01 de sources/todo.txt ne sont pas encore téléchargés : lancer le script Mac.",
   "analyses": [
    {
     "date": "2026-12-21",
@@ -2668,8 +2665,5 @@
     ]
    }
   ]
- },
- "headline": "PIXEL FRAIS : V6 The Witcher 4 + ticket du week-end programmés (02/01)",
- "summary": "Samedi 02/01 : carrousel ticket 17:00 (TikTok + Instagram), V6 The Witcher 4 96 s à 18:30 (TikTok, Instagram) et 19:00 (YouTube). Pas de court 12:30 : Release quasi vide.",
- "notes": "Release : plus aucun trailer 1080p inutilisé (Duskbloods en 640x360). Les trailers du 31/12 et du 01/01 de sources/todo.txt ne sont pas encore téléchargés : lancer le script Mac."
+ }
 }
