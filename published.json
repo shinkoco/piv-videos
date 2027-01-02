@@ -2775,17 +2775,17 @@
   "emballage": "papier (V6)",
   "jeu": "The Witcher 4",
   "source": "witcher4_story (CD Projekt RED, trailer officiel)",
-  "file": "clips/2027-01-02/pf_012_v6.mp4",
-  "duree_s": 96.6,
+  "file": "clips/2027-01-02/pf_012_v6b.mp4",
+  "duree_s": 96.0,
   "legende": "The Witcher 4 : la bande-annonce en français, avec Lady Gaga en gouverneure de Cintra",
   "hashtags_tiktok": "#jeuxvideo #actugaming #Witcher4 #pcgaming #trailer",
-  "buffer_tiktok_id": "6b388a006f411e80c7df0443",
-  "buffer_instagram_id": "6b388a055491fab35089611e",
-  "zernio_youtube_id": "6b388a0bbc2867019f65d5c1",
+  "buffer_tiktok_id": "6b38c61585d68a419cb327b1",
+  "buffer_instagram_id": "6b38c615392b2fb2d33167d6",
+  "zernio_youtube_id": "6b38c61657a97892d7c4cbd7",
   "youtube_titre": "The Witcher 4 : la bande-annonce en français (2028, PS5, Xbox, PC)",
   "youtube_heure": "2027-01-02 19:00",
   "premier_commentaire": "Tu l'attends depuis combien de temps, celui-là ?",
-  "miniature": "clips/2027-01-02/pf_012_v6.jpg",
+  "miniature": "clips/2027-01-02/pf_012_v6b.jpg",
   "question_fin": "Tu le gardes ou tu le rends ?",
   "noms_prononces": [
    "The Witcher",
@@ -2793,7 +2793,7 @@
    "Cintra",
    "Lady Gaga"
   ],
-  "note": "Pas de court 12:30 : Release sans trailer non-papier disponible (rotation §17) ; Duskbloods en 640x360 inutilisable. Cintra dit « Saint-Tra ».",
+  "note": "Pas de court 12:30 : Release sans trailer non-papier disponible (rotation §17) ; Duskbloods en 640x360 inutilisable. Voix refaite après correction de Mathieu : Cintra = Sinetra (dictionnaire).",
   "note_instagram": "firstComment refusé par Buffer (offre payante) : publié sans"
  }
 ]
