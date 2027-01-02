@@ -2748,5 +2748,52 @@
   "premier_commentaire": "Tu le verrais plutôt en solo ou en clan ?",
   "miniature": "clips/2027-01-01/pf_011_v6.jpg",
   "question_fin": "Tu le prends ou pas ?"
+ },
+ {
+  "date": "2027-01-02",
+  "serie": "pixel_frais",
+  "heure": "17:00",
+  "format": "carrousel",
+  "type": "carrousel",
+  "emballage": "ticket (C3)",
+  "jeu": "Until Dawn 2 / Witchfire / God of War Laufey",
+  "source": "PlayStation, IGN (trailers officiels)",
+  "file": "clips/2027-01-02/c_010/",
+  "images": 6,
+  "legende": "Le ticket du week-end : Until Dawn 2, Witchfire et God of War Laufey",
+  "hashtags_tiktok": "#jeuxvideo #actugaming #UntilDawn2 #ps5 #pcgaming",
+  "buffer_tiktok_id": "6b3889ff4ded4d9c91573452",
+  "buffer_instagram_id": "6b3889ff5871fb99d5cfef7e",
+  "question_fin": "Lequel finit dans ton panier ?",
+  "note_instagram": "firstComment refusé par Buffer (offre payante) : publié sans"
+ },
+ {
+  "date": "2027-01-02",
+  "serie": "pixel_frais",
+  "heure": "18:30",
+  "format": "v6_bande_annonce",
+  "emballage": "papier (V6)",
+  "jeu": "The Witcher 4",
+  "source": "witcher4_story (CD Projekt RED, trailer officiel)",
+  "file": "clips/2027-01-02/pf_012_v6.mp4",
+  "duree_s": 96.6,
+  "legende": "The Witcher 4 : la bande-annonce en français, avec Lady Gaga en gouverneure de Cintra",
+  "hashtags_tiktok": "#jeuxvideo #actugaming #Witcher4 #pcgaming #trailer",
+  "buffer_tiktok_id": "6b388a006f411e80c7df0443",
+  "buffer_instagram_id": "6b388a055491fab35089611e",
+  "zernio_youtube_id": "6b388a0bbc2867019f65d5c1",
+  "youtube_titre": "The Witcher 4 : la bande-annonce en français (2028, PS5, Xbox, PC)",
+  "youtube_heure": "2027-01-02 19:00",
+  "premier_commentaire": "Tu l'attends depuis combien de temps, celui-là ?",
+  "miniature": "clips/2027-01-02/pf_012_v6.jpg",
+  "question_fin": "Tu le gardes ou tu le rends ?",
+  "noms_prononces": [
+   "The Witcher",
+   "Geralt",
+   "Cintra",
+   "Lady Gaga"
+  ],
+  "note": "Pas de court 12:30 : Release sans trailer non-papier disponible (rotation §17) ; Duskbloods en 640x360 inutilisable. Cintra dit « Saint-Tra ».",
+  "note_instagram": "firstComment refusé par Buffer (offre payante) : publié sans"
  }
 ]
