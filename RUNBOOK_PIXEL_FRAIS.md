@@ -196,3 +196,21 @@ Constat : l'outil de transcription (whisper) transcrit MAL les mots anglais, don
 2. Préfère toujours le mot français : « bande-annonce » (jamais trailer), « nouveau départ » (jamais reboot), « monde ouvert », « accès anticipé ».
 3. CONTRÔLE : pour chaque phrase qui contient un nom anglais, compare la transcription avec la version PHONÉTIQUE attendue (pas l'orthographe anglaise). Au moindre doute (syllabe manquante, mot français substitué), refais la phrase avec une autre graine (--seed), jusqu'à 3 essais ; sinon reformule en évitant le mot (« le nouveau jeu de Hazelight »), sinon ne publie pas.
 4. Tiens une liste des titres du jour dans published.json (champ noms_prononces) pour que Mathieu puisse signaler un raté ; tout mot signalé est ajouté au dictionnaire le jour même.
+
+## §23 NE JAMAIS MANQUER DE MATIÈRE — ROTATION ÉLARGIE (Mathieu, 02/01/2027) — PRIME sur §15/§17 en cas de conflit
+Constat : pas 3 nouvelles bandes-annonces officielles par jour. On ne force JAMAIS un compte à rebours de plus pour combler.
+Rythme quotidien (3 publications TikTok + Instagram, inchangé en nombre) :
+- 1 vidéo ACTU (bande-annonce/annonce du jour si elle existe ; sinon un format de la rotation).
+- 1 vidéo ROTATION (formats ci-dessous, jamais le même 2 jours de suite).
+- 1 CARROUSEL 4:5 (§14).
+YouTube : les 2 vidéos (Shorts), miniature §21.
+
+Formats de rotation :
+1. GAMEPLAY (« En rayon, manette en main ») : images de GAMEPLAY OFFICIEL uniquement, publiées par l'éditeur/studio/constructeur (vidéos « gameplay reveal », « gameplay overview », démos des showcases : State of Play, Nintendo Direct, Xbox Showcase, Game Awards). Vérifier la chaîne (oembed) comme pour les trailers. JAMAIS de gameplay de youtubeurs/streamers. Angle : ce qu'on voit (mécanique, monde, combat), voix off, faits vérifiés. Réservoir quasi illimité (anciens showcases OK si le jeu n'est pas encore sorti ou vient de sortir).
+   Plus tard : gameplay enregistré par Mathieu lui-même = bienvenu (dossier sources/mathieu/), prioritaire s'il existe.
+2. GRATUIT EN RAYON : jeux offerts de la semaine (Epic Games Store, PS Plus, Prime Gaming, Game Pass ajouts) — sources officielles uniquement, dates de fin exactes.
+3. ARRIVAGES DE LA SEMAINE : le lundi, sorties des 7 jours suivants (dates vérifiées), images des trailers officiels.
+4. DATE LIMITE : un jeu qui sort sous 48 h.
+5. RAYON DU MOIS : top 3 des attendus du mois, format long 61-150 s.
+Réserve : garder en permanence 2-3 vidéos prêtes d'avance (clips/reserve/), tirées des sources déjà téléchargées ; les publier quand l'actu est vide, puis reconstituer la réserve.
+Si les sources manquent : ajouter les URLs officielles à sources/todo.txt (gameplay inclus) et demander à Mathieu de lancer le script Mac.
